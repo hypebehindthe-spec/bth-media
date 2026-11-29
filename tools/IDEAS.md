@@ -258,7 +258,7 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 | H-7 | Pamban bridge: 1914 and its 2025 vertical-lift replacement | idea |
 | H-8 | How a trading company ended up ruling India: the East India Company's start (verify capital and dates) | planned: long_004 (Fri 4 Dec, teased in long_003) |
 
-**Space Money / other sports (alternate Sundays; space is a 4-reel test)**
+**Space Money / Sport Money (alternate Sundays; space is a 4-reel test; other sports run as "SPORT MONEY #n" from 29 Nov)**
 | # | Idea | Status |
 |---|---|---|
 | SP-1 | Chandrayaan-3 cost less than many films (ISRO's cost figure vs a film budget: verify both) | made (p018, 22 Nov): Space Money #1. Luna-25 ~₹1,600 cr reported, crashed 20 Aug 2023 (Tribune, Statesman, BI $200M); Chandrayaan-3 ~₹615 cr / ~$74M reported press figures, ISRO gave no breakdown (Tribune, Statesman, DH ₹613 cr, BI); landed 23 Aug near the south pole, first in that region (BI); Interstellar $165M (BI, Statesman); ₹615 cr ÷ 140 cr people = ₹4.39 each. Next Space Money (alternate Sunday 6 Dec slot is the carousel test, so space #2 on 13 Dec or later): SP-2 Mangalyaan |
@@ -268,7 +268,7 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 | SP-5 | Starlink in India: price and how it makes money (verify) | idea |
 | SP-6 | The ISS will be steered into the ocean: what SpaceX is paid to do it (NASA contract, verify) | idea |
 | OS-1 | Football: how the richest clubs make money (Deloitte Football Money League) | idea |
-| OS-2 | Chess: what Gukesh earned for the world title (FIDE prize fund; verify) | idea |
+| OS-2 | Chess: what Gukesh earned for the world title (FIDE prize fund; verify) | made (p024, 29 Nov): Sport Money #1, timed to Gukesh vs Sindarov (Geneva, 24 Nov–12 Dec 2026). $2.5M fund, $200K per classical win, rest split equally, tiebreak split $1.3M/$1.2M (Chess.com, World Chess, ChessBase India, Business Standard, Wikipedia); games 1–4 all drawn, 2–2 (Chess.com, World Chess for 1–3); 2024: Gukesh 3 wins $1.35M, Ding 2 wins $1.15M (The Bridge, Khel Now); ₹92.98/$ on 27 Nov (ETV Bharat/PTI; Trading Economics ~93.2) → ₹1.86 cr per win. Next Sport Money (other-sports Sunday, alternating with Space Money): OS-1 football club money or OS-3 Pro Kabaddi |
 | OS-3 | Pro Kabaddi: from a new league to India's second most-watched (verify ratings) | idea |
 | OS-4 | Javelin: why the men's javelin was redesigned in 1986 (records got too long), the Neeraj Chopra link | idea |
 

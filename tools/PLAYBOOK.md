@@ -47,7 +47,7 @@ Read this before making or reworking any post. The owner's notes on a specific p
    | Thu | India Built This | History test: India's engineering marvels and old business history (forts, temples, stepwells, railways, dabbawalas) |
    | Fri | Long video | Rotate: F1 story → cricket story → history story → brand story |
    | Sat | Short from the long video | One only, ending with "The full story is on our YouTube channel, Behind The Hype." |
-   | Sun | Space Money / other sports | Alternate: space (ISRO vs NASA costs, how satellites make money, astronomy with a number) and other sports (football clubs, Olympics, chess, kabaddi) |
+   | Sun | Space Money / Sport Money | Alternate: space (ISRO vs NASA costs, how satellites make money, astronomy with a number) and other sports as the "SPORT MONEY #n" series (football clubs, Olympics, chess, kabaddi; started 29 Nov with p024) |
 
 5. **Test pillars get 4 reels each before a verdict** (history Thursdays, space every other Sunday). Judge by sends per reach, follows and skip rate versus that fortnight's sport and money reels. Log the results in tools/EXPERIMENTS.md. Drop or keep only after 4 data points.
 6. **One deep reel a week (60–90 s).** Usually Wednesday's Who Keeps What, in the style of @untoldlessons_0's IPL owner reel: a full money walk-through, one step per beat, every number on screen.
