@@ -144,6 +144,34 @@ Run with post_type "research". Score = views ÷ channel subscribers for YouTube 
 - Deals: APL Apollo Tubes to buy Tata Steel's tubes business (₹11,700 cr cash) and 100% of Tata Steel Colors (₹16,300 cr), ~₹28,000 cr total; Tata Steel board approved 22 Nov; needs CCI and shareholder approval (Business Standard, Upstox) → idea 51. Nothing else big in major press 16–23 Nov.
 - Results: no famous Indian company reports 23–29 Nov. US: Dell, HP, Workday, Deere this week (low India angle; skip).
 
+## Scan 6 — 30 Nov 2026 (Instagram last ~25 posts; Shorts from India, last 45 days, by views)
+Run with post_type "research". Score = views ÷ channel subscribers for YouTube Shorts; Instagram = views ÷ the account's median views (likes ÷ median likes when views are hidden). Housekeeping first: 25 stale research records (scans 1–5, already logged here) deleted so every record fits in the 100-row list. **This scan's run pushed Make past the free plan's 1,000 operations (1,024 used); the account is paused until 4 Dec 18:58 UTC.**
+
+| Outlier | Views | Score | Pattern |
+|---|---|---|---|
+| IG @untoldlessons_0: "80 sq ft ATM room rent: not ₹50,000, only ~₹5–16K a month, but ~₹10 lakh in 10 years" | 11.1M | 85x (views) | **Who keeps what**, a thing you walk past every day. Biggest reel of the account so far (W-9) |
+| IG @untoldlessons_0: "₹300 movie ticket: producer gets ~₹127" / "₹10 lakh car: showroom keeps ₹2–3K" / "₹1 lakh bike: showroom keeps ₹4–5K" / "Delhi–Mumbai truck trip" | 0.77–1.23M | 6–9x | Who keeps what (the series keeps compounding) |
+| YT "When India went to Mars cheaper than a Hollywood movie" (683 subs) + 4 more Mangalyaan "cheaper than a movie" Shorts | 452K | 662x | **Space Money**: SP-2 Mangalyaan is proven; same shape as our p018 |
+| YT "Lose every match, still ₹400 Cr? How IPL teams make money" (4 subs) | 1.5K | 372x | Cricket money: the team gets paid even when it loses (p025's twist; C-11) |
+| YT "Why this ancient tunnel suddenly swerves" (4K subs) / "How an 'impossible' Indian fortress was built step-by-step" (3.4K subs) | 1.96M / 1.56M | 491x / 458x | **India Built This**: a "why/how" question about one strange design detail |
+| YT "Meenakshi Amman Temple: the story behind its construction" (8.3K subs) | 1.49M | 179x | India Built This (H-9) |
+| YT "₹12 crore to ₹5.2 crore: why Shikhar Dhawan was upset at the auction" (1.5K subs) | 1.14M | 738x | Auction money with a named player and a drop (C-9 auction week) |
+| YT "No F1 tyre may run more than 27 laps of Qatar's 57-lap race" (126 subs) | 5.9K | 47x | F1 rules explained on a race weekend (F1-14) |
+| IG @thebetterindia: homemaker singer Manju Nautiyal | 1.44M | 6.3x | Human story (off-pillar, skip) |
+
+**Takeaways (scan 6)**
+1. Who keeps what still wins at scale: the ATM-room reel (11.1M) is a thing everyone sees but nobody prices. Add everyday "rent/margin of a thing you walk past" ideas to the Wednesday queue.
+2. Mangalyaan "cheaper than a movie" is a 660x pattern: our next Space Money (13 Dec) is SP-2.
+3. India Built This winners ask about one odd design detail ("why does the tunnel swerve?"), not the whole monument. Write the next Thursday hook that way.
+4. F1 on YouTube rewards race-weekend rules ("27-lap tyre limit"); F1 on Instagram still gets no sends for us. Next F1 Explained: a rule from this weekend's finale, with a debate ending.
+
+**Weekly checks (30 Nov)**
+- F1: Qatar GP 29 Nov won by Kimi Antonelli (Mercedes, his 10th win of 2026), Russell 2nd after debris damage, Piastri 3rd; a 27-lap maximum tyre life made the 57-lap race a forced two-stop (formula1.com). Standings: Antonelli 427, Verstappen 316, Russell 282; Mercedes 709, Ferrari 531 (RacingNews365). Antonelli is reported as 2026 champion (formula1.com calls him "World Champion"). **Abu Dhabi finale 4–6 Dec, Yas Marina, 58 laps** (The Brief, RacingNews365) → Tue 1 Dec F1 Explained can ride it (F1-14).
+- Cricket: couldn't confirm India's fixtures for 30 Nov–20 Dec from a readable page (Cricinfo returned no table); Sri Lanka from 13 Dec (scan 5) still unconfirmed. IPL 2027 auction 16 Dec, Goa (scan 5).
+- Chess: Gukesh vs Sindarov runs to 12 Dec (p024 waiting for approval, now blocked by the Make pause).
+- Deals: Tata Steel–APL Apollo (idea 51) drew a negative share reaction (CNBC headline 23 Nov: "Investors give a thumbs down… $1.67 billion deal"); the article itself couldn't be read. Nothing new and big confirmed in major press.
+- Results: none from famous Indian companies this week (Q2 season over; next window mid-Jan).
+
 ## Idea matrix (6 subtopics × 6 formats)
 Subtopic 6, Deals (M&A), was added by the owner on 8 Nov: trending and lesser-known mergers and acquisitions, in India and globally. Rules are in the PLAYBOOK "Deals (M&A)" section.
 Subtopic 7, Results decoded, was added by the owner on 8 Nov: brief decodes of a famous company's latest quarterly or yearly results, made within 1–3 days of the results. Rules are in the PLAYBOOK "Results decoded" section. These are filled from the weekly results calendar, so they jump the queue when due.
@@ -218,6 +246,7 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 | F1-10 | History | Ferrari: the only team in every season since 1950 (verify) | idea |
 | F1-11 | Engineering | Banned-tech Part 2: Mercedes' DAS steering (2020) / Brawn's double diffuser (2009) | made: long_002 chapters 6-7 (20 Nov). A Short on the £1 Brawn team is still free for a later Tuesday |
 | F1-12 | Drivers | Senna vs Prost: the rivalry that ended in a crash two years running (1989–90) | idea |
+| F1-14 | Rules | Abu Dhabi finale week: one rule that decided the 2026 races (e.g. Qatar's 27-lap tyre limit forced two stops) + debate ending (scan 6, 47x) | idea: Tue 1 Dec |
 | F1-13 | Business | Cadillac's F1 team: in the sport for one season, owner reportedly asking $3B+ for a stake (Front Office Sports, Sportico; verify) | idea |
 
 **Cricket Money (Mondays)**
@@ -225,13 +254,14 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 |---|---|---|---|
 | C-1 | Who gets paid | When India tours abroad, who earns the TV money? Home boards keep it (scan 4 outlier: verify how ICC/BCCI revenue is split) | idea |
 | C-2 | Teams | An IPL team bought for ~$112M in 2008: what a team is worth now (old idea 19; verify any 2026 sale) | made (p019, 23 Nov): Cricket Money #1. RR $67M in 2008, cheapest (Wikipedia, CSR Journal, CricTracker), won IPL 2008; valued at $1.65B in May 2026, Mittal-led group (Reuters/TimesLive, Outlook Business, DH ₹15,600 cr) = 24.6x; RCB $111.6M in 2008 (CricTracker), ~$1.78B in March 2026 (Gulf News; ~$1.8B Bloomberg, ThePrint) = 16x |
-| C-3 | Rights | IPL media rights ₹48,390 cr for 2023–27: what one match (and one ball) is worth (compute; scan 5 "every ball ₹49 lakh" outlier) | next: Mon 30 Nov |
+| C-3 | Rights | IPL media rights ₹48,390 cr for 2023–27: what one match (and one ball) is worth | made (p025, 30 Nov): Cricket Money #3, MUSIC ONLY (Make paused). ₹48,390(.5) cr, 410 matches, 2023–27 (ESPNcricinfo ×2, Quint, CricTracker); prev ₹16,347.5 cr 2018–22, 2.96x (ESPNcricinfo ×2; Zee "three times"); ₹118.02 cr per match (ESPNcricinfo, Quint "a little over Rs 118 crore"); ₹118.02 cr ÷ 240 balls = ₹49.2 lakh (computed; Deccan Herald headline "Rs 49 lakh"); Disney Star TV ₹23,575 cr, Viacom18 digital ₹23,758 cr (ESPNcricinfo ×2); per match IPL $15.11M vs EPL $11.34M, NFL $35.07M (ESPNcricinfo via Forbes/The Athletic; Quint "second after NFL"); 50% to franchises (Quint, CricTracker, Zee); mostly equal split, small performance-linked share (Business Standard 30 Oct 2026 "10 per cent linked to performance"; Swarajya 2021 45% equal + 5% performance); ~₹500 cr a team a year (ESPNcricinfo 2022 estimate; Zee projection). Not used: Arthnova's ₹229 cr per team (doesn't reconcile). Remake as a voiced version after the Make reset if the owner wants |
 | C-4 | Players | One Kohli Instagram post vs a full IPL season salary (old idea 20; verify both) | idea |
 | C-5 | WPL | Women's Premier League: five teams sold for ₹4,670 cr in 2023 (verify); what they earn | idea |
 | C-6 | History | 1983 World Cup: what the winners were paid, and how money was raised for them (verify) | idea |
 | C-7 | Rise & fall | Kochi Tuskers: the IPL team that lasted one season (old idea 23) | made: long_003 (27 Nov, 3:55). $333.33M bid, 21 Mar 2010, second to Sahara's $370M Pune (ESPNcricinfo, Wikipedia); ~₹1,533 cr (Wikipedia); RR $67M in 2008 (p019 sources); Modi posts shareholding 11 Apr, Tharoor denies a personal stake, resigns 18 Apr, Pushkar gives up 4.7% sweat equity, Modi suspended 26 Apr (ESPNcricinfo timeline, Business Standard); 2011: 6 W 8 L, 8th of 10 (Wikipedia, Business Standard, ESPN, Onmanorama); terminated 19 Sep 2011, ₹153.34 cr guarantee cashed (Wikipedia, LiveLaw, Onmanorama); arbitration 2012, award 2015: KCPL ~₹385 cr (ESPN, WION), RSW ₹153.34 cr (LiveLaw, ESPN); Bombay HC Justice R I Chagla, Jun 2025, ₹538 cr, BCCI had kept accepting payments after the deadline (LiveLaw, Business Standard, ESPN); six weeks to appeal (ESPN, Onmanorama). Appeal hearing reported only by Fox Mandal: not used |
 | C-8 | Tech | What DRS/ball-tracking costs per match, and who pays (verify) | idea |
 | C-9 | Auction | Auction week: does a ₹25 cr player really get ₹25 cr? (tax, how it's paid; scan 5 outlier 88x) — make Mon 14 Dec, before the 16 Dec auction | idea |
+| C-11 | Teams | "Lose every match, still ₹400 crore?" How an IPL team makes money even in last place (scan 6: 372x on a tiny channel). Partly covered by p025's twist; make it the auction-week follow-up with sponsorship + ticket share (verify) | idea |
 | C-10 | Auction | Carousel cheat sheet: every team's purse left for the 16 Dec auction (₹297.95 cr, 66 slots; refresh figures first) — candidate for a Sunday carousel slot | idea |
 
 **Who Keeps What (Wednesdays; the weekly 60–90 s deep reel)**
@@ -244,6 +274,7 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 | W-5 | Your food-delivery order: restaurant, platform, delivery partner, GST (public filings only; owner OK) | idea |
 | W-6 | A cab ride: driver vs platform vs taxes (public data only) | idea |
 | W-7 | IRCTC again (old idea 49) / gold jewellery making charges / medicine MRP | idea |
+| W-9 | The ATM room you walk past: what the bank pays in rent vs what the owner earns (scan 6: 11.1M, 85x; verify with public rent data) | idea |
 | W-8 | Winner remake of p014 ("is that legal?"): service charge | made (p021, 25 Nov): Who Keeps What #1 (deep reel, 55.8 s). ₹2,000 food + 5% GST ₹100 (ClearTax, Razorpay) + 10% service charge ₹200 ("generally 10%", PTI via ThePrint/Business Today 2022) + GST on it ₹10 = ₹2,310; CCPA 4 Jul 2022: no service charge by default, no GST on the total (Business Today, ThePrint); Delhi HC single judge 28 Mar 2025: voluntary, unfair trade practice, ₹1 lakh costs each on NRAI/FHRAI to CCPA (LiveLaw, SCC Online, News On AIR), no material it reaches staff (Business Standard, Bar and Bench); division bench 19 Nov 2026: no interim relief, appeal admitted (Business Standard, Bar and Bench); NCH 1915. Next Who Keeps What: W-1 flight ticket or W-3 LPG |
 
 **India Built This (Thursdays; history test, 4 reels before a verdict)**
@@ -256,6 +287,7 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 | H-5 | Mumbai's dabbawalas: a near-zero-error system with no app (old idea 7) | idea |
 | H-6 | Konark's wheels that tell the time (verify how) | idea |
 | H-7 | Pamban bridge: 1914 and its 2025 vertical-lift replacement | idea |
+| H-9 | One odd design detail of a famous monument (scan 6 pattern: "why does this tunnel swerve?"); candidates: Meenakshi temple's gopurams, Golconda's clap acoustics (verify) | idea |
 | H-8 | How a trading company ended up ruling India: the East India Company's start (verify capital and dates) | planned: long_004 (Fri 4 Dec, teased in long_003) |
 
 **Space Money / Sport Money (alternate Sundays; space is a 4-reel test; other sports run as "SPORT MONEY #n" from 29 Nov)**
