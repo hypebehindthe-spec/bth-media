@@ -38,12 +38,13 @@ Updated by the daily run on Mondays and Thursdays from the Make "insights" pull.
 |---|---|---|---|---|---|
 | long_001 | The Nirma Story: How a Bicycle Salesman Beat HUL | YLu389so9LY | https://youtu.be/YLu389so9LY | 2026-11-15 | p011, p012 (Related video to be set once the owner's YouTube verification clears) |
 | long_002 | F1 Banned Tech Explained: 6 Tricks Too Clever to Keep | X_nu1WJxYcU | https://youtu.be/X_nu1WJxYcU | 2026-11-21 | p017 (owner sets Related video) |
-| long_003 | Kochi Tuskers: The IPL Team That Played Just 14 Matches | (waiting for owner's link) | — | ready 2026-11-27 | p023 (Sat 28 Nov, owner sets Related video) |
+| long_003 | Kochi Tuskers: The IPL Team That Played Just 14 Matches | (owner uploaded 1 Dec; link not yet given) | — | 2026-12-01 | p023 (Sat 28 Nov, owner sets Related video) |
 
 ## Followers / subscribers (owner-reported)
 | Date | Instagram followers | YouTube subscribers | Note |
 |---|---|---|---|
 | 2026-11-14 | 1 (the owner) | 2 | After 10 posts / 9 Shorts. Views come entirely from non-followers. |
+| 2026-12-01 | 5 | 2 | After 25 posts (p019 Rajasthan Royals: 8 shares) and 2 long videos uploaded. YouTube subscribers flat. |
 
 ## What's working / what isn't (30 Nov, 21 mapped reels + 4 unmapped copies)
 - **Cricket money breaks out.** p019 Rajasthan Royals (Cricket Money #1) has 451 views, 381 reach and **8 shares (2.10% sends per reach)** at 91 h: 3.5x the IG median (129.5) and more shares than the other 20 reels combined (5). Pattern: a team everyone knows + "bought for X, worth Y" + guess.
