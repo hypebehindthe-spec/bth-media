@@ -1,0 +1,308 @@
+{
+ "out": "posts/post_027.mp4",
+ "voice": "audio/post_027_silent.wav",
+ "mood": "drive",
+ "seed": 3127,
+ "cuts": [
+  7,
+  17,
+  25,
+  34,
+  38.5,
+  46.5,
+  54.5,
+  61.5,
+  68.0,
+  77.0
+ ],
+ "beats": [
+  {
+   "say": "You paid about 7,500 rupees for your flight. So why did IndiGo lose money on you?",
+   "lines": [
+    [
+     "WHO KEEPS WHAT #2",
+     "Y"
+    ],
+    [
+     "₹7,500 flight ticket",
+     "y"
+    ],
+    [
+     "IndiGo kept: less than ₹0",
+     "w"
+    ],
+    [
+     "So where did it go?",
+     "s"
+    ]
+   ],
+   "art": [
+    "✈️",
+    "coin:₹"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "Here's the real average. From July to September 2026, IndiGo flew 27.5 million people and earned 20,652 crore rupees in fares. That's 7,510 rupees a ticket.",
+   "lines": [
+    [
+     "Average fare per flyer",
+     "Y"
+    ],
+    [
+     "₹7,510",
+     "y"
+    ],
+    [
+     "27.5 million flyers · Jul to Sep 2026",
+     "s"
+    ],
+    [
+     "₹20,652 cr fares ÷ 27.5M · IndiGo Q2 FY27 results",
+     "g"
+    ]
+   ],
+   "art": [
+    "🎫",
+    "🧳"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "और ऊपर से, economy ticket पर 5 percent GST सरकार को जाता है, plus airport और security fees.",
+   "lines": [
+    [
+     "First, the government",
+     "Y"
+    ],
+    [
+     "+5% GST",
+     "y"
+    ],
+    [
+     "plus airport and security fees",
+     "s"
+    ],
+    [
+     "GST on economy tickets · Razorpay, Axis Bank",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏛️",
+    "coin:%"
+   ],
+   "bg": "mint",
+   "cap": "On top of that, 5% GST on an economy ticket goes to the government, plus airport and security fees.",
+   "count": false
+  },
+  {
+   "say": "Then the extras. Seats, bags and meals added about 900 rupees per flyer. With cargo and the rest, roughly 8,500 rupees came in for each of you.",
+   "lines": [
+    [
+     "Seats, bags, meals",
+     "Y"
+    ],
+    [
+     "+₹902",
+     "y"
+    ],
+    [
+     "Total in: about ₹8,500 per flyer",
+     "s"
+    ],
+    [
+     "₹2,481 cr ancillary; ₹23,364 cr revenue ÷ 27.5M",
+     "g"
+    ]
+   ],
+   "art": [
+    "💺",
+    "🍱",
+    "🧳"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "अब देखो, ये पैसा जाता कहाँ है।",
+   "lines": [
+    [
+     "Now watch",
+     "Y"
+    ],
+    [
+     "where it goes",
+     "y"
+    ]
+   ],
+   "art": [
+    "👀",
+    "coin:₹"
+   ],
+   "bg": "coral",
+   "cap": "Now watch where this money goes.",
+   "count": false
+  },
+  {
+   "say": "The biggest cost is fuel. 3,624 rupees per flyer, up 67 percent in a year. That's 38 of every 100 rupees IndiGo spent.",
+   "lines": [
+    [
+     "Cost 1: fuel",
+     "Y"
+    ],
+    [
+     "₹3,624",
+     "y"
+    ],
+    [
+     "per flyer · up 67% in a year",
+     "s"
+    ],
+    [
+     "₹9,966.8 cr fuel ÷ 27.5M · IndiGo Q2 FY27",
+     "g"
+    ]
+   ],
+   "art": [
+    "⛽",
+    "🛢️"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "Then everything else. Plane leases, pilots and crew, maintenance, airport charges. Another 5,899 rupees.",
+   "lines": [
+    [
+     "Cost 2: everything else",
+     "Y"
+    ],
+    [
+     "₹5,899",
+     "y"
+    ],
+    [
+     "leases · crew · maintenance · airports",
+     "s"
+    ],
+    [
+     "₹16,221.6 cr non-fuel costs ÷ 27.5M",
+     "g"
+    ]
+   ],
+   "art": [
+    "🛫",
+    "🔧",
+    "👩‍✈️"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "Add it up. IndiGo spent 9,523 rupees to fly each of you, against roughly 8,500 coming in.",
+   "lines": [
+    [
+     "Spent per flyer",
+     "Y"
+    ],
+    [
+     "₹9,523",
+     "y"
+    ],
+    [
+     "Came in: about ₹8,500",
+     "s"
+    ],
+    [
+     "₹26,188.4 cr total costs ÷ 27.5M",
+     "g"
+    ]
+   ],
+   "art": [
+    "📉",
+    "coin:₹"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "मतलब हर passenger पर, IndiGo ने 683 rupees गंवाए।",
+   "lines": [
+    [
+     "IndiGo kept",
+     "Y"
+    ],
+    [
+     "minus ₹683",
+     "y"
+    ],
+    [
+     "per flyer, after other income like interest",
+     "s"
+    ],
+    [
+     "Net loss ₹1,879 cr ÷ 27.5M · Q2 FY27",
+     "g"
+    ]
+   ],
+   "art": [
+    "😬",
+    "📉"
+   ],
+   "bg": "coral",
+   "cap": "So on every passenger, IndiGo lost ₹683.",
+   "count": false
+  },
+  {
+   "say": "And fares did go up. IndiGo earned 34 percent more per passenger kilometre. It's still the third loss in a row, because of costly fuel and a weaker rupee.",
+   "lines": [
+    [
+     "Fares per km",
+     "Y"
+    ],
+    [
+     "+34%",
+     "y"
+    ],
+    [
+     "Still a 3rd loss in a row",
+     "s"
+    ],
+    [
+     "Costly fuel + weaker rupee · company statement",
+     "g"
+    ]
+   ],
+   "art": [
+    "📈",
+    "⛽"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "Send this to the friend who says airlines are looting us. Fares: too high, or still too low? One money breakdown every week. Follow for number three.",
+   "lines": [
+    [
+     "WHO KEEPS WHAT",
+     "Y"
+    ],
+    [
+     "Fares: too high,",
+     "y"
+    ],
+    [
+     "or too low?",
+     "y"
+    ],
+    [
+     "Follow for #3",
+     "W"
+    ]
+   ],
+   "art": [
+    "✈️",
+    "🤔"
+   ],
+   "bg": "sun",
+   "count": false
+  }
+ ]
+}
