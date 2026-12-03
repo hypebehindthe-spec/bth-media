@@ -28,10 +28,13 @@ Updated by the daily run on Mondays and Thursdays from the Make "insights" pull.
 | 024 | Chess World Championship: one win pays ₹1.86 crore, so why is nobody risking it? | Sport Money #1 | illustrated, Hindi mix voice (Devanagari, accent-checked) | You + contrarian question + rupee number + why? | 74 STRONG | 39.9 | – | – | – | – | – | – | – | – | made 29 Nov (pending approval, time-sensitive to 12 Dec) |
 | 025 | IPL media rights: ₹118 crore a match, ₹49 lakh a ball | Cricket Money #3 | illustrated, MUSIC ONLY (Make paused, no voice) | You + rupee number + who's paying and why? | 75 STRONG | 38.4 | – | – | – | – | – | – | – | – | made 30 Nov (pending approval) |
 | 022 | Kallanai: a 2,000-year-old dam built of uncut stones, still in use | India Built This #2 | illustrated + 2 Commons photos, MUSIC ONLY (voice failed: 5 empty Gemini takes) | You + "cement vs only stones" + how? | 68 WORKABLE | 33.4 | – | – | – | – | – | – | – | – | made 26 Nov |
+| 028 | Delhi iron pillar: 1,600 years in the rain, no rust. Why? | India Built This #3 | illustrated + 1 public-domain Commons photo (2 crops), MUSIC ONLY (Make paused, no voice) | You + local landmark (Qutub Minar) + why? | 56 WORKABLE | 38.4 | – | – | – | – | – | – | – | – | made 3 Dec (pending approval; re-voice after the 5 Dec reset) |
 | IG 21 Nov 17:02 | Unmapped reel (likely the owner's hand-posted long_002 Instagram Part 1) | F1 long | vertical long cut | – | – | – | 138 | 123 | 8.6 | 71.4 | 0 | 0 | 0.00 | – | 2026-11-26 |
 | IG 18002440472820619 | Early copy posted 25 Nov 18:51 IST by a failed run (one of p019–p021; re-posts above) | ? | – | – | – | – | 119 | 112 | 5.4 | 59.6 | 0 | 0 | 0.00 | – | 2026-11-30 |
 | IG 17951071431358541 | Early copy posted 25 Nov 12:49 IST by a failed run (one of p019–p021) | ? | – | – | – | – | 231 | 207 | 11.7 | 46.2 | 0 | 0 | 0.00 | – | 2026-11-30 |
 | IG 17893532889619912 | Early copy posted 23 Nov 18:55 IST by the failed p019 run (most likely p019) | ? | – | – | – | – | 148 | 129 | 8.8 | 59.8 | 0 | 0 | 0.00 | – | 2026-11-30 |
+
+**3 Dec (Thu): insights pull skipped.** Make is paused until 4 Dec 18:58 UTC, and no new reel has gone out since Monday (p022–p027 are approved but blocked), so there is nothing new to measure. Next pull Mon 7 Dec.
 
 ## Long videos (owner uploads by hand; include these ids in every insights pull)
 | # | Title | YouTube id | Link | Uploaded | Shorts pointing to it |
