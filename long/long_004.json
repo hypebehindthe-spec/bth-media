@@ -1,0 +1,909 @@
+{
+ "out": "long/long_004.mp4",
+ "title_bar": {
+  "brand": "BEHIND THE HYPE",
+  "line1": "CAME TO TRADE.",
+  "line2": "STAYED TO RULE.",
+  "sub": "East India Company · 1600–1874"
+ },
+ "mood": "dark",
+ "seed": 404,
+ "ig_tag": "EAST INDIA COMPANY · PART {n}",
+ "sections": [
+  {
+   "chapter": "A shop that took a country",
+   "bg": "sun",
+   "voice": "audio/long_004_s1.wav",
+   "beats": [
+    {
+     "say": "Imagine a company that came to India to buy pepper and cotton. One hundred and fifty years later, it was collecting the taxes.",
+     "lines": [
+      [
+       "INDIA BUILT THIS",
+       "Y"
+      ],
+      [
+       "Came to trade.",
+       "w"
+      ],
+      [
+       "Stayed to rule.",
+       "y"
+      ],
+      [
+       "East India Company · 1600–1874",
+       "s"
+      ]
+     ],
+     "art": [
+      "⛵",
+      "🌶️"
+     ]
+    },
+    {
+     "say": "It had its own army. Bigger than the British Army itself.",
+     "lines": [
+      [
+       "Its own army",
+       "y"
+      ],
+      [
+       "bigger than Britain's",
+       "w"
+      ]
+     ],
+     "art": [
+      "⚔️",
+      "🏰"
+     ]
+    },
+    {
+     "say": "सोचो, एक दुकान... जो पूरा देश चलाने लगी।",
+     "lines": [
+      [
+       "A shop",
+       "y"
+      ],
+      [
+       "that ran a country",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏪",
+      "🗺️"
+     ],
+     "cap": "Think about it: a shop that started running a whole country.",
+     "count": false
+    },
+    {
+     "say": "So how does a trading company end up ruling India? It didn't happen in one battle. It happened one deal at a time.",
+     "lines": [
+      [
+       "How?",
+       "y"
+      ],
+      [
+       "one deal at a time",
+       "W"
+      ]
+     ],
+     "art": [
+      "📜",
+      "🤝"
+     ]
+    },
+    {
+     "say": "And the strangest part comes right at the end. Stay for that.",
+     "lines": [
+      [
+       "The twist",
+       "y"
+      ],
+      [
+       "is at the end",
+       "w"
+      ]
+     ],
+     "art": [
+      "⏳"
+     ]
+    },
+    {
+     "say": "It starts in London, on the last day of the year sixteen hundred. Queen Elizabeth the First signs a charter.",
+     "lines": [
+      [
+       "31 Dec 1600",
+       "y"
+      ],
+      [
+       "a royal charter",
+       "w"
+      ],
+      [
+       "Queen Elizabeth I",
+       "s"
+      ]
+     ],
+     "art": [
+      "📜",
+      "👑"
+     ],
+     "count": false
+    },
+    {
+     "say": "It gives a group of London merchants the sole right to English trade with the East. Everything from Africa's southern tip all the way to South America's.",
+     "lines": [
+      [
+       "The sole right",
+       "y"
+      ],
+      [
+       "to English trade with the East",
+       "w"
+      ],
+      [
+       "Cape of Good Hope to Cape Horn",
+       "s"
+      ]
+     ],
+     "art": [
+      "🗺️",
+      "⛵"
+     ]
+    },
+    {
+     "say": "Investors bought shares. Hundreds of them came to its meetings. यानी ये एक public company थी, सरकार नहीं।",
+     "lines": [
+      [
+       "A company",
+       "y"
+      ],
+      [
+       "with shareholders",
+       "w"
+      ],
+      [
+       "not a government",
+       "s"
+      ]
+     ],
+     "art": [
+      "📈",
+      "👥"
+     ],
+     "cap": "Meaning this was a public company, not a government."
+    }
+   ]
+  },
+  {
+   "chapter": "Begging at the Mughal court",
+   "bg": "mint",
+   "voice": "audio/long_004_s2.wav",
+   "beats": [
+    {
+     "say": "Now picture India at the time. The Mughal Empire was one of the richest powers on earth.",
+     "lines": [
+      [
+       "The Mughals",
+       "y"
+      ],
+      [
+       "one of the richest powers on earth",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏰",
+      "🐘"
+     ]
+    },
+    {
+     "say": "And the English? They were small traders asking for permission.",
+     "lines": [
+      [
+       "The English",
+       "y"
+      ],
+      [
+       "asking for permission",
+       "w"
+      ]
+     ],
+     "art": [
+      "🙏",
+      "⛵"
+     ]
+    },
+    {
+     "say": "In 1615, King James sent an ambassador, Sir Thomas Roe, to Emperor Jahangir's court. He stayed until 1619.",
+     "lines": [
+      [
+       "1615–1619",
+       "y"
+      ],
+      [
+       "an ambassador at Jahangir's court",
+       "w"
+      ],
+      [
+       "Sir Thomas Roe",
+       "s"
+      ]
+     ],
+     "art": [
+      "🏰",
+      "📜"
+     ],
+     "count": false
+    },
+    {
+     "say": "चार साल की मेहनत, और मिला क्या? बस Surat में एक trading post.",
+     "lines": [
+      [
+       "4 years",
+       "y"
+      ],
+      [
+       "one trading post",
+       "w"
+      ],
+      [
+       "Surat",
+       "s"
+      ]
+     ],
+     "art": [
+      "⚓",
+      "🏪"
+     ],
+     "cap": "Four years of effort, and what did he get? Just a trading post in Surat."
+    },
+    {
+     "say": "No monopoly. No land. Just lower customs duties and protection for their goods.",
+     "lines": [
+      [
+       "No monopoly",
+       "y"
+      ],
+      [
+       "no land",
+       "w"
+      ]
+     ],
+     "art": [
+      "📦",
+      "⚖️"
+     ]
+    },
+    {
+     "say": "Then came a wedding gift. In 1662, King Charles the Second married a Portuguese princess, and Bombay came with her dowry.",
+     "lines": [
+      [
+       "Bombay",
+       "y"
+      ],
+      [
+       "part of a dowry",
+       "w"
+      ],
+      [
+       "Catherine of Braganza · 1662",
+       "s"
+      ]
+     ],
+     "art": [
+      "💍",
+      "🏝️"
+     ]
+    },
+    {
+     "say": "The king didn't want the trouble. In 1668, he handed Bombay to the Company. The rent? Ten pounds a year.",
+     "lines": [
+      [
+       "£10",
+       "y"
+      ],
+      [
+       "a year, for Bombay",
+       "w"
+      ],
+      [
+       "Royal Charter · 1668",
+       "s"
+      ]
+     ],
+     "art": [
+      "🏝️",
+      "coin:£"
+     ],
+     "circle": 1
+    },
+    {
+     "say": "Ten pounds. For what's now one of the most expensive cities in the world.",
+     "lines": [
+      [
+       "£10 a year",
+       "y"
+      ],
+      [
+       "for Mumbai",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏙️",
+      "coin:£"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "The battle that was bought",
+   "bg": "coral",
+   "voice": "audio/long_004_s3.wav",
+   "beats": [
+    {
+     "say": "For a hundred years, the Company mostly traded. Then, in Bengal, it saw a chance.",
+     "lines": [
+      [
+       "Bengal",
+       "y"
+      ],
+      [
+       "the richest province",
+       "w"
+      ]
+     ],
+     "art": [
+      "🌾",
+      "🧵"
+     ]
+    },
+    {
+     "say": "June twenty-third, seventeen fifty-seven. A village called Plassey.",
+     "lines": [
+      [
+       "23 June 1757",
+       "y"
+      ],
+      [
+       "Plassey, Bengal",
+       "w"
+      ]
+     ],
+     "art": [
+      "⚔️",
+      "🌳"
+     ],
+     "count": false
+    },
+    {
+     "say": "On one side, the Nawab of Bengal, Siraj-ud-Daulah, with about fifty thousand men.",
+     "lines": [
+      [
+       "50,000",
+       "y"
+      ],
+      [
+       "the Nawab's army",
+       "w"
+      ]
+     ],
+     "art": [
+      "🐘",
+      "⚔️"
+     ]
+    },
+    {
+     "say": "On the other, Robert Clive, with about three thousand. Most of them Indian sepoys.",
+     "lines": [
+      [
+       "3,000",
+       "y"
+      ],
+      [
+       "the Company's force",
+       "w"
+      ],
+      [
+       "about 2,100 were sepoys",
+       "s"
+      ]
+     ],
+     "art": [
+      "⚔️",
+      "🛡️"
+     ]
+    },
+    {
+     "say": "Fifty thousand against three thousand. Should have been easy, right?",
+     "lines": [
+      [
+       "50,000 vs 3,000",
+       "y"
+      ],
+      [
+       "who wins?",
+       "w"
+      ]
+     ],
+     "art": [
+      "⚖️"
+     ]
+    },
+    {
+     "say": "पर लड़ाई से पहले ही सौदा हो चुका था।",
+     "lines": [
+      [
+       "The deal",
+       "y"
+      ],
+      [
+       "was done before the battle",
+       "w"
+      ]
+     ],
+     "art": [
+      "🤝",
+      "📜"
+     ],
+     "cap": "But the deal had been done before the fight began."
+    },
+    {
+     "say": "Clive had promised the Nawab's own commander, Mir Jafar, the throne. With help from Bengal's richest bankers, the Jagat Seths.",
+     "lines": [
+      [
+       "Mir Jafar",
+       "y"
+      ],
+      [
+       "was promised the throne",
+       "w"
+      ],
+      [
+       "backed by the Jagat Seth bankers",
+       "s"
+      ]
+     ],
+     "art": [
+      "👑",
+      "coin:₹"
+     ]
+    },
+    {
+     "say": "On the day, Mir Jafar held his troops back. The Nawab's army fell apart. The Company lost just twenty-two men.",
+     "lines": [
+      [
+       "22",
+       "y"
+      ],
+      [
+       "Company soldiers killed",
+       "w"
+      ],
+      [
+       "Britannica",
+       "g"
+      ]
+     ],
+     "art": [
+      "🏳️",
+      "⚔️"
+     ]
+    },
+    {
+     "say": "Eight years later, in 1765, the Mughal emperor Shah Alam the Second gave the Company the right to collect the revenue of Bengal, Bihar and Orissa.",
+     "lines": [
+      [
+       "1765",
+       "y"
+      ],
+      [
+       "the right to collect the taxes",
+       "w"
+      ],
+      [
+       "Bengal · Bihar · Orissa",
+       "s"
+      ]
+     ],
+     "art": [
+      "📜",
+      "coin:₹"
+     ],
+     "count": false,
+     "circle": 1
+    },
+    {
+     "say": "A trading company now had a tax department.",
+     "lines": [
+      [
+       "Traders",
+       "y"
+      ],
+      [
+       "became tax collectors",
+       "w"
+      ]
+     ],
+     "art": [
+      "🧾",
+      "🏪"
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "An army, a famine, a bailout",
+   "bg": "lilac",
+   "voice": "audio/long_004_s4.wav",
+   "beats": [
+    {
+     "say": "With the taxes came an army. By the early eighteen hundreds, the Company had about a quarter of a million soldiers.",
+     "lines": [
+      [
+       "250,000+",
+       "y"
+      ],
+      [
+       "soldiers on the payroll",
+       "w"
+      ],
+      [
+       "National Army Museum; History",
+       "g"
+      ]
+     ],
+     "art": [
+      "⚔️",
+      "🛡️"
+     ]
+    },
+    {
+     "say": "Bigger than the British Army itself.",
+     "lines": [
+      [
+       "Bigger",
+       "y"
+      ],
+      [
+       "than the British Army",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏰",
+      "⚔️"
+     ]
+    },
+    {
+     "say": "But taxes don't feed people. In 1770, the rains failed, and a terrible famine hit Bengal.",
+     "lines": [
+      [
+       "1770",
+       "y"
+      ],
+      [
+       "famine in Bengal",
+       "w"
+      ]
+     ],
+     "art": [
+      "🌾",
+      "☀️"
+     ],
+     "count": false
+    },
+    {
+     "say": "कंपनी के अपने directors ने माना कि Bengal की एक तिहाई आबादी मर गई।",
+     "lines": [
+      [
+       "One in three",
+       "y"
+      ],
+      [
+       "dead, by the Company's own estimate",
+       "w"
+      ]
+     ],
+     "art": [
+      "🕯️"
+     ],
+     "cap": "The Company's own directors estimated that a third of Bengal's people had died."
+    },
+    {
+     "say": "Historians still argue about the real number. Even the lowest estimates run past a million people. And the tax collection didn't stop.",
+     "lines": [
+      [
+       "1 million+",
+       "y"
+      ],
+      [
+       "dead, even in the lowest estimates",
+       "w"
+      ],
+      [
+       "tax collection didn't stop",
+       "s"
+      ]
+     ],
+     "art": [
+      "🧾",
+      "🕯️"
+     ]
+    },
+    {
+     "say": "Here's the irony. Just two years later, the Company itself was nearly broke.",
+     "lines": [
+      [
+       "Nearly broke",
+       "y"
+      ],
+      [
+       "two years later",
+       "w"
+      ]
+     ],
+     "art": [
+      "📉",
+      "coin:£"
+     ]
+    },
+    {
+     "say": "Its officers had got rich. Its shareholders had been paid. But the Company had to go to the British government and ask for a loan.",
+     "lines": [
+      [
+       "A bailout",
+       "y"
+      ],
+      [
+       "from the government",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏦",
+      "🙏"
+     ]
+    },
+    {
+     "say": "The price of that loan was control. The Regulating Act of 1773 put a Governor-General over its Indian lands, and London started watching.",
+     "lines": [
+      [
+       "1773",
+       "y"
+      ],
+      [
+       "the Regulating Act",
+       "w"
+      ],
+      [
+       "the government steps in",
+       "s"
+      ]
+     ],
+     "art": [
+      "📜",
+      "⚖️"
+     ],
+     "count": false
+    }
+   ]
+  },
+  {
+   "chapter": "Nationalised, then for sale",
+   "bg": "sky",
+   "voice": "audio/long_004_s5.wav",
+   "beats": [
+    {
+     "say": "From there, the government took a bite at a time. In 1813, Parliament ended the Company's monopoly on trade with India.",
+     "lines": [
+      [
+       "1813",
+       "y"
+      ],
+      [
+       "the trade monopoly ends",
+       "w"
+      ]
+     ],
+     "art": [
+      "📜",
+      "⛵"
+     ],
+     "count": false
+    },
+    {
+     "say": "Then came 1857. Indian soldiers in the Company's army rose up, and the revolt spread across the north.",
+     "lines": [
+      [
+       "1857",
+       "y"
+      ],
+      [
+       "the great revolt",
+       "w"
+      ]
+     ],
+     "art": [
+      "🔥",
+      "⚔️"
+     ],
+     "count": false
+    },
+    {
+     "say": "In 1858, the British Crown took over the Company's Indian lands, its army and its government. India was now ruled directly from London.",
+     "lines": [
+      [
+       "1858",
+       "y"
+      ],
+      [
+       "the Crown takes over",
+       "w"
+      ]
+     ],
+     "art": [
+      "👑",
+      "🗺️"
+     ],
+     "count": false
+    },
+    {
+     "say": "And on the first of June, 1874, Parliament formally dissolved the East India Company.",
+     "lines": [
+      [
+       "1 June 1874",
+       "y"
+      ],
+      [
+       "the Company is dissolved",
+       "w"
+      ]
+     ],
+     "art": [
+      "📜",
+      "🕯️"
+     ],
+     "count": false
+    },
+    {
+     "say": "अब असली twist सुनो।",
+     "lines": [
+      [
+       "Now",
+       "y"
+      ],
+      [
+       "the real twist",
+       "w"
+      ]
+     ],
+     "art": [
+      "🎁"
+     ],
+     "cap": "Now hear the real twist."
+    },
+    {
+     "say": "Around 2005, an Indian-born businessman in London, Sanjiv Mehta, bought control of the companies that held the East India Company name.",
+     "lines": [
+      [
+       "2005",
+       "y"
+      ],
+      [
+       "an Indian-born businessman",
+       "w"
+      ],
+      [
+       "buys the East India Company name",
+       "s"
+      ]
+     ],
+     "art": [
+      "🏷️",
+      "🤝"
+     ],
+     "count": false
+    },
+    {
+     "say": "In 2010 he relaunched it as a luxury shop selling tea and chocolate, with a flagship on New Bond Street in Mayfair.",
+     "lines": [
+      [
+       "2010",
+       "y"
+      ],
+      [
+       "tea and chocolate",
+       "w"
+      ],
+      [
+       "New Bond Street, Mayfair",
+       "s"
+      ]
+     ],
+     "art": [
+      "🫖",
+      "🍫"
+     ],
+     "count": false
+    },
+    {
+     "say": "और फिर? October 2025 में उसकी main company ने liquidators बुला लिए। Store बंद, website बंद।",
+     "lines": [
+      [
+       "Oct 2025",
+       "y"
+      ],
+      [
+       "liquidators appointed",
+       "w"
+      ],
+      [
+       "shop and website shut",
+       "s"
+      ]
+     ],
+     "art": [
+      "🏪",
+      "🔒"
+     ],
+     "cap": "And then? In October 2025 its main company appointed liquidators. Store shut, website down.",
+     "count": false
+    },
+    {
+     "say": "Mehta says the brand itself is still alive and he plans a comeback. So the company that once ran India is, once again, fighting to survive.",
+     "lines": [
+      [
+       "Again",
+       "y"
+      ],
+      [
+       "fighting to survive",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏷️",
+      "⏳"
+     ]
+    },
+    {
+     "say": "Next week, a brand story: a British motorcycle company that died, and the Indian factory that kept its name alive. Subscribe so you don't miss it.",
+     "lines": [
+      [
+       "Next week",
+       "y"
+      ],
+      [
+       "a British bike, saved by India",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏍️",
+      "🔔"
+     ]
+    },
+    {
+     "say": "And tell us in the comments: was the East India Company a business, or a government in disguise?",
+     "lines": [
+      [
+       "Business",
+       "y"
+      ],
+      [
+       "or a government in disguise?",
+       "w"
+      ]
+     ],
+     "art": [
+      "🤔",
+      "💬"
+     ]
+    }
+   ]
+  }
+ ]
+}

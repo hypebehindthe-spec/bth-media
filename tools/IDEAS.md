@@ -288,7 +288,7 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 | H-6 | Konark's wheels that tell the time (verify how) | idea |
 | H-7 | Pamban bridge: 1914 and its 2025 vertical-lift replacement | idea |
 | H-9 | One odd design detail of a famous monument (scan 6 pattern: "why does this tunnel swerve?"); candidates: Meenakshi temple's gopurams, Golconda's clap acoustics (verify) | idea |
-| H-8 | How a trading company ended up ruling India: the East India Company's start (verify capital and dates) | planned: long_004 (Fri 4 Dec, teased in long_003) |
+| H-8 | How a trading company ended up ruling India: the East India Company's start (verify capital and dates) | made: long_004 script, spec and thumbnail (4 Dec); VOICE + BUILD PENDING (Make paused), Sat 5 Dec run. Facts and sources: long/long_004_upload.md |
 
 **Space Money / Sport Money (alternate Sundays; space is a 4-reel test; other sports run as "SPORT MONEY #n" from 29 Nov)**
 | # | Idea | Status |
@@ -312,7 +312,8 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 | long_001 (14 Nov) | Nirma story | p011, p012 |
 | long_002 (20 Nov) | F1's banned tricks: fan car, six wheels, mass damper, F-duct, £1 Brawn team, DAS, 2026 active aero | **made (p017), 21 Nov:** the fan car, "This F1 car won its only race. Then it vanished." Kicker "F1 EXPLAINED #1". Reuse audio/long_002_s2 lines where possible; ends "The full story is on our YouTube channel, Behind The Hype." Facts: Brabham BT46B, Gordon Murray, Swedish GP 17 Jun 1978, Lauda won, fan officially "for cooling", withdrawn by Ecclestone after one race (FOCA politics), win stood (Wikipedia BT46, Motor Sport, The Race). Next Tuesday's F1 Explained takes F1-2 (pit stop). |
 | long_003 (27 Nov) | Cricket: Kochi Tuskers, the one-season IPL team (3:55; IG Parts 1–2) | **Short made (p023, Sat 28 Nov):** the twist, "This IPL team played 14 matches. The BCCI was told to pay ₹538 crore." Kicker "CRICKET MONEY #2"; reuse audio/long_003_s4.wav + s5 lines where possible (BCCI kept accepting payments after the deadline; ₹38 crore per match played); ends "The full story is on our YouTube channel, Behind The Hype." Facts and sources: C-7 row |
-| long_004 (Fri 4 Dec, planned) | History: how the East India Company, a trading company, ended up ruling India (H-8; teased at the end of long_003) | — |
+| long_004 (Fri 4 Dec: script/spec/thumb; voice + build Sat 5 Dec) | History: East India Company, "Came to trade. Stayed to rule." 5 voice sections, 760 words | **Short DUE Sat 5 Dec** (after the p022/p025–p028 re-voices and the long_004 voice; if the Gemini cap hits, make it Sun 6 Dec in place of the Sunday slot and say so): "Bombay for £10 a year". Hook idea: "Mumbai was once rented out. For ten pounds a year." Kicker "INDIA BUILT THIS #4". Beats: 1662 dowry (Catherine of Braganza, RCT) → Charles II hands it to the Company, Royal Charter 27 Mar 1668, £10 a year (Wikipedia charter + History of Bombay) → Company's main western base moves there → today one of the world's priciest cities → send test: "the Mumbai friend who complains about rent". Ends "The full story is on our YouTube channel, Behind The Hype." Reuse audio/long_004_s2 lines where possible |
+| long_005 (Fri 11 Dec, planned) | Brand story: Royal Enfield (S9), "a British bike company died; its Indian factory now rules" (teased at the end of long_004; verify every figure) | — |
 
 ## Story reel queue (from 14 Nov; person + turning point + twist; verify everything)
 | # | Story | Hook draft | Status |
@@ -325,7 +326,7 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 | S6 | Rasna | A ₹1 pack that made every Indian summer. Then the founder's... | idea |
 | S7 | Campa Cola | Killed by Coca-Cola. Brought back by Ambani for ₹22 crore. | idea |
 | S8 | Bajaj Chetak | 10-year waiting list. Then Bajaj stopped making it. | idea |
-| S9 | Royal Enfield | A British bike company died. Its Indian factory now rules. | idea (scan 3 outlier 36x) |
+| S9 | Royal Enfield | A British bike company died. Its Indian factory now rules. | planned: long_005 (Fri 11 Dec; teased in long_004) |
 | S10 | Mahindra Scorpio | One ₹600 crore gamble saved Mahindra. | idea (verify the figure; scan 3 outlier 12x) |
 
 ## Winners log
