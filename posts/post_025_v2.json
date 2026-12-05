@@ -1,0 +1,250 @@
+{
+ "out": "posts/post_025_v2.mp4",
+ "voice": "audio/post_025_vo_fit.wav",
+ "mood": "bright",
+ "seed": 3017,
+ "cuts": [
+  7.15,
+  17.71,
+  20.8,
+  26.1,
+  28.97,
+  33.03,
+  37.02,
+  40.35
+ ],
+ "beats": [
+  {
+   "say": "You watch the IPL on your phone, but each match cost someone over 100 crore rupees. So who's paying, and why?",
+   "lines": [
+    [
+     "CRICKET MONEY #3",
+     "Y"
+    ],
+    [
+     "1 IPL match",
+     "y"
+    ],
+    [
+     "= ₹100 crore+",
+     "y"
+    ],
+    [
+     "Who's paying? And why?",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "coin:₹"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "The broadcasters. In 2022, they agreed to pay the BCCI 48,390 crore rupees for five seasons, 2023 to 2027.",
+   "lines": [
+    [
+     "IPL media rights",
+     "Y"
+    ],
+    [
+     "₹48,390 crore",
+     "y"
+    ],
+    [
+     "410 matches · 2023 to 2027",
+     "w"
+    ],
+    [
+     "Disney Star (TV) + Viacom18 (digital) · ESPNcricinfo",
+     "g"
+    ]
+   ],
+   "art": [
+    "📺",
+    "📱"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "सोचो, ये पिछली डील से लगभग तीन गुना है।",
+   "cap": "Think about it: that's almost three times the last deal.",
+   "lines": [
+    [
+     "Last deal, 2018 to 2022",
+     "Y"
+    ],
+    [
+     "₹16,347.5 crore",
+     "y"
+    ],
+    [
+     "New deal: 2.96x",
+     "w"
+    ]
+   ],
+   "art": [
+    "📈",
+    "coin:₹"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "Split it across 410 matches, and one match is worth about 118 crore.",
+   "lines": [
+    [
+     "Per match",
+     "Y"
+    ],
+    [
+     "₹118 crore",
+     "y"
+    ],
+    [
+     "₹48,390 cr ÷ 410 matches",
+     "w"
+    ],
+    [
+     "ESPNcricinfo, The Quint",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏟️",
+    "coin:₹"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "और हर एक गेंद? Around 49 lakh rupees.",
+   "cap": "And every single ball? Around ₹49 lakh.",
+   "lines": [
+    [
+     "Every ball",
+     "Y"
+    ],
+    [
+     "₹49 lakh",
+     "y"
+    ],
+    [
+     "₹118 crore ÷ 240 balls",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "coin:₹"
+   ],
+   "bg": "coral",
+   "count": false
+  },
+  {
+   "say": "Per match, that beats England's Premier League. Only America's NFL pays more.",
+   "lines": [
+    [
+     "Rights per match",
+     "Y"
+    ],
+    [
+     "IPL $15.1M",
+     "y"
+    ],
+    [
+     "Premier League $11.3M · NFL $35.1M",
+     "w"
+    ],
+    [
+     "ESPNcricinfo, via Forbes and The Athletic",
+     "g"
+    ]
+   ],
+   "art": [
+    "⚽",
+    "🏈"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "Now the twist. Half of it goes to the teams, mostly split equally.",
+   "lines": [
+    [
+     "The twist",
+     "Y"
+    ],
+    [
+     "50% to the teams",
+     "y"
+    ],
+    [
+     "mostly split equally",
+     "w"
+    ],
+    [
+     "~₹500 cr a team a year (2022 estimate) · ESPNcricinfo, Business Standard",
+     "g"
+    ]
+   ],
+   "art": [
+    "🤝",
+    "coin:₹"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "मतलब आपकी टीम last आए, तब भी करोड़ों आते रहते हैं।",
+   "cap": "Meaning even if your team finishes last, the crores keep coming.",
+   "lines": [
+    [
+     "Finish last?",
+     "Y"
+    ],
+    [
+     "Still crores",
+     "y"
+    ],
+    [
+     "only a small slice depends on results",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏆",
+    "😴"
+   ],
+   "bg": "lilac",
+   "count": false
+  },
+  {
+   "say": "Send this to the friend who thinks the Premier League is bigger. Every week, one cricket money secret. Follow for number four.",
+   "lines": [
+    [
+     "CRICKET MONEY",
+     "Y"
+    ],
+    [
+     "IPL or Premier League?",
+     "y"
+    ],
+    [
+     "Which one's bigger?",
+     "s"
+    ],
+    [
+     "Follow for #4",
+     "W"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "⚽"
+   ],
+   "bg": "sky",
+   "count": false
+  }
+ ]
+}

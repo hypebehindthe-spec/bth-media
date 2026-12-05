@@ -1,0 +1,236 @@
+{
+ "out": "posts/post_028_v2.mp4",
+ "voice": "audio/post_028_vo.wav",
+ "mood": "chill",
+ "seed": 3028,
+ "cuts": [
+  6.55,
+  11.55,
+  14.85,
+  20.74,
+  26.65,
+  31.0,
+  36.8
+ ],
+ "beats": [
+  {
+   "say": "You've walked past it at Qutub Minar. 1,600 years in the rain, and still no rust. Why?",
+   "lines": [
+    [
+     "INDIA BUILT THIS #3",
+     "Y"
+    ],
+    [
+     "Zero rust",
+     "y"
+    ],
+    [
+     "after 1,600 years of Delhi rain",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏛️",
+    "🌧️"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "Over six tonnes of iron, hammered together by hand under Chandragupta the Second.",
+   "lines": [
+    [
+     "Iron pillar · Delhi",
+     "Y"
+    ],
+    [
+     "6+ tonnes",
+     "y"
+    ],
+    [
+     "7.2 m tall, forge-welded by hand, ~5th century",
+     "w"
+    ],
+    [
+     "Wikipedia, Live History India, The Tribune",
+     "g"
+    ]
+   ],
+   "photo": "img/iron_pillar_top.jpg",
+   "credit": "Photo: Mark A. Wilson, public domain, Wikimedia Commons",
+   "art": [
+    "⚒️"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "Iron और बारिश, मतलब जंग। तो ये बचा कैसे?",
+   "cap": "Iron plus rain means rust. So how did this survive?",
+   "lines": [
+    [
+     "The mystery",
+     "Y"
+    ],
+    [
+     "Iron + rain",
+     "y"
+    ],
+    [
+     "= rust. Every single time?",
+     "w"
+    ]
+   ],
+   "art": [
+    "🌧️",
+    "🔩"
+   ],
+   "bg": "lilac",
+   "count": false
+  },
+  {
+   "say": "The secret: phosphorus. Old smiths used no lime, so lots of it stayed in the iron.",
+   "lines": [
+    [
+     "The secret",
+     "Y"
+    ],
+    [
+     "Phosphorus",
+     "y"
+    ],
+    [
+     "no lime in the furnace, so it stayed in",
+     "w"
+    ],
+    [
+     "modern iron: under 0.05% · Wikipedia, Down To Earth",
+     "g"
+    ]
+   ],
+   "art": [
+    "🔥",
+    "⚒️"
+   ],
+   "bg": "coral",
+   "count": false
+  },
+  {
+   "say": "Twist? It did rust. Within three years, a thin film called misawite formed, and it shields the iron.",
+   "lines": [
+    [
+     "The twist",
+     "Y"
+    ],
+    [
+     "It DID rust",
+     "y"
+    ],
+    [
+     "a film called misawite, within ~3 years",
+     "w"
+    ],
+    [
+     "IIT Kanpur study · Down To Earth, The Tribune",
+     "g"
+    ]
+   ],
+   "art": [
+    "🛡️",
+    "🔬"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "1,600 years में ये layer बस one-twentieth of a millimetre मोटी हुई है।",
+   "cap": "In 1,600 years, that layer has grown just one-twentieth of a millimetre.",
+   "lines": [
+    [
+     "1,600 years later",
+     "Y"
+    ],
+    [
+     "1/20 mm",
+     "y"
+    ],
+    [
+     "the rust became its armour",
+     "w"
+    ],
+    [
+     "Wikipedia, Down To Earth, The Tribune",
+     "g"
+    ]
+   ],
+   "art": [
+    "🛡️",
+    "📏"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "असली नुकसान? हमने किया। Luck के लिए लोग इसे hug करते थे, तो 1997 में fence लगी।",
+   "cap": "What finally hurt it? Us. People hugged it for luck, so in 1997 it got a fence.",
+   "lines": [
+    [
+     "What hurt it?",
+     "Y"
+    ],
+    [
+     "Us.",
+     "y"
+    ],
+    [
+     "hugs for luck wore the film off · fenced in 1997",
+     "w"
+    ],
+    [
+     "Delhi Tourism, The Tribune",
+     "g"
+    ]
+   ],
+   "photo": "img/iron_pillar_base.jpg",
+   "credit": "Photo: Mark A. Wilson, public domain, Wikimedia Commons",
+   "pc": [
+    0.53,
+    0.6,
+    0.62,
+    0.42
+   ],
+   "art": [
+    "🤗"
+   ],
+   "bg": "lilac",
+   "count": false
+  },
+  {
+   "say": "Send this to the friend who walked right past it. Genius or lucky chemistry? One Indian marvel every week. Follow for number four.",
+   "lines": [
+    [
+     "INDIA BUILT THIS",
+     "Y"
+    ],
+    [
+     "Genius or",
+     "y"
+    ],
+    [
+     "lucky chemistry?",
+     "y"
+    ],
+    [
+     "Follow for #4",
+     "W"
+    ]
+   ],
+   "art": [
+    "🏛️",
+    "🧪"
+   ],
+   "bg": "sky",
+   "count": false
+  }
+ ]
+}
