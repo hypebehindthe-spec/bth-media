@@ -13,7 +13,7 @@
   {
    "chapter": "A shop that took a country",
    "bg": "sun",
-   "voice": "audio/long_004_s1.wav",
+   "voice": "audio/long_004_s1b.wav",
    "beats": [
     {
      "say": "Imagine a company that came to India to buy pepper and cotton. One hundred and fifty years later, it was collecting the taxes.",
@@ -341,7 +341,7 @@
   {
    "chapter": "The battle that was bought",
    "bg": "coral",
-   "voice": "audio/long_004_s3.wav",
+   "voice": "audio/long_004_s3b.wav",
    "beats": [
     {
      "say": "For a hundred years, the Company mostly traded. Then, in Bengal, it saw a chance.",
@@ -694,7 +694,7 @@
   {
    "chapter": "Nationalised, then for sale",
    "bg": "sky",
-   "voice": "audio/long_004_s5.wav",
+   "voice": "audio/long_004_s5b.wav",
    "beats": [
     {
      "say": "From there, the government took a bite at a time. In 1813, Parliament ended the Company's monopoly on trade with India.",
