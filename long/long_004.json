@@ -174,6 +174,15 @@
      ],
      "cap": "Meaning this was a public company, not a government."
     }
+   ],
+   "cuts": [
+    9.04,
+    13.56,
+    17.7,
+    25.47,
+    29.75,
+    37.1,
+    46.83
    ]
   },
   {
@@ -336,6 +345,15 @@
       "coin:£"
      ]
     }
+   ],
+   "cuts": [
+    6.35,
+    10.6,
+    20.05,
+    24.8,
+    30.81,
+    39.69,
+    47.7
    ]
   },
   {
@@ -532,6 +550,17 @@
       "🏪"
      ]
     }
+   ],
+   "cuts": [
+    6.62,
+    11.95,
+    17.85,
+    24.05,
+    28.55,
+    31.65,
+    40.55,
+    48.4,
+    58.95
    ]
   },
   {
@@ -689,12 +718,21 @@
      ],
      "count": false
     }
+   ],
+   "cuts": [
+    8.24,
+    10.68,
+    18.11,
+    23.23,
+    31.79,
+    37.2,
+    45.08
    ]
   },
   {
    "chapter": "Nationalised, then for sale",
    "bg": "sky",
-   "voice": "audio/long_004_s5b.wav",
+   "voice": "audio/long_004_s5c.wav",
    "beats": [
     {
      "say": "From there, the government took a bite at a time. In 1813, Parliament ended the Company's monopoly on trade with India.",
@@ -903,6 +941,18 @@
       "💬"
      ]
     }
+   ],
+   "cuts": [
+    8.54,
+    16.73,
+    26.09,
+    31.91,
+    34.08,
+    43.24,
+    51.12,
+    58.27,
+    67.72,
+    76.67
    ]
   }
  ]

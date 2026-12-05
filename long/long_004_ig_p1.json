@@ -1,0 +1,587 @@
+{
+ "out": "long/long_004_ig_p1.mp4",
+ "voice": "long/long_004_ig_p1_voice.wav",
+ "mood": "dark",
+ "seed": 405,
+ "cuts": [
+  9.04,
+  13.56,
+  17.7,
+  25.47,
+  29.75,
+  37.1,
+  46.83,
+  54.35,
+  61.0,
+  65.25,
+  74.7,
+  79.45,
+  85.46,
+  94.34,
+  102.35,
+  107.48,
+  114.4,
+  119.73,
+  125.63,
+  131.83,
+  136.33,
+  139.43,
+  148.33,
+  156.18,
+  166.73,
+  170.2
+ ],
+ "beats": [
+  {
+   "say": "Imagine a company that came to India to buy pepper and cotton. One hundred and fifty years later, it was collecting the taxes.",
+   "lines": [
+    [
+     "EAST INDIA COMPANY · PART 1",
+     "Y"
+    ],
+    [
+     "Came to trade.",
+     "w"
+    ],
+    [
+     "Stayed to rule.",
+     "y"
+    ],
+    [
+     "East India Company · 1600–1874",
+     "s"
+    ]
+   ],
+   "art": [
+    "⛵",
+    "🌶️"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "It had its own army. Bigger than the British Army itself.",
+   "lines": [
+    [
+     "Its own army",
+     "y"
+    ],
+    [
+     "bigger than Britain's",
+     "w"
+    ]
+   ],
+   "art": [
+    "⚔️",
+    "🏰"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "सोचो, एक दुकान... जो पूरा देश चलाने लगी।",
+   "lines": [
+    [
+     "A shop",
+     "y"
+    ],
+    [
+     "that ran a country",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏪",
+    "🗺️"
+   ],
+   "cap": "Think about it: a shop that started running a whole country.",
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "So how does a trading company end up ruling India? It didn't happen in one battle. It happened one deal at a time.",
+   "lines": [
+    [
+     "How?",
+     "y"
+    ],
+    [
+     "one deal at a time",
+     "W"
+    ]
+   ],
+   "art": [
+    "📜",
+    "🤝"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "And the strangest part comes right at the end. Stay for that.",
+   "lines": [
+    [
+     "The twist",
+     "y"
+    ],
+    [
+     "is at the end",
+     "w"
+    ]
+   ],
+   "art": [
+    "⏳"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "It starts in London, on the last day of the year sixteen hundred. Queen Elizabeth the First signs a charter.",
+   "lines": [
+    [
+     "31 Dec 1600",
+     "y"
+    ],
+    [
+     "a royal charter",
+     "w"
+    ],
+    [
+     "Queen Elizabeth I",
+     "s"
+    ]
+   ],
+   "art": [
+    "📜",
+    "👑"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "It gives a group of London merchants the sole right to English trade with the East. Everything from Africa's southern tip all the way to South America's.",
+   "lines": [
+    [
+     "The sole right",
+     "y"
+    ],
+    [
+     "to English trade with the East",
+     "w"
+    ],
+    [
+     "Cape of Good Hope to Cape Horn",
+     "s"
+    ]
+   ],
+   "art": [
+    "🗺️",
+    "⛵"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "Investors bought shares. Hundreds of them came to its meetings. यानी ये एक public company थी, सरकार नहीं।",
+   "lines": [
+    [
+     "A company",
+     "y"
+    ],
+    [
+     "with shareholders",
+     "w"
+    ],
+    [
+     "not a government",
+     "s"
+    ]
+   ],
+   "art": [
+    "📈",
+    "👥"
+   ],
+   "cap": "Meaning this was a public company, not a government.",
+   "bg": "sun"
+  },
+  {
+   "say": "Now picture India at the time. The Mughal Empire was one of the richest powers on earth.",
+   "lines": [
+    [
+     "The Mughals",
+     "y"
+    ],
+    [
+     "one of the richest powers on earth",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏰",
+    "🐘"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "And the English? They were small traders asking for permission.",
+   "lines": [
+    [
+     "The English",
+     "y"
+    ],
+    [
+     "asking for permission",
+     "w"
+    ]
+   ],
+   "art": [
+    "🙏",
+    "⛵"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "In 1615, King James sent an ambassador, Sir Thomas Roe, to Emperor Jahangir's court. He stayed until 1619.",
+   "lines": [
+    [
+     "1615–1619",
+     "y"
+    ],
+    [
+     "an ambassador at Jahangir's court",
+     "w"
+    ],
+    [
+     "Sir Thomas Roe",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏰",
+    "📜"
+   ],
+   "count": false,
+   "bg": "mint"
+  },
+  {
+   "say": "चार साल की मेहनत, और मिला क्या? बस Surat में एक trading post.",
+   "lines": [
+    [
+     "4 years",
+     "y"
+    ],
+    [
+     "one trading post",
+     "w"
+    ],
+    [
+     "Surat",
+     "s"
+    ]
+   ],
+   "art": [
+    "⚓",
+    "🏪"
+   ],
+   "cap": "Four years of effort, and what did he get? Just a trading post in Surat.",
+   "bg": "mint"
+  },
+  {
+   "say": "No monopoly. No land. Just lower customs duties and protection for their goods.",
+   "lines": [
+    [
+     "No monopoly",
+     "y"
+    ],
+    [
+     "no land",
+     "w"
+    ]
+   ],
+   "art": [
+    "📦",
+    "⚖️"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "Then came a wedding gift. In 1662, King Charles the Second married a Portuguese princess, and Bombay came with her dowry.",
+   "lines": [
+    [
+     "Bombay",
+     "y"
+    ],
+    [
+     "part of a dowry",
+     "w"
+    ],
+    [
+     "Catherine of Braganza · 1662",
+     "s"
+    ]
+   ],
+   "art": [
+    "💍",
+    "🏝️"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "The king didn't want the trouble. In 1668, he handed Bombay to the Company. The rent? Ten pounds a year.",
+   "lines": [
+    [
+     "£10",
+     "y"
+    ],
+    [
+     "a year, for Bombay",
+     "w"
+    ],
+    [
+     "Royal Charter · 1668",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏝️",
+    "coin:£"
+   ],
+   "circle": 1,
+   "bg": "mint"
+  },
+  {
+   "say": "Ten pounds. For what's now one of the most expensive cities in the world.",
+   "lines": [
+    [
+     "£10 a year",
+     "y"
+    ],
+    [
+     "for Mumbai",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏙️",
+    "coin:£"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "For a hundred years, the Company mostly traded. Then, in Bengal, it saw a chance.",
+   "lines": [
+    [
+     "Bengal",
+     "y"
+    ],
+    [
+     "the richest province",
+     "w"
+    ]
+   ],
+   "art": [
+    "🌾",
+    "🧵"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "June twenty-third, seventeen fifty-seven. A village called Plassey.",
+   "lines": [
+    [
+     "23 June 1757",
+     "y"
+    ],
+    [
+     "Plassey, Bengal",
+     "w"
+    ]
+   ],
+   "art": [
+    "⚔️",
+    "🌳"
+   ],
+   "count": false,
+   "bg": "coral"
+  },
+  {
+   "say": "On one side, the Nawab of Bengal, Siraj-ud-Daulah, with about fifty thousand men.",
+   "lines": [
+    [
+     "50,000",
+     "y"
+    ],
+    [
+     "the Nawab's army",
+     "w"
+    ]
+   ],
+   "art": [
+    "🐘",
+    "⚔️"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "On the other, Robert Clive, with about three thousand. Most of them Indian sepoys.",
+   "lines": [
+    [
+     "3,000",
+     "y"
+    ],
+    [
+     "the Company's force",
+     "w"
+    ],
+    [
+     "about 2,100 were sepoys",
+     "s"
+    ]
+   ],
+   "art": [
+    "⚔️",
+    "🛡️"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "Fifty thousand against three thousand. Should have been easy, right?",
+   "lines": [
+    [
+     "50,000 vs 3,000",
+     "y"
+    ],
+    [
+     "who wins?",
+     "w"
+    ]
+   ],
+   "art": [
+    "⚖️"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "पर लड़ाई से पहले ही सौदा हो चुका था।",
+   "lines": [
+    [
+     "The deal",
+     "y"
+    ],
+    [
+     "was done before the battle",
+     "w"
+    ]
+   ],
+   "art": [
+    "🤝",
+    "📜"
+   ],
+   "cap": "But the deal had been done before the fight began.",
+   "bg": "coral"
+  },
+  {
+   "say": "Clive had promised the Nawab's own commander, Mir Jafar, the throne. With help from Bengal's richest bankers, the Jagat Seths.",
+   "lines": [
+    [
+     "Mir Jafar",
+     "y"
+    ],
+    [
+     "was promised the throne",
+     "w"
+    ],
+    [
+     "backed by the Jagat Seth bankers",
+     "s"
+    ]
+   ],
+   "art": [
+    "👑",
+    "coin:₹"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "On the day, Mir Jafar held his troops back. The Nawab's army fell apart. The Company lost just twenty-two men.",
+   "lines": [
+    [
+     "22",
+     "y"
+    ],
+    [
+     "Company soldiers killed",
+     "w"
+    ],
+    [
+     "Britannica",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏳️",
+    "⚔️"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "Eight years later, in 1765, the Mughal emperor Shah Alam the Second gave the Company the right to collect the revenue of Bengal, Bihar and Orissa.",
+   "lines": [
+    [
+     "1765",
+     "y"
+    ],
+    [
+     "the right to collect the taxes",
+     "w"
+    ],
+    [
+     "Bengal · Bihar · Orissa",
+     "s"
+    ]
+   ],
+   "art": [
+    "📜",
+    "coin:₹"
+   ],
+   "count": false,
+   "circle": 1,
+   "bg": "coral"
+  },
+  {
+   "say": "A trading company now had a tax department.",
+   "lines": [
+    [
+     "Traders",
+     "y"
+    ],
+    [
+     "became tax collectors",
+     "w"
+    ]
+   ],
+   "art": [
+    "🧾",
+    "🏪"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "Part 2 is next. Follow so you don't miss it.",
+   "lines": [
+    [
+     "PART 2 IS NEXT",
+     "Y"
+    ],
+    [
+     "Follow",
+     "w"
+    ],
+    [
+     "so you don't miss it",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏁"
+   ],
+   "count": false,
+   "bg": "sun"
+  }
+ ]
+}

@@ -1,11 +1,11 @@
 # Long video 004: East India Company, how a trading company ended up ruling India
 
-> **STATUS (4 Dec): script, spec and thumbnail ready, video NOT built yet.** Make (which runs the voiceover) is paused until 4 Dec 18:58 UTC (12:28 AM IST Sat 5 Dec). The Saturday 5 Dec run voices the five sections, builds the video and the Instagram Part 1/2 cut, and fills in the chapter times below. Don't upload until this banner is gone.
+> **READY (5 Dec): 4:18, 1920x1080, voiced (all five sections accent-checked).** Instagram Part 1/2: see long_004_instagram.md.
 
 **Files**
-- Video: https://raw.githubusercontent.com/hypebehindthe-spec/bth-media/main/long/long_004.mp4 (after the Saturday build)
+- Video: https://raw.githubusercontent.com/hypebehindthe-spec/bth-media/main/long/long_004.mp4
 - Thumbnail: https://raw.githubusercontent.com/hypebehindthe-spec/bth-media/main/long/long_004_thumb.jpg
-- Subtitles (optional): https://raw.githubusercontent.com/hypebehindthe-spec/bth-media/main/long/long_004.srt (after the build)
+- Subtitles (optional): https://raw.githubusercontent.com/hypebehindthe-spec/bth-media/main/long/long_004.srt
 
 ## Title (copy)
 East India Company: How a Trading Company Ruled India
@@ -15,12 +15,11 @@ East India Company: How a Trading Company Ruled India
 In 1600, a group of London merchants got a royal charter to trade with the East. In 1668 they rented Bombay for £10 a year. In 1757 they won Plassey with 3,000 men against 50,000, because the deal was done before the battle. By the early 1800s they had about a quarter of a million soldiers. This is the full story of the East India Company: the charter, the Mughal court, Plassey, the tax rights, the 1770 famine, the bailout, the takeover by the Crown, and the strange modern twist.
 
 Chapters
-(times added after the build)
 0:00 A shop that took a country
-Begging at the Mughal court
-The battle that was bought
-An army, a famine, a bailout
-Nationalised, then for sale
+0:45 Begging at the Mughal court
+1:29 The battle that was bought
+2:22 An army, a famine, a bailout
+3:08 Nationalised, then for sale
 
 Was the East India Company a business, or a government in disguise? Tell us in the comments.
 Next Friday: a brand story. A British motorcycle company that died, and the Indian factory that kept its name alive. Subscribe so you don't miss it.
@@ -46,7 +45,7 @@ East India Company, East India Company history, how East India Company ruled Ind
 7. **Upload.**
 8. Once live: comment "Business or government in disguise? 👇" and **pin** it.
 9. Optional (YouTube Studio on a laptop): **Editor → End screen → Apply template**, and add it to a playlist called "India Built This".
-10. When the East India Company Short is published: YouTube Studio → that Short → **Related video** → choose this video.
+10. When the East India Company Short (p029, "Mumbai rented for £10 a year") is published: YouTube Studio → that Short → **Related video** → choose this video.
 
 Tell Claude the video link once it's up (and long_003's too, still missing), so the stats pull can track them.
 

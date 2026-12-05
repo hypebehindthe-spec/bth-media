@@ -1,0 +1,431 @@
+{
+ "out": "long/long_004_ig_p2.mp4",
+ "voice": "long/long_004_ig_p2_voice.wav",
+ "mood": "dark",
+ "seed": 406,
+ "cuts": [
+  8.24,
+  10.68,
+  18.11,
+  23.23,
+  31.79,
+  37.2,
+  45.08,
+  55.07,
+  63.91,
+  72.1,
+  81.46,
+  87.28,
+  89.45,
+  98.61,
+  106.49,
+  113.64,
+  123.09,
+  132.04,
+  137.59
+ ],
+ "beats": [
+  {
+   "say": "With the taxes came an army. By the early eighteen hundreds, the Company had about a quarter of a million soldiers.",
+   "lines": [
+    [
+     "EAST INDIA COMPANY · PART 2",
+     "Y"
+    ],
+    [
+     "250,000+",
+     "y"
+    ],
+    [
+     "soldiers on the payroll",
+     "w"
+    ],
+    [
+     "National Army Museum; History",
+     "g"
+    ]
+   ],
+   "art": [
+    "⚔️",
+    "🛡️"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "Bigger than the British Army itself.",
+   "lines": [
+    [
+     "Bigger",
+     "y"
+    ],
+    [
+     "than the British Army",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏰",
+    "⚔️"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "But taxes don't feed people. In 1770, the rains failed, and a terrible famine hit Bengal.",
+   "lines": [
+    [
+     "1770",
+     "y"
+    ],
+    [
+     "famine in Bengal",
+     "w"
+    ]
+   ],
+   "art": [
+    "🌾",
+    "☀️"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "कंपनी के अपने directors ने माना कि Bengal की एक तिहाई आबादी मर गई।",
+   "lines": [
+    [
+     "One in three",
+     "y"
+    ],
+    [
+     "dead, by the Company's own estimate",
+     "w"
+    ]
+   ],
+   "art": [
+    "🕯️"
+   ],
+   "cap": "The Company's own directors estimated that a third of Bengal's people had died.",
+   "bg": "lilac"
+  },
+  {
+   "say": "Historians still argue about the real number. Even the lowest estimates run past a million people. And the tax collection didn't stop.",
+   "lines": [
+    [
+     "1 million+",
+     "y"
+    ],
+    [
+     "dead, even in the lowest estimates",
+     "w"
+    ],
+    [
+     "tax collection didn't stop",
+     "s"
+    ]
+   ],
+   "art": [
+    "🧾",
+    "🕯️"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "Here's the irony. Just two years later, the Company itself was nearly broke.",
+   "lines": [
+    [
+     "Nearly broke",
+     "y"
+    ],
+    [
+     "two years later",
+     "w"
+    ]
+   ],
+   "art": [
+    "📉",
+    "coin:£"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "Its officers had got rich. Its shareholders had been paid. But the Company had to go to the British government and ask for a loan.",
+   "lines": [
+    [
+     "A bailout",
+     "y"
+    ],
+    [
+     "from the government",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏦",
+    "🙏"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "The price of that loan was control. The Regulating Act of 1773 put a Governor-General over its Indian lands, and London started watching.",
+   "lines": [
+    [
+     "1773",
+     "y"
+    ],
+    [
+     "the Regulating Act",
+     "w"
+    ],
+    [
+     "the government steps in",
+     "s"
+    ]
+   ],
+   "art": [
+    "📜",
+    "⚖️"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "From there, the government took a bite at a time. In 1813, Parliament ended the Company's monopoly on trade with India.",
+   "lines": [
+    [
+     "1813",
+     "y"
+    ],
+    [
+     "the trade monopoly ends",
+     "w"
+    ]
+   ],
+   "art": [
+    "📜",
+    "⛵"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "Then came 1857. Indian soldiers in the Company's army rose up, and the revolt spread across the north.",
+   "lines": [
+    [
+     "1857",
+     "y"
+    ],
+    [
+     "the great revolt",
+     "w"
+    ]
+   ],
+   "art": [
+    "🔥",
+    "⚔️"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "In 1858, the British Crown took over the Company's Indian lands, its army and its government. India was now ruled directly from London.",
+   "lines": [
+    [
+     "1858",
+     "y"
+    ],
+    [
+     "the Crown takes over",
+     "w"
+    ]
+   ],
+   "art": [
+    "👑",
+    "🗺️"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "And on the first of June, 1874, Parliament formally dissolved the East India Company.",
+   "lines": [
+    [
+     "1 June 1874",
+     "y"
+    ],
+    [
+     "the Company is dissolved",
+     "w"
+    ]
+   ],
+   "art": [
+    "📜",
+    "🕯️"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "अब असली twist सुनो।",
+   "lines": [
+    [
+     "Now",
+     "y"
+    ],
+    [
+     "the real twist",
+     "w"
+    ]
+   ],
+   "art": [
+    "🎁"
+   ],
+   "cap": "Now hear the real twist.",
+   "bg": "sky"
+  },
+  {
+   "say": "Around 2005, an Indian-born businessman in London, Sanjiv Mehta, bought control of the companies that held the East India Company name.",
+   "lines": [
+    [
+     "2005",
+     "y"
+    ],
+    [
+     "an Indian-born businessman",
+     "w"
+    ],
+    [
+     "buys the East India Company name",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏷️",
+    "🤝"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "In 2010 he relaunched it as a luxury shop selling tea and chocolate, with a flagship on New Bond Street in Mayfair.",
+   "lines": [
+    [
+     "2010",
+     "y"
+    ],
+    [
+     "tea and chocolate",
+     "w"
+    ],
+    [
+     "New Bond Street, Mayfair",
+     "s"
+    ]
+   ],
+   "art": [
+    "🫖",
+    "🍫"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "और फिर? October 2025 में उसकी main company ने liquidators बुला लिए। Store बंद, website बंद।",
+   "lines": [
+    [
+     "Oct 2025",
+     "y"
+    ],
+    [
+     "liquidators appointed",
+     "w"
+    ],
+    [
+     "shop and website shut",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏪",
+    "🔒"
+   ],
+   "cap": "And then? In October 2025 its main company appointed liquidators. Store shut, website down.",
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "Mehta says the brand itself is still alive and he plans a comeback. So the company that once ran India is, once again, fighting to survive.",
+   "lines": [
+    [
+     "Again",
+     "y"
+    ],
+    [
+     "fighting to survive",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏷️",
+    "⏳"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "Next week, a brand story: a British motorcycle company that died, and the Indian factory that kept its name alive. Subscribe so you don't miss it.",
+   "lines": [
+    [
+     "Next week",
+     "y"
+    ],
+    [
+     "a British bike, saved by India",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏍️",
+    "🔔"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "And tell us in the comments: was the East India Company a business, or a government in disguise?",
+   "lines": [
+    [
+     "Business",
+     "y"
+    ],
+    [
+     "or a government in disguise?",
+     "w"
+    ]
+   ],
+   "art": [
+    "🤔",
+    "💬"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "Full video on YouTube: Behind The Hype.",
+   "lines": [
+    [
+     "FULL VIDEO ON YOUTUBE",
+     "Y"
+    ],
+    [
+     "Behind The Hype",
+     "y"
+    ],
+    [
+     "link in bio",
+     "s"
+    ]
+   ],
+   "art": [
+    "▶️"
+   ],
+   "count": false,
+   "bg": "sun"
+  }
+ ]
+}
