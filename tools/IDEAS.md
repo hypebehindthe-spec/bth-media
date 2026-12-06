@@ -262,7 +262,7 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 | C-8 | Tech | What DRS/ball-tracking costs per match, and who pays (verify) | idea |
 | C-9 | Auction | Auction week: does a ₹25 cr player really get ₹25 cr? (tax, how it's paid; scan 5 outlier 88x) — make Mon 14 Dec, before the 16 Dec auction | idea |
 | C-11 | Teams | "Lose every match, still ₹400 crore?" How an IPL team makes money even in last place (scan 6: 372x on a tiny channel). Partly covered by p025's twist; make it the auction-week follow-up with sponsorship + ticket share (verify) | idea |
-| C-10 | Auction | Carousel cheat sheet: every team's purse left for the 16 Dec auction (₹297.95 cr, 66 slots; refresh figures first) — candidate for a Sunday carousel slot | idea |
+| C-10 | Auction | Carousel cheat sheet: every team's purse left for the 16 Dec auction (₹297.95 cr, 66 slots; refresh figures first) — candidate for a Sunday carousel slot | made (p030, Sun 6 Dec): Cricket Money #4, 8-slide carousel (E7). Purse/seats/overseas per team (myKhel, News24; Outlook for LSG/KKR/SRH/RCB/GT + ₹297.95 cr total; overseas sums to 25 = Outlook's 25); ₹ per seat computed (RCB ₹2.83 cr lowest, not GT ₹2.92; LSG ₹6.78 cr highest); Pant ₹27 cr LSG 2024 record (Business Today, p002 sources); overseas take-home cap ₹18 cr, Green ₹25.20 cr bid (ESPN ×2, Business Today); 1,220 registered (Outlook, OPEN), 282 shortlisted, 208 Indian/74 overseas (Outlook, WION, CricTracker). Next Cricket Money is #5 (Mon 7 Dec: C-5 WPL or C-11; C-9 auction tax on Mon 14 Dec) |
 
 **Who Keeps What (Wednesdays; the weekly 60–90 s deep reel)**
 | # | Idea | Status |
