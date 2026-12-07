@@ -1,0 +1,232 @@
+{
+ "out": "posts/post_031.mp4",
+ "voice": "audio/post_031_vo_b.wav",
+ "mood": "drive",
+ "seed": 3131,
+ "cuts": [
+  9.75,
+  17.15,
+  21.9,
+  26.6,
+  30.8,
+  34.75,
+  38.9
+ ],
+ "beats": [
+  {
+   "say": "You think nobody pays for women's cricket? Five teams cost 4,670 crore rupees. So why can each spend only 15 crore?",
+   "lines": [
+    [
+     "CRICKET MONEY #5",
+     "Y"
+    ],
+    [
+     "5 teams",
+     "y"
+    ],
+    [
+     "₹4,670 crore",
+     "y"
+    ],
+    [
+     "So why only ₹15 cr for players?",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "coin:₹"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "In 2023, the BCCI sold the WPL teams. Adani alone paid 1,289 crore.",
+   "lines": [
+    [
+     "WPL team sale · Jan 2023",
+     "Y"
+    ],
+    [
+     "₹1,289 crore",
+     "y"
+    ],
+    [
+     "Adani, for one team (Ahmedabad)",
+     "w"
+    ],
+    [
+     "MI ₹913 cr · RCB ₹901 cr · DC ₹810 cr · ThePrint, Business Today",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏟️",
+    "coin:₹"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "सोचो, BCCI ने कहा, ये पहले men's IPL का रिकॉर्ड भी तोड़ गया।",
+   "cap": "Think about it: the BCCI said it even broke the first men's IPL record.",
+   "lines": [
+    [
+     "BCCI said",
+     "Y"
+    ],
+    [
+     "It beat IPL 2008",
+     "y"
+    ],
+    [
+     "the first men's team sale record",
+     "w"
+    ],
+    [
+     "Jay Shah, 25 Jan 2023 · ThePrint",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏆",
+    "📈"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "The twist? Each team gets just 15 crore a season for its whole squad.",
+   "lines": [
+    [
+     "The twist",
+     "Y"
+    ],
+    [
+     "₹15 crore",
+     "y"
+    ],
+    [
+     "a season, for the whole squad",
+     "w"
+    ],
+    [
+     "WPL salary cap · Business Standard, Outlook",
+     "g"
+    ]
+   ],
+   "art": [
+    "👕",
+    "coin:₹"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "और इस अक्टूबर के auction में, पांचों टीमों के पास सिर्फ 8 crore बचे थे।",
+   "cap": "And at this October's auction, all five teams had just ₹8 crore left.",
+   "lines": [
+    [
+     "Auction · Oct 2026",
+     "Y"
+    ],
+    [
+     "₹8.15 crore",
+     "y"
+    ],
+    [
+     "left across all 5 teams",
+     "w"
+    ],
+    [
+     "Business Standard, Outlook",
+     "g"
+    ]
+   ],
+   "art": [
+    "🔨",
+    "coin:₹"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "Less than KKR's one bid for Cameron Green: 25.2 crore.",
+   "lines": [
+    [
+     "One men's IPL bid",
+     "Y"
+    ],
+    [
+     "₹25.20 crore",
+     "y"
+    ],
+    [
+     "KKR, for Cameron Green",
+     "w"
+    ],
+    [
+     "ESPNcricinfo, Business Today",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "⚖️"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "तो लगभग 900 करोड़ क्यों? क्योंकि असली कीमत टीम की है।",
+   "cap": "So why pay about ₹900 crore? Because the real value is the team itself.",
+   "lines": [
+    [
+     "Why ~₹934 cr a team?",
+     "Y"
+    ],
+    [
+     "The team is the asset",
+     "y"
+    ],
+    [
+     "RR: $67M in 2008, valued $1.65B in 2026",
+     "w"
+    ],
+    [
+     "Reuters, Outlook Business",
+     "g"
+    ]
+   ],
+   "art": [
+    "📈",
+    "🏟️"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "Send this to the friend who says nobody watches women's cricket. One cricket money secret every week. Follow for number six.",
+   "lines": [
+    [
+     "CRICKET MONEY",
+     "Y"
+    ],
+    [
+     "WPL or IPL team?",
+     "y"
+    ],
+    [
+     "Which is the better buy?",
+     "s"
+    ],
+    [
+     "Follow for #6",
+     "W"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "🏆"
+   ],
+   "bg": "lilac",
+   "count": false
+  }
+ ]
+}
