@@ -1,0 +1,254 @@
+{
+ "out": "posts/post_034.mp4",
+ "voice": "audio/post_034_vo_fit.wav",
+ "mood": "chill",
+ "seed": 3034,
+ "cuts": [
+  8.6,
+  12.58,
+  16.75,
+  20.41,
+  26.0,
+  29.25,
+  34.13,
+  40.66
+ ],
+ "beats": [
+  {
+   "say": "Nobody tells you why the building on your 100 rupee note goes down, not up. Or how it stayed buried for 700 years.",
+   "lines": [
+    [
+     "INDIA BUILT THIS #5",
+     "Y"
+    ],
+    [
+     "Upside down",
+     "y"
+    ],
+    [
+     "on your ₹100 note",
+     "w"
+    ]
+   ],
+   "art": [
+    "coin:₹",
+    "🙃"
+   ],
+   "bg": "lilac",
+   "count": false
+  },
+  {
+   "say": "That's Rani ki Vav, a stepwell in Patan, Gujarat.",
+   "lines": [
+    [
+     "Flip the lavender ₹100",
+     "Y"
+    ],
+    [
+     "Rani ki Vav",
+     "y"
+    ],
+    [
+     "a stepwell in Patan, Gujarat",
+     "w"
+    ],
+    [
+     "RBI · UNESCO",
+     "g"
+    ]
+   ],
+   "photo": "img/ranikivav_a.jpg",
+   "credit": "Photo: Snehrashmi, CC BY-SA 4.0, Wikimedia Commons",
+   "art": [
+    "📍"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "सोचो, मंदिर हमेशा ऊपर जाता है। पर ये नीचे जाता है।",
+   "cap": "Think about it: a temple always goes up. This one goes down.",
+   "lines": [
+    [
+     "A temple goes up",
+     "W"
+    ],
+    [
+     "This goes down",
+     "y"
+    ]
+   ],
+   "art": [
+    "🛕",
+    "👇"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "Seven levels of stairs, and a well 30 metres deep.",
+   "lines": [
+    [
+     "How deep?",
+     "Y"
+    ],
+    [
+     "30 metres",
+     "y"
+    ],
+    [
+     "7 levels of stairs · as deep as a 9-storey building",
+     "w"
+    ],
+    [
+     "UNESCO",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏢",
+    "👇"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "Why? Because the holy thing here is water. UNESCO calls it an inverted temple.",
+   "lines": [
+    [
+     "Why upside down?",
+     "Y"
+    ],
+    [
+     "Water is holy",
+     "y"
+    ],
+    [
+     "UNESCO: an \"inverted temple\"",
+     "w"
+    ],
+    [
+     "whc.unesco.org",
+     "g"
+    ]
+   ],
+   "art": [
+    "💧",
+    "🛕"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "फिर एक दिन बाढ़ आई, और पूरी बावड़ी मिट्टी में दब गई।",
+   "cap": "Then one day a flood came, and the whole stepwell was buried in mud.",
+   "lines": [
+    [
+     "13th century",
+     "Y"
+    ],
+    [
+     "Buried",
+     "y"
+    ],
+    [
+     "a flood filled it with silt",
+     "w"
+    ],
+    [
+     "UNESCO",
+     "g"
+    ]
+   ],
+   "art": [
+    "🌊",
+    "⛏️"
+   ],
+   "bg": "coral",
+   "count": false
+  },
+  {
+   "say": "The mud saved it. They dug out more than 500 big sculptures, still sharp.",
+   "lines": [
+    [
+     "The twist",
+     "Y"
+    ],
+    [
+     "500+ sculptures",
+     "y"
+    ],
+    [
+     "dug out in the 1980s, saved by the mud",
+     "w"
+    ],
+    [
+     "UNESCO, Wikipedia, Outlook",
+     "g"
+    ]
+   ],
+   "photo": "img/ranikivav_b.jpg",
+   "credit": "Photo: Snehrashmi, CC BY-SA 4.0, Wikimedia Commons",
+   "art": [
+    "✨"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "A king built the Taj Mahal for his queen. But 500 years before that, a queen built this for her king.",
+   "lines": [
+    [
+     "Taj Mahal: king for queen",
+     "W"
+    ],
+    [
+     "Queen for king",
+     "y"
+    ],
+    [
+     "Udayamati, 11th century, 500 years before the Taj",
+     "w"
+    ],
+    [
+     "UNESCO · Sahapedia",
+     "g"
+    ]
+   ],
+   "art": [
+    "👸",
+    "🤴"
+   ],
+   "bg": "lilac",
+   "count": false
+  },
+  {
+   "say": "तो किसका प्यार बड़ा? Send this to your partner. One Indian marvel every week. Follow for number six.",
+   "cap": "So whose love was bigger? Send this to your partner. One Indian marvel every week. Follow for number six.",
+   "lines": [
+    [
+     "INDIA BUILT THIS",
+     "Y"
+    ],
+    [
+     "Taj or Vav?",
+     "y"
+    ],
+    [
+     "Whose love was bigger?",
+     "w"
+    ],
+    [
+     "Follow for #6",
+     "W"
+    ]
+   ],
+   "art": [
+    "❤️",
+    "🛕"
+   ],
+   "bg": "coral",
+   "count": false
+  }
+ ]
+}
