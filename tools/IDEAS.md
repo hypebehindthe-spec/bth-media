@@ -247,7 +247,7 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 | F1-5 | Rules | 2026 cars: about half the power is now electric. What changed and why (FIA 2026 regulations) | idea |
 | F1-6 | Business | The cost cap: what a team can and can't spend (FIA financial regulations; 2026 figure: verify) | idea |
 | F1-7 | Competitors | Cadillac, F1's 11th team in 2026: what it reportedly had to pay to get in (verify) | idea |
-| F1-8 | India | India's F1 race at the Buddh circuit (2011–13): why it stopped (tax dispute: verify) | idea |
+| F1-8 | India | India's F1 race at the Buddh circuit (2011–13): why it stopped (tax dispute: verify) | planned: long_006 (Fri 18 Dec), teased at the end of long_005 ("India once had its own Formula One race. Then it disappeared.") |
 | F1-9 | Drivers | Arvid Lindblad: a Red Bull junior with Indian roots on the 2026 grid (verify) | idea |
 | F1-10 | History | Ferrari: the only team in every season since 1950 (verify) | idea |
 | F1-11 | Engineering | Banned-tech Part 2: Mercedes' DAS steering (2020) / Brawn's double diffuser (2009) | made: long_002 chapters 6-7 (20 Nov). A Short on the £1 Brawn team is still free for a later Tuesday |
@@ -320,7 +320,7 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 | long_002 (20 Nov) | F1's banned tricks: fan car, six wheels, mass damper, F-duct, £1 Brawn team, DAS, 2026 active aero | **made (p017), 21 Nov:** the fan car, "This F1 car won its only race. Then it vanished." Kicker "F1 EXPLAINED #1". Reuse audio/long_002_s2 lines where possible; ends "The full story is on our YouTube channel, Behind The Hype." Facts: Brabham BT46B, Gordon Murray, Swedish GP 17 Jun 1978, Lauda won, fan officially "for cooling", withdrawn by Ecclestone after one race (FOCA politics), win stood (Wikipedia BT46, Motor Sport, The Race). Next Tuesday's F1 Explained takes F1-2 (pit stop). |
 | long_003 (27 Nov) | Cricket: Kochi Tuskers, the one-season IPL team (3:55; IG Parts 1–2) | **Short made (p023, Sat 28 Nov):** the twist, "This IPL team played 14 matches. The BCCI was told to pay ₹538 crore." Kicker "CRICKET MONEY #2"; reuse audio/long_003_s4.wav + s5 lines where possible (BCCI kept accepting payments after the deadline; ₹38 crore per match played); ends "The full story is on our YouTube channel, Behind The Hype." Facts and sources: C-7 row |
 | long_004 (Fri 4 Dec script; voiced + built Sat 5 Dec, 4:18) | History: East India Company, "Came to trade. Stayed to rule." 5 voice sections | **Short made (p029, Sat 5 Dec):** "Mumbai rented for £10 a year", India Built This #4, 39.9 s, hook 62. 1661 Marriage Treaty dowry incl. Bombay (Wikipedia Marriage Treaty, RCT: married 1662); Royal Charter 27 Mar 1668, £10 a year (Wikipedia, GKToday); western HQ Surat to Bombay 1687 (Wikipedia Surat Presidency, GKToday). Ends "The full story is on our YouTube channel, Behind The Hype." |
-| long_005 (Fri 11 Dec, planned) | Brand story: Royal Enfield (S9), "a British bike company died; its Indian factory now rules" (teased at the end of long_004; verify every figure) | — |
+| long_005 (Fri 11 Dec) | Brand story: Royal Enfield, "Britain gave up. India kept going." 5 voice sections, ~740 words; s1/s2/s5 voiced 11 Dec morning, s3/s4 came back empty and are re-voiced after the 1:30 PM IST reset. Facts and sources: long/long_005_upload.md | **Short DUE Sat 12 Dec:** the board moment, "In 2000, its owner nearly shut it down. One 26-year-old said no." Kicker "BRAND STORY #1" (new occasional label for brand long videos' Shorts); reuse audio/long_005_s4 lines where possible (board: shut or sell; Lal, 26, the only voice for another chance; "could hardly get any worse"; exited 13 of 15 businesses incl. tractors) and end on FY26's 12.38 lakh bikes. Ends "The full story is on our YouTube channel, Behind The Hype." |
 
 ## Story reel queue (from 14 Nov; person + turning point + twist; verify everything)
 | # | Story | Hook draft | Status |
@@ -333,7 +333,7 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 | S6 | Rasna | A ₹1 pack that made every Indian summer. Then the founder's... | idea |
 | S7 | Campa Cola | Killed by Coca-Cola. Brought back by Ambani for ₹22 crore. | idea |
 | S8 | Bajaj Chetak | 10-year waiting list. Then Bajaj stopped making it. | idea |
-| S9 | Royal Enfield | A British bike company died. Its Indian factory now rules. | planned: long_005 (Fri 11 Dec; teased in long_004) |
+| S9 | Royal Enfield | A British bike company died. Its Indian factory now rules. | made: long_005 (Fri 11 Dec); Short due Sat 12 Dec |
 | S10 | Mahindra Scorpio | One ₹600 crore gamble saved Mahindra. | idea (verify the figure; scan 3 outlier 12x) |
 
 ## Winners log
