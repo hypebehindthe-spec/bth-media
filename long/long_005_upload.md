@@ -1,6 +1,6 @@
 # Long video 005: Royal Enfield, the British bike India kept alive
 
-> **IN PROGRESS (11 Dec, morning):** script, spec, thumbnail and voice sections 1, 2 and 5 are done. Sections 3 and 4 came back empty from the free voice service; they get re-voiced after its daily reset (1:30 PM IST), then the video is built and this guide is marked READY.
+> **NOT READY YET (11 Dec, 2 PM IST):** script, spec, thumbnail and voice sections 1, 2, 4 and 5 are done and checked. Section 3 (the English company closing, Eicher buying it) came back empty from the free voice service seven times today. It gets voiced first thing in Saturday's run, then the video is built and this guide is marked READY.
 
 **Files**
 - Video: https://raw.githubusercontent.com/hypebehindthe-spec/bth-media/main/long/long_005.mp4

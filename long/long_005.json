@@ -339,7 +339,7 @@
   {
    "chapter": "The parent disappears",
    "bg": "lilac",
-   "voice": "audio/long_005_s3.wav",
+   "voice": "audio/long_005_s3e.wav",
    "beats": [
     {
      "say": "Meanwhile, in England, the parent company was in trouble. It was broken up and sold.",
@@ -399,7 +399,7 @@
      "count": false
     },
     {
-     "say": "मतलब माँ-बाप चले गए... और बच्चा, मद्रास में, अकेला रह गया।",
+     "say": "मतलब, इंग्लैंड वाली कंपनी खत्म हो गई। और मद्रास वाली अकेली रह गई।",
      "lines": [
       [
        "The parent: gone.",
@@ -414,7 +414,7 @@
       "🏚️",
       "🏍️"
      ],
-     "cap": "So the parent was gone... and the child, in Madras, was left on its own."
+     "cap": "So the English company was finished. And the one in Madras was left on its own."
     },
     {
      "say": "For a while, India still had its Bullet. England had nothing left to sell.",
@@ -493,7 +493,7 @@
   {
    "chapter": "Shut it or sell it",
    "bg": "coral",
-   "voice": "audio/long_005_s4.wav",
+   "voice": "audio/long_005_s4b.wav",
    "beats": [
     {
      "say": "By the year 2000, Royal Enfield had been losing money for years. The factory was running far below capacity.",
@@ -656,6 +656,16 @@
      ],
      "cap": "He bet everything on one motorcycle."
     }
+   ],
+   "cuts": [
+    8.41,
+    15.03,
+    20.0,
+    24.79,
+    32.39,
+    39.41,
+    47.93,
+    52.94
    ]
   },
   {
