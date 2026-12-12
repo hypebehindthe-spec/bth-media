@@ -1,0 +1,519 @@
+{
+ "out": "long/long_005_ig_p1.mp4",
+ "voice": "long/long_005_ig_p1_voice.wav",
+ "mood": "chill",
+ "seed": 506,
+ "cuts": [
+  11.23,
+  17.36,
+  21.62,
+  31.25,
+  35.98,
+  42.27,
+  47.64,
+  51.55,
+  65.04,
+  68.09,
+  77.61,
+  84.23,
+  88.27,
+  92.81,
+  101.44,
+  107.84,
+  111.44,
+  119.39,
+  124.54,
+  129.34,
+  137.14,
+  144.92,
+  150.28
+ ],
+ "beats": [
+  {
+   "say": "In 1970, a British motorcycle company built its last bike in England. Today, its name sells more than twelve lakh motorcycles a year. From a factory near Chennai.",
+   "lines": [
+    [
+     "ROYAL ENFIELD · PART 1",
+     "Y"
+    ],
+    [
+     "Britain gave up.",
+     "w"
+    ],
+    [
+     "India kept going.",
+     "y"
+    ],
+    [
+     "Royal Enfield · Redditch to Chennai",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏍️",
+    "🏭"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "This is the story of Royal Enfield. And of the year its Indian owner almost shut it down.",
+   "lines": [
+    [
+     "Almost shut down",
+     "y"
+    ],
+    [
+     "in the year 2000",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏷️",
+    "🔒"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "सोचो, जिस बाइक को इंग्लैंड ने छोड़ दिया, वो आज भारत की पहचान है।",
+   "lines": [
+    [
+     "England gave up.",
+     "w"
+    ],
+    [
+     "India made it an icon.",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏆",
+    "🏍️"
+   ],
+   "cap": "Think about it: the bike England gave up on is now India's own icon.",
+   "bg": "sun"
+  },
+  {
+   "say": "It starts in England, in the 1890s. A small company wins a contract to make precision parts for the Royal Small Arms Factory, in a place called Enfield.",
+   "lines": [
+    [
+     "1893",
+     "y"
+    ],
+    [
+     "parts for a gun factory",
+     "w"
+    ],
+    [
+     "Royal Small Arms Factory, Enfield",
+     "s"
+    ]
+   ],
+   "art": [
+    "🔩",
+    "🏭"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "So its bicycles were renamed Royal Enfield. The slogan? Made like a gun.",
+   "lines": [
+    [
+     "Royal + Enfield",
+     "y"
+    ],
+    [
+     "\"Made like a gun\"",
+     "w"
+    ]
+   ],
+   "art": [
+    "🚲"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "In 1901 it built its first motorcycle. And in 1932, the one you know. The Bullet.",
+   "lines": [
+    [
+     "1901",
+     "y"
+    ],
+    [
+     "first motorcycle",
+     "w"
+    ],
+    [
+     "1932: the Bullet",
+     "W"
+    ]
+   ],
+   "art": [
+    "🏍️"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "और जंग के दौरान? कंपनी ने ज़मीन के नीचे, एक पुरानी पत्थर की खदान में factory बना ली।",
+   "lines": [
+    [
+     "1942",
+     "y"
+    ],
+    [
+     "a factory underground",
+     "w"
+    ],
+    [
+     "inside an old stone quarry, Wiltshire",
+     "s"
+    ]
+   ],
+   "art": [
+    "⛏️",
+    "🪨"
+   ],
+   "cap": "And during the war? The company built a factory underground, inside an old stone quarry.",
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "Remember that underground factory. It comes back later in this story.",
+   "lines": [
+    [
+     "Remember",
+     "w"
+    ],
+    [
+     "this factory",
+     "y"
+    ]
+   ],
+   "art": [
+    "🪨"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "Now jump to India, just after independence. The army needs a tough motorcycle for border patrols, in places like Kashmir and Rajasthan. High passes, desert heat, and a bike that has to keep going.",
+   "lines": [
+    [
+     "1950s",
+     "y"
+    ],
+    [
+     "India's army needs a bike",
+     "w"
+    ],
+    [
+     "border patrols: Kashmir, Rajasthan",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏔️",
+    "🏜️"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "It picks the Bullet. And orders hundreds of them.",
+   "lines": [
+    [
+     "Hundreds of Bullets",
+     "y"
+    ],
+    [
+     "for the army",
+     "w"
+    ],
+    [
+     "500 to 800: sources differ",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏍️",
+    "📋"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "Shipping them in is slow. So in 1955, the British company teams up with a Madras dealer, Madras Motors, and together they form Enfield India.",
+   "lines": [
+    [
+     "1955",
+     "y"
+    ],
+    [
+     "Enfield India",
+     "w"
+    ],
+    [
+     "with Madras Motors",
+     "s"
+    ]
+   ],
+   "art": [
+    "🤝",
+    "🚢"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "A factory goes up at Tiruvottiyur, near Madras. At first, it just puts together kits shipped from England.",
+   "lines": [
+    [
+     "Tiruvottiyur",
+     "y"
+    ],
+    [
+     "kits from England",
+     "w"
+    ]
+   ],
+   "art": [
+    "📦",
+    "🏭"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "Same design. Built under licence. But now, built in India.",
+   "lines": [
+    [
+     "Same Bullet",
+     "w"
+    ],
+    [
+     "built under licence",
+     "y"
+    ]
+   ],
+   "art": [
+    "📐",
+    "🏍️"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "धीरे-धीरे हर part यहीं बनने लगा। Bike अब पूरी तरह Indian थी।",
+   "lines": [
+    [
+     "Made in India",
+     "y"
+    ],
+    [
+     "part by part",
+     "w"
+    ]
+   ],
+   "art": [
+    "🔧",
+    "🏍️"
+   ],
+   "cap": "Slowly, every part started being made here. The bike was now fully Indian.",
+   "bg": "sky"
+  },
+  {
+   "say": "The Bullet became the army bike, the police bike, the bike your uncle kick-started on cold mornings. Thump. Thump. Thump.",
+   "lines": [
+    [
+     "Thump. Thump.",
+     "y"
+    ],
+    [
+     "the sound of a Bullet",
+     "w"
+    ]
+   ],
+   "art": [
+    "🌄",
+    "🏍️"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "Meanwhile, in England, the parent company was in trouble. It was broken up and sold.",
+   "lines": [
+    [
+     "Meanwhile, in England",
+     "W"
+    ],
+    [
+     "broken up and sold",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏭",
+    "📉"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "In 1967, the Redditch factory closed.",
+   "lines": [
+    [
+     "1967",
+     "y"
+    ],
+    [
+     "Redditch closes",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏭",
+    "🔒"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "The last English Royal Enfields came out of that same underground quarry factory. And in 1970, it shut too.",
+   "lines": [
+    [
+     "1970",
+     "y"
+    ],
+    [
+     "the last English bike",
+     "w"
+    ],
+    [
+     "Westwood quarry factory, Wiltshire",
+     "s"
+    ]
+   ],
+   "art": [
+    "🪨",
+    "🔒"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "So the English company was finished. And the one in Madras was left on its own.",
+   "lines": [
+    [
+     "The parent: gone.",
+     "w"
+    ],
+    [
+     "The child: alone in Madras.",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏚️",
+    "🏍️"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "For a while, India still had its Bullet. England had nothing left to sell.",
+   "lines": [
+    [
+     "India: still building",
+     "y"
+    ],
+    [
+     "England: nothing left",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏍️",
+    "🏚️"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "Enfield India kept making the old Bullet, almost unchanged, for decades. But by the nineties, it was struggling too.",
+   "lines": [
+    [
+     "Same old Bullet",
+     "y"
+    ],
+    [
+     "for decades",
+     "w"
+    ]
+   ],
+   "art": [
+    "📅",
+    "📉"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "In 1994, the Eicher group, the tractor and truck company, bought it, and renamed it Royal Enfield Motors.",
+   "lines": [
+    [
+     "1994",
+     "y"
+    ],
+    [
+     "Eicher buys it",
+     "w"
+    ],
+    [
+     "renamed Royal Enfield Motors",
+     "s"
+    ]
+   ],
+   "art": [
+    "🚜",
+    "🏍️"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "But a new name didn't fix the bikes. And the new owner was running out of patience.",
+   "lines": [
+    [
+     "New name.",
+     "w"
+    ],
+    [
+     "Same problems.",
+     "y"
+    ]
+   ],
+   "art": [
+    "⏳"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "Part 2 is next. Follow so you don't miss it.",
+   "lines": [
+    [
+     "PART 2 IS NEXT",
+     "Y"
+    ],
+    [
+     "Follow",
+     "w"
+    ],
+    [
+     "so you don't miss it",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏁"
+   ],
+   "count": false,
+   "bg": "sun"
+  }
+ ]
+}
