@@ -1,0 +1,211 @@
+{
+ "out": "posts/post_035.mp4",
+ "voice": "audio/post_035_vo.wav",
+ "mood": "chill",
+ "seed": 4035,
+ "beats": [
+  {
+   "say": "Nobody tells you your Royal Enfield nearly died in the year 2000. Who saved it?",
+   "lines": [
+    [
+     "BRAND STORY #1",
+     "Y"
+    ],
+    [
+     "Nearly shut down",
+     "y"
+    ],
+    [
+     "Royal Enfield, 2000. By its own owner.",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏍️",
+    "🔒"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "By then it had been losing money for years.",
+   "lines": [
+    [
+     "Losing money",
+     "Y"
+    ],
+    [
+     "for years",
+     "y"
+    ],
+    [
+     "factory far below capacity",
+     "s"
+    ]
+   ],
+   "art": [
+    "📉",
+    "🛢️"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "So the owner, Eicher, and its board had two options. Shut it down, or sell it.",
+   "lines": [
+    [
+     "The board meeting",
+     "Y"
+    ],
+    [
+     "Shut it? Or sell it?",
+     "y"
+    ],
+    [
+     "Eicher group, 2000",
+     "g"
+    ]
+   ],
+   "art": [
+    "⚖️"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "Room में एक ही आदमी था जो बोला... इसे एक मौका और दो।",
+   "cap": "Only one person in the room spoke up... give it one more chance.",
+   "lines": [
+    [
+     "One voice",
+     "Y"
+    ],
+    [
+     "One more chance",
+     "y"
+    ]
+   ],
+   "art": [
+    "✋"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "Siddhartha Lal. Twenty six years old. He later said the board agreed because it could hardly get any worse.",
+   "lines": [
+    [
+     "Siddhartha Lal",
+     "Y"
+    ],
+    [
+     "Age 26",
+     "y"
+    ],
+    [
+     "\"It could hardly get any worse\"",
+     "w"
+    ],
+    [
+     "Business Today",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏍️",
+    "😅"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "Then he went all in. Eicher had fifteen businesses. He got out of thirteen of them. Even the tractors were sold.",
+   "lines": [
+    [
+     "All in",
+     "Y"
+    ],
+    [
+     "13 of 15",
+     "y"
+    ],
+    [
+     "businesses exited",
+     "w"
+    ],
+    [
+     "even the tractors were sold",
+     "s"
+    ],
+    [
+     "Outlook Business, Siasat",
+     "g"
+    ]
+   ],
+   "art": [
+    "✂️",
+    "🚜"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "सोचो, जिस बाइक को बंद करने वाले थे... Last financial year, it sold twelve lakh, thirty eight thousand motorcycles.",
+   "cap": "Imagine, the bike they nearly shut down... Last financial year, it sold twelve lakh, thirty eight thousand motorcycles.",
+   "lines": [
+    [
+     "The bike they nearly shut",
+     "Y"
+    ],
+    [
+     "12.38 lakh",
+     "y"
+    ],
+    [
+     "bikes sold",
+     "w"
+    ],
+    [
+     "FY26, Apr 2025 to Mar 2026",
+     "s"
+    ],
+    [
+     "DriveSpark, Informist",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏍️",
+    "📈"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "Send this to the Bullet rider who thinks it was always a winner. The full story is on our YouTube channel, Behind The Hype.",
+   "lines": [
+    [
+     "Send this",
+     "Y"
+    ],
+    [
+     "to every Bullet rider",
+     "y"
+    ],
+    [
+     "Full story on YouTube: Behind The Hype",
+     "s"
+    ]
+   ],
+   "art": [
+    "📲",
+    "🏍️"
+   ],
+   "bg": "lilac"
+  }
+ ],
+ "cuts": [
+  5.75,
+  8.92,
+  13.25,
+  16.46,
+  25.05,
+  32.45,
+  39.74
+ ]
+}

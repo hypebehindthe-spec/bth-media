@@ -339,7 +339,7 @@
   {
    "chapter": "The parent disappears",
    "bg": "lilac",
-   "voice": "audio/long_005_s3e.wav",
+   "voice": "audio/long_005_s3f.wav",
    "beats": [
     {
      "say": "Meanwhile, in England, the parent company was in trouble. It was broken up and sold.",
@@ -399,7 +399,7 @@
      "count": false
     },
     {
-     "say": "मतलब, इंग्लैंड वाली कंपनी खत्म हो गई। और मद्रास वाली अकेली रह गई।",
+     "say": "So the English company was finished. And the one in Madras was left on its own.",
      "lines": [
       [
        "The parent: gone.",
@@ -413,8 +413,7 @@
      "art": [
       "🏚️",
       "🏍️"
-     ],
-     "cap": "So the English company was finished. And the one in Madras was left on its own."
+     ]
     },
     {
      "say": "For a while, India still had its Bullet. England had nothing left to sell.",
@@ -488,6 +487,15 @@
       "⏳"
      ]
     }
+   ],
+   "cuts": [
+    6.1,
+    9.7,
+    17.65,
+    22.8,
+    27.6,
+    35.4,
+    43.18
    ]
   },
   {

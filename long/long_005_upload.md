@@ -1,6 +1,6 @@
 # Long video 005: Royal Enfield, the British bike India kept alive
 
-> **NOT READY YET (11 Dec, 2 PM IST):** script, spec, thumbnail and voice sections 1, 2, 4 and 5 are done and checked. Section 3 (the English company closing, Eicher buying it) came back empty from the free voice service seven times today. It gets voiced first thing in Saturday's run, then the video is built and this guide is marked READY.
+> **READY (12 Dec): 3:55, 5 chapters.** Section 3 is voiced in English only (the Hindi line came back empty from the free voice service eight times, so it was spoken in English; its on-screen text is unchanged). Instagram version: long/long_005_instagram.md
 
 **Files**
 - Video: https://raw.githubusercontent.com/hypebehindthe-spec/bth-media/main/long/long_005.mp4
@@ -15,7 +15,11 @@ Royal Enfield: How India Saved a Dying British Brand
 Royal Enfield began in England in the 1890s, making precision parts for the Royal Small Arms Factory, and its slogan was "Made like a gun". In 1955 it set up Enfield India in Madras to build the Bullet for India's army. The English company closed in 1970, but the Indian factory kept going. In 2000 its owner, Eicher, nearly shut it down. Today Royal Enfield sells more than 12 lakh motorcycles a year. This is the full story.
 
 Chapters
-CHAPTERS_PLACEHOLDER
+0:00 Made like a gun
+0:43 An order from India
+1:24 The parent disappears
+2:05 Shut it or sell it
+2:52 The child goes home
 
 Is Royal Enfield a British brand or an Indian one? Tell us in the comments.
 Next Friday: India once had its own Formula 1 race. Then it disappeared. Subscribe so you don't miss it.
