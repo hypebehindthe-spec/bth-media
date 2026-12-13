@@ -301,7 +301,7 @@ Every idea needs its numbers verified (two sources) before it's made; reword or 
 | # | Idea | Status |
 |---|---|---|
 | SP-1 | Chandrayaan-3 cost less than many films (ISRO's cost figure vs a film budget: verify both) | made (p018, 22 Nov): Space Money #1. Luna-25 ~₹1,600 cr reported, crashed 20 Aug 2023 (Tribune, Statesman, BI $200M); Chandrayaan-3 ~₹615 cr / ~$74M reported press figures, ISRO gave no breakdown (Tribune, Statesman, DH ₹613 cr, BI); landed 23 Aug near the south pole, first in that region (BI); Interstellar $165M (BI, Statesman); ₹615 cr ÷ 140 cr people = ₹4.39 each. Next Space Money (alternate Sunday 6 Dec slot is the carousel test, so space #2 on 13 Dec or later): SP-2 Mangalyaan |
-| SP-2 | Mangalyaan: Mars on a budget (cost per km: compute) | idea |
+| SP-2 | Mangalyaan: Mars on a budget (cost per km: compute) | made (p036, 13 Dec): Space Money #2, "Mars was cheaper than your auto ride". ₹450 crore (PTI/Business Standard, Business Today), $74M (CNN, NBC); ~680 million km to Mars orbit (PTI/Business Standard, Down To Earth); ₹450 cr ÷ 680M km = ₹6.62/km vs Bengaluru auto ₹18 per extra km from 1 Aug 2025 (Deccan Herald, Lokmat, The Week) = 2.7x; MAVEN $671M, ~9x (NBC, CNN); built for 6 months, ended 2022 after ~8 years (BNN Bloomberg, The National). Next Space Money (27 Dec, since 20 Dec is the carousel Sunday): SP-3 ISRO/NSIL commercial launches or SP-5 Starlink India |
 | SP-3 | How ISRO earns money: NSIL commercial launches, e.g. the OneWeb satellites (verify contract value) | idea |
 | SP-4 | A day on Venus is longer than its year (NASA) + what it would cost to go | idea |
 | SP-5 | Starlink in India: price and how it makes money (verify) | idea |

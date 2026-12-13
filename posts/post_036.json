@@ -1,0 +1,214 @@
+{
+ "out": "posts/post_036.mp4",
+ "voice": "audio/post_036_vo.wav",
+ "mood": "dark",
+ "seed": 3036,
+ "cuts": [
+  7.25,
+  13.6,
+  19.1,
+  23.4,
+  27.35,
+  34.2,
+  39.9
+ ],
+ "beats": [
+  {
+   "say": "Nobody tells you India went to Mars for under seven rupees a kilometre. Your auto charges eighteen. How?",
+   "lines": [
+    [
+     "SPACE MONEY #2",
+     "Y"
+    ],
+    [
+     "Mars was cheaper",
+     "y"
+    ],
+    [
+     "than your auto ride",
+     "w"
+    ]
+   ],
+   "art": [
+    "🛺",
+    "🚀"
+   ],
+   "bg": "lilac",
+   "count": false
+  },
+  {
+   "say": "In 2013, ISRO launched Mangalyaan to Mars for about four hundred and fifty crore rupees.",
+   "lines": [
+    [
+     "Mangalyaan, 2013",
+     "Y"
+    ],
+    [
+     "₹450 crore",
+     "y"
+    ],
+    [
+     "about $74 million",
+     "w"
+    ],
+    [
+     "PTI · Business Today · CNN",
+     "g"
+    ]
+   ],
+   "art": [
+    "🛰️"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "अब सोचो, ये गया कितनी दूर? About six hundred and eighty million kilometres.",
+   "cap": "Now think: how far did it go? About 680 million kilometres.",
+   "lines": [
+    [
+     "How far?",
+     "Y"
+    ],
+    [
+     "680 million km",
+     "y"
+    ],
+    [
+     "about 10 months to Mars",
+     "w"
+    ],
+    [
+     "PTI · Down To Earth",
+     "g"
+    ]
+   ],
+   "art": [
+    "🌍",
+    "🔴"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "Divide one by the other. About six rupees sixty paise a kilometre.",
+   "lines": [
+    [
+     "₹450 cr ÷ 680M km",
+     "W"
+    ],
+    [
+     "₹6.6 a km",
+     "y"
+    ],
+    [
+     "to reach Mars",
+     "w"
+    ]
+   ],
+   "art": [
+    "coin:₹"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "और बेंगलुरु का ऑटो? हर extra kilometre के eighteen rupees.",
+   "cap": "And a Bengaluru auto? Eighteen rupees for every extra kilometre.",
+   "lines": [
+    [
+     "Bengaluru auto",
+     "Y"
+    ],
+    [
+     "₹18 a km",
+     "y"
+    ],
+    [
+     "almost 3x Mars",
+     "w"
+    ],
+    [
+     "Fares from Aug 2025 · Deccan Herald · Lokmat",
+     "g"
+    ]
+   ],
+   "art": [
+    "🛺"
+   ],
+   "bg": "coral",
+   "count": false
+  },
+  {
+   "say": "NASA's MAVEN went to Mars the same year. Six hundred and seventy-one million dollars. Nine times more.",
+   "lines": [
+    [
+     "NASA's MAVEN",
+     "Y"
+    ],
+    [
+     "$671 million",
+     "y"
+    ],
+    [
+     "9x Mangalyaan",
+     "w"
+    ],
+    [
+     "NBC News · CNN",
+     "g"
+    ]
+   ],
+   "art": [
+    "🛰️",
+    "coin:%"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "और सबसे बड़ी बात? इसे बनाया था बस six months के लिए। It worked for about eight years.",
+   "cap": "And the best part? It was built for just six months. It worked for about eight years.",
+   "lines": [
+    [
+     "Built for 6 months",
+     "W"
+    ],
+    [
+     "Worked ~8 years",
+     "y"
+    ],
+    [
+     "Mission ended 2022 · Bloomberg · The National",
+     "g"
+    ]
+   ],
+   "art": [
+    "⏳",
+    "🛰️"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "Send this to the friend who says space is a waste of money. Space Money, every two weeks. Follow for number three.",
+   "lines": [
+    [
+     "Space = waste of money?",
+     "W"
+    ],
+    [
+     "Send this to that friend",
+     "y"
+    ],
+    [
+     "Follow for Space Money #3",
+     "w"
+    ]
+   ],
+   "art": [
+    "🚀"
+   ],
+   "bg": "lilac",
+   "count": false
+  }
+ ]
+}
