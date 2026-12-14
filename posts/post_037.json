@@ -1,0 +1,227 @@
+{
+ "out": "posts/post_037.mp4",
+ "voice": "audio/post_037_vo.wav",
+ "mood": "drive",
+ "seed": 3737,
+ "cuts": [
+  5.9,
+  11.7,
+  17.2,
+  22.3,
+  27.35,
+  32.9,
+  36.4
+ ],
+ "beats": [
+  {
+   "say": "Nobody tells you why your favourite twenty-seven crore player never gets twenty-seven crore.",
+   "lines": [
+    [
+     "CRICKET MONEY #6",
+     "Y"
+    ],
+    [
+     "₹27 crore bid",
+     "y"
+    ],
+    [
+     "How much reaches the player?",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "coin:₹"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "On sixteenth December, ten teams bid in Goa, with nearly three hundred crore to spend.",
+   "lines": [
+    [
+     "IPL 2027 auction",
+     "Y"
+    ],
+    [
+     "16 Dec · Goa",
+     "y"
+    ],
+    [
+     "10 teams · ₹297.95 cr in purses · 66 slots",
+     "w"
+    ],
+    [
+     "Outlook, News24, Business Today",
+     "g"
+    ]
+   ],
+   "art": [
+    "🔨",
+    "🏟️"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "Take the record: Lucknow's twenty-seven crore for Rishabh Pant. And that's per season.",
+   "lines": [
+    [
+     "The record",
+     "Y"
+    ],
+    [
+     "₹27 crore",
+     "y"
+    ],
+    [
+     "Rishabh Pant, LSG · per season",
+     "w"
+    ],
+    [
+     "2024 auction · Business Today, Outlook",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "coin:₹"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "पहला कट तो पैसा आने से पहले ही लगता है। Ten percent, two point seven crore.",
+   "cap": "The first cut comes before the money even arrives. Ten percent, ₹2.7 crore.",
+   "lines": [
+    [
+     "Cut 1: before payday",
+     "Y"
+    ],
+    [
+     "₹2.7 crore",
+     "y"
+    ],
+    [
+     "10% TDS, deducted by the team",
+     "w"
+    ],
+    [
+     "Business Today, Tax2win",
+     "g"
+    ]
+   ],
+   "art": [
+    "✂️",
+    "coin:₹"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "That's just the advance. At this level, the top tax rate is thirty-nine percent.",
+   "lines": [
+    [
+     "Just the advance",
+     "Y"
+    ],
+    [
+     "39%",
+     "y"
+    ],
+    [
+     "30% slab + 25% surcharge + 4% cess",
+     "w"
+    ],
+    [
+     "New regime top rate · ClearTax, inkl",
+     "g"
+    ]
+   ],
+   "art": [
+    "🧾",
+    "coin:%"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "सोचो, about ten and a half crore सीधा tax में। He keeps roughly sixteen and a half.",
+   "cap": "Think about it: about ₹10.5 crore goes straight to tax. He keeps roughly ₹16.5 crore.",
+   "lines": [
+    [
+     "Tax ≈ ₹10.5 crore",
+     "Y"
+    ],
+    [
+     "₹16.5 crore",
+     "y"
+    ],
+    [
+     "left for the player, per season",
+     "w"
+    ],
+    [
+     "If all taxed in India, new regime · computed",
+     "g"
+    ]
+   ],
+   "art": [
+    "📉",
+    "coin:₹"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "And it's paid in parts, some only after the season ends.",
+   "lines": [
+    [
+     "Paid in parts",
+     "Y"
+    ],
+    [
+     "Not one cheque",
+     "y"
+    ],
+    [
+     "some only after the season ends",
+     "w"
+    ],
+    [
+     "CricTracker, Deccan Herald",
+     "g"
+    ]
+   ],
+   "art": [
+    "📅",
+    "coin:₹"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "Send this to the friend who thinks that screen shows cash. Pant at twenty-seven: worth it, or overpaid? One cricket money secret every week. Follow for number seven.",
+   "lines": [
+    [
+     "CRICKET MONEY",
+     "Y"
+    ],
+    [
+     "Pant at ₹27 cr?",
+     "y"
+    ],
+    [
+     "Worth it or overpaid?",
+     "s"
+    ],
+    [
+     "Follow for #7",
+     "W"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "🤔"
+   ],
+   "bg": "lilac",
+   "count": false
+  }
+ ]
+}

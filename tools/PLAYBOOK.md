@@ -44,13 +44,13 @@ Read this before making or reworking any post. The owner's notes on a specific p
    | Mon | Cricket Money | IPL/BCCI money, player earnings, records, rivalries, cricket history with a twist |
    | Tue | F1 Explained | Rotate: engineering/tech (banned tricks first) → business/money → history/legends → drivers & rivalries → teams and rules |
    | Wed | Who Keeps What | "You pay ₹X for Y. Who keeps what?" (petrol, flights, cinema, cars, LPG, IRCTC). This week's results decode or deal goes here instead when due |
-   | Thu | India Built This | History test: India's engineering marvels and old business history (forts, temples, stepwells, railways, dabbawalas) |
+   | Thu | Sport Money | From 17 Dec (E4 dropped history, E11 test): other sports as "SPORT MONEY #n" (football clubs, chess, tennis, kabaddi, Olympics, javelin), timed to a live event when there is one. History stays a long-video topic only |
    | Fri | Long video | Rotate: F1 story → cricket story → history story → brand story |
    | Sat | Short from the long video | One only, ending with "The full story is on our YouTube channel, Behind The Hype." |
-   | Sun | Space Money / Sport Money | Alternate: space (ISRO vs NASA costs, how satellites make money, astronomy with a number) and other sports as the "SPORT MONEY #n" series (football clubs, Olympics, chess, kabaddi; started 29 Nov with p024) |
+   | Sun | Space Money / carousel | Space Money (ISRO vs NASA costs, how satellites make money, astronomy with a number; 4-reel test E5) alternating with the carousel cheat sheet. Other sports moved to Thursday (14 Dec) |
 
-5. **Test pillars get 4 reels each before a verdict** (history Thursdays, space every other Sunday). Judge by sends per reach, follows and skip rate versus that fortnight's sport and money reels. Log the results in tools/EXPERIMENTS.md. Drop or keep only after 4 data points.
-6. **One deep reel a week (60–90 s).** Usually Wednesday's Who Keeps What, in the style of @untoldlessons_0's IPL owner reel: a full money walk-through, one step per beat, every number on screen.
+5. **Test pillars get 4 reels each before a verdict** (space every other Sunday; Sport Money Thursdays from 17 Dec, E11). History was dropped as a reel slot on 14 Dec (E4). Judge by sends per reach, follows and skip rate versus that fortnight's sport and money reels. Log the results in tools/EXPERIMENTS.md. Drop or keep only after 4 data points.
+6. **One deep reel a week (50–60 s final; E3, 14 Dec: the 75 s one was the worst reel ever).** Usually Wednesday's Who Keeps What, in the style of @untoldlessons_0's IPL owner reel: a full money walk-through, one step per beat, every number on screen.
    - Keep it under 4.6 MB: render 720x1280 if needed. Illustrated scenes compress well.
    - All other reels stay 25–40 s.
 7. **Sport visuals are illustrations only.**
@@ -80,6 +80,7 @@ Read this before making or reworking any post. The owner's notes on a specific p
   - **NEVER** a photo of a real person: drivers, players, founders and leaders are all out.
   - No logos as the subject. Modern F1 team cars carry sponsor logos, so for F1 use circuits, historic cars, engines and parts, or keep the drawn style.
   - Look at every picture with the Read tool before using it.
+- **Since 14 Dec (E9 dropped): photo reels held 4.7 s vs 8.9 s, so use a photo only when the reel needs one.**
 - **Use:** on a beat, add `"photo": "img/<name>.jpg"` and `"credit": "<credit line>"`. This works in both bth_reel3.py and bth_long.py.
   - The picture shows as a tilted print with a slow zoom; any art shrinks to one sticker on its corner.
   - Optional `"pc": [fx, fy, w, h]` rings a spot on the picture in red (fractions of the picture), drawn as the narrator says it.
