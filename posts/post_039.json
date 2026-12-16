@@ -1,0 +1,288 @@
+{
+ "out": "posts/post_039.mp4",
+ "voice": "audio/post_039_vo_fit.wav",
+ "mood": "bright",
+ "seed": 3939,
+ "cuts": [
+  8.4,
+  16.4,
+  19.8,
+  25.5,
+  35.05,
+  44.7,
+  50.5,
+  62.9,
+  67.27
+ ],
+ "beats": [
+  {
+   "say": "Why does your seven lakh car cost you one and a half lakh before Maruti earns a rupee? You're haggling with the wrong person.",
+   "lines": [
+    [
+     "WHO KEEPS WHAT #4",
+     "Y"
+    ],
+    [
+     "₹7 lakh car",
+     "y"
+    ],
+    [
+     "The biggest cut isn't Maruti's",
+     "w"
+    ],
+    [
+     "So who takes it?",
+     "s"
+    ]
+   ],
+   "art": [
+    "🚗",
+    "coin:₹"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "Take a seven lakh small car in Delhi. First, GST. Eighteen percent since September 2025, down from twenty-eight.",
+   "lines": [
+    [
+     "Share 1: GST",
+     "Y"
+    ],
+    [
+     "18%",
+     "y"
+    ],
+    [
+     "small cars, since 22 Sep 2025 (was 28%)",
+     "s"
+    ],
+    [
+     "PIB; CarDekho: cess removed",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏛️",
+    "coin:%"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "That's one lakh seven thousand, already inside the price.",
+   "lines": [
+    [
+     "Already inside ₹7 lakh",
+     "Y"
+    ],
+    [
+     "₹1.07 lakh",
+     "y"
+    ],
+    [
+     "goes to the government",
+     "s"
+    ],
+    [
+     "7,00,000 × 18 ÷ 118 = ₹1,06,780",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏛️",
+    "coin:₹"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "फिर registration पर Delhi का road tax, seven percent. यानी forty-nine thousand rupees और।",
+   "cap": "Then, at registration, Delhi's road tax: 7%. That's another ₹49,000.",
+   "lines": [
+    [
+     "Share 2: road tax (Delhi)",
+     "Y"
+    ],
+    [
+     "+₹49,000",
+     "y"
+    ],
+    [
+     "7% for cars ₹6–10 lakh, on top",
+     "s"
+    ],
+    [
+     "Policybazaar, Cars24 (Delhi slabs)",
+     "g"
+    ]
+   ],
+   "art": [
+    "📝",
+    "🛣️"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "Now the showroom you're bargaining with. Dealers get about five percent of the price. Roughly thirty-five thousand, and that pays the rent, the staff and the test-drive car.",
+   "lines": [
+    [
+     "Share 3: the showroom",
+     "Y"
+    ],
+    [
+     "≈ ₹35,000",
+     "y"
+    ],
+    [
+     "about 5% · pays rent, staff, demo car",
+     "s"
+    ],
+    [
+     "Maruti dealer margin 5.07% · FADA survey",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏬",
+    "🔑"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "And Maruti? Last quarter it sold a record six lakh ninety-seven thousand cars and made over two thousand four hundred crore in profit. About thirty-five thousand rupees a car.",
+   "lines": [
+    [
+     "Share 4: Maruti",
+     "Y"
+    ],
+    [
+     "≈ ₹35,000",
+     "y"
+    ],
+    [
+     "profit per car, Jul–Sep 2026",
+     "s"
+    ],
+    [
+     "₹2,414.9 cr ÷ 6,96,654 cars = ₹34,664",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏭",
+    "🚗"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "और सुनो, एक साल पहले यही कमाई थी लगभग sixty thousand per car। Cars ज़्यादा बिकीं, पर हर car पर कमाई कम।",
+   "cap": "And listen: a year ago, it was about ₹60,000 a car. More cars sold, but less earned on each.",
+   "lines": [
+    [
+     "A year ago",
+     "Y"
+    ],
+    [
+     "≈ ₹60,000",
+     "y"
+    ],
+    [
+     "per car. More cars, less on each",
+     "s"
+    ],
+    [
+     "₹3,293 cr ÷ 5,50,874 cars (Jul–Sep 2025)",
+     "g"
+    ]
+   ],
+   "art": [
+    "📉",
+    "🚗"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "So the scoreboard. Government, one lakh fifty-six thousand. Maruti, thirty-five thousand. Dealer, thirty-five thousand. The other five lakh twenty thousand is steel, parts, workers and the factory.",
+   "lines": [
+    [
+     "The scoreboard",
+     "Y"
+    ],
+    [
+     "Govt ₹1.56 lakh",
+     "y"
+    ],
+    [
+     "Maruti ₹35K · Dealer ₹35K",
+     "W"
+    ],
+    [
+     "rest ≈ ₹5.2 lakh: steel, parts, workers",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏛️",
+    "🏭",
+    "🏬"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "सोचो, हर car पर सरकार Maruti से साढ़े चार गुना ज़्यादा कमाती है।",
+   "cap": "Think about it: on every car, the government earns 4.5 times more than Maruti.",
+   "lines": [
+    [
+     "Govt vs Maruti",
+     "Y"
+    ],
+    [
+     "4.5x",
+     "y"
+    ],
+    [
+     "more, on every car",
+     "s"
+    ],
+    [
+     "₹1,55,780 ÷ ₹34,664 = 4.49",
+     "g"
+    ]
+   ],
+   "art": [
+    "🤯",
+    "coin:₹"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "Send this to the friend booking his first car who thinks the showroom is looting him. One price, broken down, every week. Follow for number five.",
+   "lines": [
+    [
+     "WHO KEEPS WHAT",
+     "Y"
+    ],
+    [
+     "Send this",
+     "y"
+    ],
+    [
+     "to the friend booking his first car",
+     "w"
+    ],
+    [
+     "Follow for #5",
+     "W"
+    ]
+   ],
+   "art": [
+    "📲",
+    "🚗"
+   ],
+   "bg": "lilac",
+   "count": false
+  }
+ ]
+}
