@@ -64,6 +64,8 @@ Updated by the daily run on Mondays and Thursdays from the Make "insights" pull.
 | long_002 | F1 Banned Tech Explained: 6 Tricks Too Clever to Keep (8 YT views, 7 Dec) | X_nu1WJxYcU | https://youtu.be/X_nu1WJxYcU | 2026-11-21 | p017 (owner sets Related video) |
 | long_003 | Kochi Tuskers: The IPL Team That Played Just 14 Matches (IG Part 1 hand-posted ~1 Dec: 1,248 views, 33 s avg watch) | (owner uploaded 1 Dec; link not yet given) | — | 2026-12-01 | p023 (Sat 28 Nov, owner sets Related video) |
 | long_004 | East India Company: How a Trading Company Ruled India | (not uploaded yet; built 5 Dec, 4:18) | — | — | p029 (owner sets Related video) |
+| long_005 | Royal Enfield: How India Saved a Dying British Brand | (not uploaded yet; built 12 Dec, 3:55) | — | — | p035 (owner sets Related video) |
+| long_006 | Indian Grand Prix: Why F1 Left India After 3 Races | (not uploaded yet; built 18 Dec, 4:01) | — | — | Saturday 19 Dec Short (owner sets Related video) |
 
 ## Followers / subscribers (owner-reported)
 | Date | Instagram followers | YouTube subscribers | Note |

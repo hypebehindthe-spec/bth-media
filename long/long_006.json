@@ -1,0 +1,835 @@
+{
+ "out": "long/long_006.mp4",
+ "title_bar": {
+  "brand": "BEHIND THE HYPE",
+  "line1": "INDIA HAD AN F1 RACE.",
+  "line2": "THEN IT VANISHED.",
+  "sub": "Indian Grand Prix · Greater Noida · 2011–2026"
+ },
+ "mood": "drive",
+ "seed": 606,
+ "ig_tag": "INDIA'S LOST F1 RACE · PART {n}",
+ "sections": [
+  {
+   "chapter": "The dream",
+   "bg": "sun",
+   "voice": "audio/long_006_s1b.wav",
+   "beats": [
+    {
+     "say": "In 2011, ninety-five thousand people came to a racetrack outside Delhi to watch Formula One. Two years later, the race was gone. And it has never come back.",
+     "lines": [
+      [
+       "F1 EXPLAINED · THE LONG STORY",
+       "Y"
+      ],
+      [
+       "India had an F1 race.",
+       "w"
+      ],
+      [
+       "Then it vanished.",
+       "y"
+      ],
+      [
+       "Buddh International Circuit, Greater Noida",
+       "s"
+      ]
+     ],
+     "art": [
+      "🏎️",
+      "🏟️"
+     ],
+     "count": false
+    },
+    {
+     "say": "This is the story of the Indian Grand Prix. And of one question that helped kill it. Is Formula One a sport? Or just entertainment?",
+     "lines": [
+      [
+       "Sport?",
+       "w"
+      ],
+      [
+       "Or entertainment?",
+       "y"
+      ]
+     ],
+     "art": [
+      "⚖️",
+      "🏎️"
+     ]
+    },
+    {
+     "say": "सोचो, इतना बड़ा track बना, और आज वहाँ Formula One नहीं होता।",
+     "lines": [
+      [
+       "A world-class track.",
+       "w"
+      ],
+      [
+       "No F1 since 2013.",
+       "y"
+      ]
+     ],
+     "art": [
+      "🏗️",
+      "🏁"
+     ],
+     "count": false,
+     "cap": "Think about it: a track this big was built, and today there's no Formula One there."
+    },
+    {
+     "say": "India had chased a race for years. Plans in Hyderabad and Mumbai came and went.",
+     "lines": [
+      [
+       "Hyderabad. Mumbai.",
+       "w"
+      ],
+      [
+       "Plans came and went.",
+       "y"
+      ]
+     ],
+     "art": [
+      "🏙️",
+      "🗺️"
+     ]
+    },
+    {
+     "say": "Then, in 2007, a deal. A builder called the Jaypee Group would build a track from scratch, in Greater Noida, along the Yamuna Expressway.",
+     "lines": [
+      [
+       "2007",
+       "y"
+      ],
+      [
+       "a track from scratch",
+       "w"
+      ],
+      [
+       "Jaypee Group · Greater Noida",
+       "s"
+      ]
+     ],
+     "art": [
+      "🏗️",
+      "🛣️"
+     ],
+     "count": false
+    },
+    {
+     "say": "The designer was Hermann Tilke, who drew many of F1's modern tracks. The cost? About two thousand crore rupees.",
+     "lines": [
+      [
+       "₹2,000 crore",
+       "y"
+      ],
+      [
+       "designed by Hermann Tilke",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏁",
+      "coin:₹"
+     ]
+    },
+    {
+     "say": "और सबसे बड़ी बात? ये पैसा सरकार नहीं, एक private company लगा रही थी।",
+     "lines": [
+      [
+       "No government money.",
+       "y"
+      ],
+      [
+       "A private company paid.",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏢",
+      "coin:₹"
+     ],
+     "cap": "And the biggest thing? A private company was paying for this, not the government."
+    },
+    {
+     "say": "Remember that. Because it decides how this story ends.",
+     "lines": [
+      [
+       "Remember",
+       "w"
+      ],
+      [
+       "who paid",
+       "y"
+      ]
+     ],
+     "art": [
+      "🧾"
+     ]
+    }
+   ],
+   "cuts": [
+    11.9,
+    21.85,
+    26.25,
+    32.35,
+    41.56,
+    49.64,
+    54.46
+   ]
+  },
+  {
+   "chapter": "Race day",
+   "bg": "sky",
+   "voice": "audio/long_006_s2.wav",
+   "beats": [
+    {
+     "say": "The first Indian Grand Prix was held on the thirtieth of October, 2011.",
+     "lines": [
+      [
+       "30 Oct 2011",
+       "y"
+      ],
+      [
+       "the first Indian Grand Prix",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏁",
+      "🏎️"
+     ],
+     "count": false
+    },
+    {
+     "say": "It wasn't smooth. Teams found dust on the track, power cuts in the paddock, and in the very first practice session, a stray dog ran onto the circuit.",
+     "lines": [
+      [
+       "Dust. Power cuts.",
+       "w"
+      ],
+      [
+       "And a dog.",
+       "y"
+      ],
+      [
+       "first practice, October 2011",
+       "s"
+      ]
+     ],
+     "art": [
+      "🐕",
+      "🏎️"
+     ],
+     "circle": 0
+    },
+    {
+     "say": "But the crowd came. About ninety-five thousand fans over the weekend.",
+     "lines": [
+      [
+       "95,000",
+       "y"
+      ],
+      [
+       "fans that weekend",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏟️",
+      "🎉"
+     ]
+    },
+    {
+     "say": "India had its own driver on the grid, Narain Karthikeyan. And an Indian-owned team, Force India.",
+     "lines": [
+      [
+       "Narain Karthikeyan",
+       "w"
+      ],
+      [
+       "+ Force India",
+       "y"
+      ]
+     ],
+     "art": [
+      "🏎️",
+      "🏁"
+     ]
+    },
+    {
+     "say": "Sebastian Vettel won from pole, led every single lap, and set the fastest lap too.",
+     "lines": [
+      [
+       "Vettel",
+       "y"
+      ],
+      [
+       "pole, every lap, fastest lap",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏆"
+     ]
+    },
+    {
+     "say": "और फिर? अगले साल भी Vettel, और उसके अगले साल भी Vettel।",
+     "lines": [
+      [
+       "2011 · 2012 · 2013",
+       "y"
+      ],
+      [
+       "Vettel won all three",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏆",
+      "🥇"
+     ],
+     "count": false,
+     "cap": "And then? Vettel again the next year, and the year after that too."
+    },
+    {
+     "say": "In 2013, he sealed his fourth world title in a row right here, in Greater Noida.",
+     "lines": [
+      [
+       "4th title in a row",
+       "y"
+      ],
+      [
+       "sealed in India, 2013",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏆"
+     ],
+     "count": false
+    },
+    {
+     "say": "On the track, India was a hit. Off the track, a bill was growing.",
+     "lines": [
+      [
+       "On track: a hit",
+       "w"
+      ],
+      [
+       "Off track: a bill",
+       "y"
+      ]
+     ],
+     "art": [
+      "🧾",
+      "coin:₹"
+     ]
+    }
+   ],
+   "cuts": [
+    5.55,
+    15.8,
+    20.9,
+    27.8,
+    34.0,
+    38.4,
+    44.7
+   ]
+  },
+  {
+   "chapter": "Sport or entertainment?",
+   "bg": "mint",
+   "voice": "audio/long_006_s3b.wav",
+   "beats": [
+    {
+     "say": "Every Grand Prix pays Formula One a fee to host the race. India's first fee was about two hundred crore rupees. And it went up every year.",
+     "lines": [
+      [
+       "₹198 crore",
+       "y"
+      ],
+      [
+       "the first year's race fee",
+       "w"
+      ],
+      [
+       "about ₹250 crore by year three",
+       "s"
+      ]
+     ],
+     "art": [
+      "🧾",
+      "coin:₹"
+     ]
+    },
+    {
+     "say": "Most hosts get help from their government. They see a race as tourism, a showcase for the country. Here, there was no such help.",
+     "lines": [
+      [
+       "Most hosts:",
+       "w"
+      ],
+      [
+       "the government helps",
+       "y"
+      ]
+     ],
+     "art": [
+      "🏛️",
+      "✈️"
+     ]
+    },
+    {
+     "say": "Uttar Pradesh treated Formula One as entertainment, not sport. And entertainment gets taxed.",
+     "lines": [
+      [
+       "Entertainment,",
+       "y"
+      ],
+      [
+       "not sport",
+       "w"
+      ],
+      [
+       "so it was taxed",
+       "s"
+      ]
+     ],
+     "art": [
+      "🎭",
+      "⚖️"
+     ]
+    },
+    {
+     "say": "In 2011, a case even reached the Supreme Court, asking why an event like this should get any tax break at all.",
+     "lines": [
+      [
+       "Supreme Court",
+       "y"
+      ],
+      [
+       "\"why a tax break?\"",
+       "w"
+      ],
+      [
+       "2011",
+       "s"
+      ]
+     ],
+     "art": [
+      "⚖️"
+     ]
+    },
+    {
+     "say": "Days before the first race, the court told the organisers to set aside a quarter of all ticket money until the case was decided.",
+     "lines": [
+      [
+       "25%",
+       "y"
+      ],
+      [
+       "of ticket money, set aside",
+       "w"
+      ],
+      [
+       "Supreme Court order, 21 Oct 2011",
+       "g"
+      ]
+     ],
+     "art": [
+      "🎟️",
+      "coin:₹"
+     ]
+    },
+    {
+     "say": "मतलब, पहली race से पहले ही, टिकट का पैसा अदालत में अटक गया।",
+     "lines": [
+      [
+       "Ticket money,",
+       "w"
+      ],
+      [
+       "stuck in court",
+       "y"
+      ]
+     ],
+     "art": [
+      "🎟️",
+      "🔒"
+     ],
+     "cap": "So before the first race even started, the ticket money was stuck in court."
+    },
+    {
+     "say": "Then came customs duties on imported equipment. And by 2013, the crowds had started to shrink.",
+     "lines": [
+      [
+       "Customs duties",
+       "w"
+      ],
+      [
+       "+ shrinking crowds",
+       "y"
+      ]
+     ],
+     "art": [
+      "📦",
+      "🏟️"
+     ]
+    },
+    {
+     "say": "Send this to the friend who thinks F1 never came to India. Because what happened next is the part nobody talks about.",
+     "lines": [
+      [
+       "Send this",
+       "Y"
+      ],
+      [
+       "to your F1 friend",
+       "y"
+      ]
+     ],
+     "art": [
+      "📲"
+     ]
+    }
+   ],
+   "cuts": [
+    10.6,
+    20.6,
+    27.85,
+    36.55,
+    45.25,
+    50.65,
+    58.45
+   ]
+  },
+  {
+   "chapter": "The bill",
+   "bg": "coral",
+   "voice": "audio/long_006_s4.wav",
+   "beats": [
+    {
+     "say": "In 2013, after just three races, the news came. No Indian Grand Prix in 2014.",
+     "lines": [
+      [
+       "2014",
+       "y"
+      ],
+      [
+       "no Indian Grand Prix",
+       "w"
+      ]
+     ],
+     "art": [
+      "🗓️",
+      "❌"
+     ],
+     "count": false
+    },
+    {
+     "say": "It was meant to be a one-year break, back in 2015. The contract was for five years. India got three.",
+     "lines": [
+      [
+       "5-year contract",
+       "w"
+      ],
+      [
+       "3 races",
+       "y"
+      ]
+     ],
+     "art": [
+      "📜"
+     ]
+    },
+    {
+     "say": "But 2015 never came. The tax fight was never settled.",
+     "lines": [
+      [
+       "2015",
+       "y"
+      ],
+      [
+       "cancelled too",
+       "w"
+      ]
+     ],
+     "art": [
+      "🗓️",
+      "⚖️"
+     ],
+     "count": false
+    },
+    {
+     "say": "Jaypee wrote off about one hundred and sixty crore rupees of losses on the race.",
+     "lines": [
+      [
+       "₹160 crore",
+       "y"
+      ],
+      [
+       "written off as losses",
+       "w"
+      ]
+     ],
+     "art": [
+      "📉",
+      "coin:₹"
+     ]
+    },
+    {
+     "say": "सोचो, इतना बड़ा track बनाया, और हाथ में आया सिर्फ़ घाटा।",
+     "lines": [
+      [
+       "A huge track.",
+       "w"
+      ],
+      [
+       "A loss in hand.",
+       "y"
+      ]
+     ],
+     "art": [
+      "🏗️",
+      "📉"
+     ],
+     "cap": "Imagine: you build a track this big, and all you're left holding is a loss."
+    },
+    {
+     "say": "And Formula One said it was still owed about fifty-one million dollars in fees.",
+     "lines": [
+      [
+       "$51 million",
+       "y"
+      ],
+      [
+       "in unpaid fees",
+       "w"
+      ]
+     ],
+     "art": [
+      "🧾"
+     ]
+    },
+    {
+     "say": "Then, in 2017, a twist. India's Supreme Court ruled that F1's own company had a permanent base in India, through this track. So it owed Indian tax on what it earned here. About forty percent.",
+     "lines": [
+      [
+       "2017",
+       "y"
+      ],
+      [
+       "F1 itself owed Indian tax",
+       "w"
+      ],
+      [
+       "~40%, Supreme Court, Apr 2017",
+       "g"
+      ]
+     ],
+     "art": [
+      "⚖️",
+      "coin:%"
+     ],
+     "count": false
+    },
+    {
+     "say": "Meanwhile, Jaypee sank deep into debt. The track sat mostly empty. MotoGP came once, in 2023, and then it was gone again.",
+     "lines": [
+      [
+       "An empty track",
+       "w"
+      ],
+      [
+       "one MotoGP race, 2023",
+       "y"
+      ]
+     ],
+     "art": [
+      "🏍️",
+      "🏁"
+     ],
+     "count": false
+    }
+   ],
+   "cuts": [
+    7.5,
+    14.3,
+    18.7,
+    23.05,
+    27.35,
+    32.5,
+    45.93
+   ]
+  },
+  {
+   "chapter": "The comeback?",
+   "bg": "lilac",
+   "voice": "audio/long_006_s5.wav",
+   "beats": [
+    {
+     "say": "Now the track has a new owner. In 2026, the Adani Group won the right to buy Jaypee's assets, circuit included, for fourteen thousand, five hundred and thirty-five crore rupees.",
+     "lines": [
+      [
+       "₹14,535 crore",
+       "y"
+      ],
+      [
+       "Adani buys Jaypee's assets",
+       "w"
+      ],
+      [
+       "the F1 track included · 2026",
+       "s"
+      ]
+     ],
+     "art": [
+      "🤝",
+      "🏁"
+     ]
+    },
+    {
+     "say": "Karan Adani says he is personally working to bring Formula One back.",
+     "lines": [
+      [
+       "Karan Adani:",
+       "w"
+      ],
+      [
+       "\"personally engaged\"",
+       "y"
+      ]
+     ],
+     "art": [
+      "🏎️"
+     ]
+    },
+    {
+     "say": "India's sports minister even said 2027. F1's answer? We won't be racing there in 2027.",
+     "lines": [
+      [
+       "2027?",
+       "y"
+      ],
+      [
+       "F1: \"we won't be racing there\"",
+       "w"
+      ]
+     ],
+     "art": [
+      "🗓️",
+      "❌"
+     ],
+     "count": false
+    },
+    {
+     "say": "So in September, the government set up a task force under NITI Aayog. At the top of its list? Tax.",
+     "lines": [
+      [
+       "Task force",
+       "y"
+      ],
+      [
+       "NITI Aayog · Sept 2026",
+       "w"
+      ],
+      [
+       "first on the list: tax",
+       "s"
+      ]
+     ],
+     "art": [
+      "🏛️",
+      "📋"
+     ]
+    },
+    {
+     "say": "यानी, जिस tax की वजह से race गई थी, वापसी भी वहीं से शुरू होगी।",
+     "lines": [
+      [
+       "It left over tax.",
+       "w"
+      ],
+      [
+       "It returns over tax.",
+       "y"
+      ]
+     ],
+     "art": [
+      "⚖️",
+      "🏎️"
+     ],
+     "cap": "So the tax that drove the race away is exactly where the comeback has to start."
+    },
+    {
+     "say": "F1's boss, Stefano Domenicali, says the interest is big. But it won't happen in the very short term.",
+     "lines": [
+      [
+       "\"Big interest\"",
+       "y"
+      ],
+      [
+       "\"not in the very short term\"",
+       "w"
+      ],
+      [
+       "Stefano Domenicali, F1 CEO",
+       "s"
+      ]
+     ],
+     "art": [
+      "🏎️"
+     ]
+    },
+    {
+     "say": "Next week: India won the 1983 World Cup. Then the board had to find the money to reward its heroes. Subscribe so you don't miss it.",
+     "lines": [
+      [
+       "Next week",
+       "Y"
+      ],
+      [
+       "1983: who paid the heroes?",
+       "y"
+      ],
+      [
+       "Subscribe",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏏",
+      "🏆"
+     ],
+     "count": false
+    },
+    {
+     "say": "And tell us in the comments. Should India spend public money to bring Formula One back? Yes or no?",
+     "lines": [
+      [
+       "Public money for F1?",
+       "y"
+      ],
+      [
+       "yes or no, in the comments",
+       "w"
+      ]
+     ],
+     "art": [
+      "💬"
+     ]
+    }
+   ],
+   "cuts": [
+    11.7,
+    15.97,
+    23.4,
+    29.5,
+    35.2,
+    41.75,
+    50.07
+   ]
+  }
+ ]
+}
