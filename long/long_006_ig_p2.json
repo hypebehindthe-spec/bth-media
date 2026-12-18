@@ -1,0 +1,363 @@
+{
+ "out": "long/long_006_ig_p2.mp4",
+ "voice": "long/long_006_ig_p2_voice.wav",
+ "mood": "drive",
+ "seed": 608,
+ "cuts": [
+  7.5,
+  14.3,
+  18.7,
+  23.05,
+  27.35,
+  32.5,
+  45.93,
+  55.83,
+  67.83,
+  72.1,
+  79.53,
+  85.63,
+  91.33,
+  97.88,
+  106.2,
+  112.23
+ ],
+ "beats": [
+  {
+   "say": "In 2013, after just three races, the news came. No Indian Grand Prix in 2014.",
+   "lines": [
+    [
+     "INDIA'S LOST F1 RACE · PART 2",
+     "Y"
+    ],
+    [
+     "2014",
+     "y"
+    ],
+    [
+     "no Indian Grand Prix",
+     "w"
+    ]
+   ],
+   "art": [
+    "🗓️",
+    "❌"
+   ],
+   "count": false,
+   "bg": "coral"
+  },
+  {
+   "say": "It was meant to be a one-year break, back in 2015. The contract was for five years. India got three.",
+   "lines": [
+    [
+     "5-year contract",
+     "w"
+    ],
+    [
+     "3 races",
+     "y"
+    ]
+   ],
+   "art": [
+    "📜"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "But 2015 never came. The tax fight was never settled.",
+   "lines": [
+    [
+     "2015",
+     "y"
+    ],
+    [
+     "cancelled too",
+     "w"
+    ]
+   ],
+   "art": [
+    "🗓️",
+    "⚖️"
+   ],
+   "count": false,
+   "bg": "coral"
+  },
+  {
+   "say": "Jaypee wrote off about one hundred and sixty crore rupees of losses on the race.",
+   "lines": [
+    [
+     "₹160 crore",
+     "y"
+    ],
+    [
+     "written off as losses",
+     "w"
+    ]
+   ],
+   "art": [
+    "📉",
+    "coin:₹"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "सोचो, इतना बड़ा track बनाया, और हाथ में आया सिर्फ़ घाटा।",
+   "lines": [
+    [
+     "A huge track.",
+     "w"
+    ],
+    [
+     "A loss in hand.",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏗️",
+    "📉"
+   ],
+   "cap": "Imagine: you build a track this big, and all you're left holding is a loss.",
+   "bg": "coral"
+  },
+  {
+   "say": "And Formula One said it was still owed about fifty-one million dollars in fees.",
+   "lines": [
+    [
+     "$51 million",
+     "y"
+    ],
+    [
+     "in unpaid fees",
+     "w"
+    ]
+   ],
+   "art": [
+    "🧾"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "Then, in 2017, a twist. India's Supreme Court ruled that F1's own company had a permanent base in India, through this track. So it owed Indian tax on what it earned here. About forty percent.",
+   "lines": [
+    [
+     "2017",
+     "y"
+    ],
+    [
+     "F1 itself owed Indian tax",
+     "w"
+    ],
+    [
+     "~40%, Supreme Court, Apr 2017",
+     "g"
+    ]
+   ],
+   "art": [
+    "⚖️",
+    "coin:%"
+   ],
+   "count": false,
+   "bg": "coral"
+  },
+  {
+   "say": "Meanwhile, Jaypee sank deep into debt. The track sat mostly empty. MotoGP came once, in 2023, and then it was gone again.",
+   "lines": [
+    [
+     "An empty track",
+     "w"
+    ],
+    [
+     "one MotoGP race, 2023",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏍️",
+    "🏁"
+   ],
+   "count": false,
+   "bg": "coral"
+  },
+  {
+   "say": "Now the track has a new owner. In 2026, the Adani Group won the right to buy Jaypee's assets, circuit included, for fourteen thousand, five hundred and thirty-five crore rupees.",
+   "lines": [
+    [
+     "₹14,535 crore",
+     "y"
+    ],
+    [
+     "Adani buys Jaypee's assets",
+     "w"
+    ],
+    [
+     "the F1 track included · 2026",
+     "s"
+    ]
+   ],
+   "art": [
+    "🤝",
+    "🏁"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "Karan Adani says he is personally working to bring Formula One back.",
+   "lines": [
+    [
+     "Karan Adani:",
+     "w"
+    ],
+    [
+     "\"personally engaged\"",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏎️"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "India's sports minister even said 2027. F1's answer? We won't be racing there in 2027.",
+   "lines": [
+    [
+     "2027?",
+     "y"
+    ],
+    [
+     "F1: \"we won't be racing there\"",
+     "w"
+    ]
+   ],
+   "art": [
+    "🗓️",
+    "❌"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "So in September, the government set up a task force under NITI Aayog. At the top of its list? Tax.",
+   "lines": [
+    [
+     "Task force",
+     "y"
+    ],
+    [
+     "NITI Aayog · Sept 2026",
+     "w"
+    ],
+    [
+     "first on the list: tax",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏛️",
+    "📋"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "यानी, जिस tax की वजह से race गई थी, वापसी भी वहीं से शुरू होगी।",
+   "lines": [
+    [
+     "It left over tax.",
+     "w"
+    ],
+    [
+     "It returns over tax.",
+     "y"
+    ]
+   ],
+   "art": [
+    "⚖️",
+    "🏎️"
+   ],
+   "cap": "So the tax that drove the race away is exactly where the comeback has to start.",
+   "bg": "lilac"
+  },
+  {
+   "say": "F1's boss, Stefano Domenicali, says the interest is big. But it won't happen in the very short term.",
+   "lines": [
+    [
+     "\"Big interest\"",
+     "y"
+    ],
+    [
+     "\"not in the very short term\"",
+     "w"
+    ],
+    [
+     "Stefano Domenicali, F1 CEO",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏎️"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "Next week: India won the 1983 World Cup. Then the board had to find the money to reward its heroes. Subscribe so you don't miss it.",
+   "lines": [
+    [
+     "Next week",
+     "Y"
+    ],
+    [
+     "1983: who paid the heroes?",
+     "y"
+    ],
+    [
+     "Subscribe",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "🏆"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "And tell us in the comments. Should India spend public money to bring Formula One back? Yes or no?",
+   "lines": [
+    [
+     "Public money for F1?",
+     "y"
+    ],
+    [
+     "yes or no, in the comments",
+     "w"
+    ]
+   ],
+   "art": [
+    "💬"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "Full video on YouTube: Behind The Hype.",
+   "lines": [
+    [
+     "FULL VIDEO ON YOUTUBE",
+     "Y"
+    ],
+    [
+     "Behind The Hype",
+     "y"
+    ],
+    [
+     "link in bio",
+     "s"
+    ]
+   ],
+   "art": [
+    "▶️"
+   ],
+   "count": false,
+   "bg": "sun"
+  }
+ ]
+}

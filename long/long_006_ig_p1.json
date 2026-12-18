@@ -1,0 +1,526 @@
+{
+ "out": "long/long_006_ig_p1.mp4",
+ "voice": "long/long_006_ig_p1_voice.wav",
+ "mood": "drive",
+ "seed": 607,
+ "cuts": [
+  11.9,
+  21.85,
+  26.25,
+  32.35,
+  41.56,
+  49.64,
+  54.46,
+  58.55,
+  64.4,
+  74.65,
+  79.75,
+  86.65,
+  92.85,
+  97.25,
+  103.55,
+  108.68,
+  119.58,
+  129.58,
+  136.83,
+  145.53,
+  154.23,
+  159.63,
+  167.43,
+  175.48
+ ],
+ "beats": [
+  {
+   "say": "In 2011, ninety-five thousand people came to a racetrack outside Delhi to watch Formula One. Two years later, the race was gone. And it has never come back.",
+   "lines": [
+    [
+     "INDIA'S LOST F1 RACE · PART 1",
+     "Y"
+    ],
+    [
+     "India had an F1 race.",
+     "w"
+    ],
+    [
+     "Then it vanished.",
+     "y"
+    ],
+    [
+     "Buddh International Circuit, Greater Noida",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏎️",
+    "🏟️"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "This is the story of the Indian Grand Prix. And of one question that helped kill it. Is Formula One a sport? Or just entertainment?",
+   "lines": [
+    [
+     "Sport?",
+     "w"
+    ],
+    [
+     "Or entertainment?",
+     "y"
+    ]
+   ],
+   "art": [
+    "⚖️",
+    "🏎️"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "सोचो, इतना बड़ा track बना, और आज वहाँ Formula One नहीं होता।",
+   "lines": [
+    [
+     "A world-class track.",
+     "w"
+    ],
+    [
+     "No F1 since 2013.",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏗️",
+    "🏁"
+   ],
+   "count": false,
+   "cap": "Think about it: a track this big was built, and today there's no Formula One there.",
+   "bg": "sun"
+  },
+  {
+   "say": "India had chased a race for years. Plans in Hyderabad and Mumbai came and went.",
+   "lines": [
+    [
+     "Hyderabad. Mumbai.",
+     "w"
+    ],
+    [
+     "Plans came and went.",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏙️",
+    "🗺️"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "Then, in 2007, a deal. A builder called the Jaypee Group would build a track from scratch, in Greater Noida, along the Yamuna Expressway.",
+   "lines": [
+    [
+     "2007",
+     "y"
+    ],
+    [
+     "a track from scratch",
+     "w"
+    ],
+    [
+     "Jaypee Group · Greater Noida",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏗️",
+    "🛣️"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "The designer was Hermann Tilke, who drew many of F1's modern tracks. The cost? About two thousand crore rupees.",
+   "lines": [
+    [
+     "₹2,000 crore",
+     "y"
+    ],
+    [
+     "designed by Hermann Tilke",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏁",
+    "coin:₹"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "और सबसे बड़ी बात? ये पैसा सरकार नहीं, एक private company लगा रही थी।",
+   "lines": [
+    [
+     "No government money.",
+     "y"
+    ],
+    [
+     "A private company paid.",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏢",
+    "coin:₹"
+   ],
+   "cap": "And the biggest thing? A private company was paying for this, not the government.",
+   "bg": "sun"
+  },
+  {
+   "say": "Remember that. Because it decides how this story ends.",
+   "lines": [
+    [
+     "Remember",
+     "w"
+    ],
+    [
+     "who paid",
+     "y"
+    ]
+   ],
+   "art": [
+    "🧾"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "The first Indian Grand Prix was held on the thirtieth of October, 2011.",
+   "lines": [
+    [
+     "30 Oct 2011",
+     "y"
+    ],
+    [
+     "the first Indian Grand Prix",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏁",
+    "🏎️"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "It wasn't smooth. Teams found dust on the track, power cuts in the paddock, and in the very first practice session, a stray dog ran onto the circuit.",
+   "lines": [
+    [
+     "Dust. Power cuts.",
+     "w"
+    ],
+    [
+     "And a dog.",
+     "y"
+    ],
+    [
+     "first practice, October 2011",
+     "s"
+    ]
+   ],
+   "art": [
+    "🐕",
+    "🏎️"
+   ],
+   "circle": 0,
+   "bg": "sky"
+  },
+  {
+   "say": "But the crowd came. About ninety-five thousand fans over the weekend.",
+   "lines": [
+    [
+     "95,000",
+     "y"
+    ],
+    [
+     "fans that weekend",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏟️",
+    "🎉"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "India had its own driver on the grid, Narain Karthikeyan. And an Indian-owned team, Force India.",
+   "lines": [
+    [
+     "Narain Karthikeyan",
+     "w"
+    ],
+    [
+     "+ Force India",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏎️",
+    "🏁"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "Sebastian Vettel won from pole, led every single lap, and set the fastest lap too.",
+   "lines": [
+    [
+     "Vettel",
+     "y"
+    ],
+    [
+     "pole, every lap, fastest lap",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏆"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "और फिर? अगले साल भी Vettel, और उसके अगले साल भी Vettel।",
+   "lines": [
+    [
+     "2011 · 2012 · 2013",
+     "y"
+    ],
+    [
+     "Vettel won all three",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏆",
+    "🥇"
+   ],
+   "count": false,
+   "cap": "And then? Vettel again the next year, and the year after that too.",
+   "bg": "sky"
+  },
+  {
+   "say": "In 2013, he sealed his fourth world title in a row right here, in Greater Noida.",
+   "lines": [
+    [
+     "4th title in a row",
+     "y"
+    ],
+    [
+     "sealed in India, 2013",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏆"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "On the track, India was a hit. Off the track, a bill was growing.",
+   "lines": [
+    [
+     "On track: a hit",
+     "w"
+    ],
+    [
+     "Off track: a bill",
+     "y"
+    ]
+   ],
+   "art": [
+    "🧾",
+    "coin:₹"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "Every Grand Prix pays Formula One a fee to host the race. India's first fee was about two hundred crore rupees. And it went up every year.",
+   "lines": [
+    [
+     "₹198 crore",
+     "y"
+    ],
+    [
+     "the first year's race fee",
+     "w"
+    ],
+    [
+     "about ₹250 crore by year three",
+     "s"
+    ]
+   ],
+   "art": [
+    "🧾",
+    "coin:₹"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "Most hosts get help from their government. They see a race as tourism, a showcase for the country. Here, there was no such help.",
+   "lines": [
+    [
+     "Most hosts:",
+     "w"
+    ],
+    [
+     "the government helps",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏛️",
+    "✈️"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "Uttar Pradesh treated Formula One as entertainment, not sport. And entertainment gets taxed.",
+   "lines": [
+    [
+     "Entertainment,",
+     "y"
+    ],
+    [
+     "not sport",
+     "w"
+    ],
+    [
+     "so it was taxed",
+     "s"
+    ]
+   ],
+   "art": [
+    "🎭",
+    "⚖️"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "In 2011, a case even reached the Supreme Court, asking why an event like this should get any tax break at all.",
+   "lines": [
+    [
+     "Supreme Court",
+     "y"
+    ],
+    [
+     "\"why a tax break?\"",
+     "w"
+    ],
+    [
+     "2011",
+     "s"
+    ]
+   ],
+   "art": [
+    "⚖️"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "Days before the first race, the court told the organisers to set aside a quarter of all ticket money until the case was decided.",
+   "lines": [
+    [
+     "25%",
+     "y"
+    ],
+    [
+     "of ticket money, set aside",
+     "w"
+    ],
+    [
+     "Supreme Court order, 21 Oct 2011",
+     "g"
+    ]
+   ],
+   "art": [
+    "🎟️",
+    "coin:₹"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "मतलब, पहली race से पहले ही, टिकट का पैसा अदालत में अटक गया।",
+   "lines": [
+    [
+     "Ticket money,",
+     "w"
+    ],
+    [
+     "stuck in court",
+     "y"
+    ]
+   ],
+   "art": [
+    "🎟️",
+    "🔒"
+   ],
+   "cap": "So before the first race even started, the ticket money was stuck in court.",
+   "bg": "mint"
+  },
+  {
+   "say": "Then came customs duties on imported equipment. And by 2013, the crowds had started to shrink.",
+   "lines": [
+    [
+     "Customs duties",
+     "w"
+    ],
+    [
+     "+ shrinking crowds",
+     "y"
+    ]
+   ],
+   "art": [
+    "📦",
+    "🏟️"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "Send this to the friend who thinks F1 never came to India. Because what happened next is the part nobody talks about.",
+   "lines": [
+    [
+     "Send this",
+     "Y"
+    ],
+    [
+     "to your F1 friend",
+     "y"
+    ]
+   ],
+   "art": [
+    "📲"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "Part 2 is next. Follow so you don't miss it.",
+   "lines": [
+    [
+     "PART 2 IS NEXT",
+     "Y"
+    ],
+    [
+     "Follow",
+     "w"
+    ],
+    [
+     "so you don't miss it",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏁"
+   ],
+   "count": false,
+   "bg": "sun"
+  }
+ ]
+}
