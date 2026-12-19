@@ -47,6 +47,8 @@ Updated by the daily run on Mondays and Thursdays from the Make "insights" pull.
 | IG 17951071431358541 | Early copy posted 25 Nov 12:49 IST by a failed run (one of p019–p021) | ? | – | – | – | – | 231 | 207 | 11.7 | 46.2 | 0 | 0 | 0.00 | – | 2026-11-30 |
 | IG 17893532889619912 | Early copy posted 23 Nov 18:55 IST by the failed p019 run (most likely p019) | ? | – | – | – | – | 148 | 129 | 8.8 | 59.8 | 0 | 0 | 0.00 | – | 2026-11-30 |
 
+**19 Dec (Sat): p041 made** (F1 Explained #6, Short from long_006, hook score 70 WORKABLE, 38.3 s). No pull on Saturdays; its numbers come in Monday's pull once published.
+
 **17 Dec (Thu): insights pull skipped.** Only 2 reels (p038, p039, both 16 Dec) have gone out since Monday's pull, under the 3-reel bar in the Make budget. p035–p037 are approved and waiting to publish. Next pull Mon 21 Dec.
 
 **14 Dec (Mon): insights pull done (63 ops).** The data store holds 117 records and a listing still shows only the first 100, so this run read the hidden records one by one by key (a no-change update returns the record; it costs no Make operations). All 9 reels published since 6 Dec now have numbers. The pull's Instagram step only reads the newest 10 posts (the scenario's GetUserMedia limit is 10), so p022, p024 and p026 keep their 10 Dec Instagram numbers; no hand-posted long cut went out since 9 Dec. p034's YouTube id (Urv2hSriMWo) was found in the hidden p034_youtube record: the Short is live, no re-upload needed.
