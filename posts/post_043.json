@@ -1,0 +1,230 @@
+{
+ "out": "posts/post_043.mp4",
+ "voice": "audio/post_043_vo_fit.wav",
+ "mood": "drive",
+ "seed": 4343,
+ "cuts": [
+  8.49,
+  13.37,
+  17.9,
+  24.95,
+  28.86,
+  35.67,
+  40.97
+ ],
+ "beats": [
+  {
+   "say": "Nobody tells you your favourite IPL team was a four hundred and forty-six crore whisky ad. So why did it just cost thirty-seven times more?",
+   "lines": [
+    [
+     "CRICKET MONEY #8",
+     "Y"
+    ],
+    [
+     "RCB was a whisky ad.",
+     "y"
+    ],
+    [
+     "Its price tag now?",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "📣"
+   ],
+   "bg": "sun",
+   "count": false,
+   "cap": "Nobody tells you your favourite IPL team was a ₹446 crore whisky ad. So why did it just cost 37 times more?"
+  },
+  {
+   "say": "In 2008, Vijay Mallya bought Bengaluru. He says most people laughed.",
+   "lines": [
+    [
+     "2008",
+     "Y"
+    ],
+    [
+     "₹446 crore",
+     "y"
+    ],
+    [
+     "$111.6M, paid by Vijay Mallya's group",
+     "w"
+    ],
+    [
+     "Deccan Herald, Gulf News",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏟️",
+    "😂"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "और वजह cricket नहीं थी। He wanted to promote his whisky brand, Royal Challenge.",
+   "lines": [
+    [
+     "The real reason",
+     "Y"
+    ],
+    [
+     "Not cricket",
+     "y"
+    ],
+    [
+     "\"to promote my whisky brand\"",
+     "w"
+    ],
+    [
+     "Mallya, via Free Press Journal",
+     "g"
+    ]
+   ],
+   "art": [
+    "🥃",
+    "📣"
+   ],
+   "bg": "lilac",
+   "count": false,
+   "cap": "And the reason wasn't cricket. He wanted to promote his whisky brand, Royal Challenge."
+  },
+  {
+   "say": "Then, seventeen seasons without a trophy. Champions in 2025. Champions again in 2026.",
+   "lines": [
+    [
+     "RCB men, 2008 to 2024",
+     "Y"
+    ],
+    [
+     "17 seasons, 0 titles",
+     "y"
+    ],
+    [
+     "then champions in 2025 and 2026",
+     "w"
+    ],
+    [
+     "Business Today, Yahoo Sports",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏆",
+    "🏏"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "The sale closed. Sixteen thousand, six hundred and sixty crore rupees.",
+   "lines": [
+    [
+     "Sold · 17 Dec 2026",
+     "Y"
+    ],
+    [
+     "₹16,660 crore",
+     "y"
+    ],
+    [
+     "37x in rupees, 16x in dollars",
+     "w"
+    ],
+    [
+     "To an Aditya Birla-led group · Business Today",
+     "g"
+    ]
+   ],
+   "art": [
+    "🤝",
+    "coin:₹"
+   ],
+   "bg": "sky",
+   "cap": "The sale closed. ₹16,660 crore."
+  },
+  {
+   "say": "सोचो, cricket board का सिर्फ पाँच percent cut? Eight hundred and thirty-three crore. Nearly double what the whole team cost.",
+   "lines": [
+    [
+     "The BCCI's 5% fee",
+     "Y"
+    ],
+    [
+     "₹833 crore",
+     "y"
+    ],
+    [
+     "the whole team cost ₹446 crore",
+     "w"
+    ],
+    [
+     "Paid by the buyers · Deccan Herald, myKhel",
+     "g"
+    ]
+   ],
+   "art": [
+    "✂️",
+    "coin:%"
+   ],
+   "bg": "sun",
+   "cap": "Think about it: the cricket board's 5% cut alone? ₹833 crore. Nearly double what the whole team cost."
+  },
+  {
+   "say": "But RCB earned five hundred and forty-five crore last year. The new owners paid thirty times that.",
+   "lines": [
+    [
+     "One year of RCB revenue",
+     "Y"
+    ],
+    [
+     "₹545 crore",
+     "y"
+    ],
+    [
+     "price = about 30 years of it",
+     "w"
+    ],
+    [
+     "FY26 · Adgully, BW Marketing World",
+     "g"
+    ]
+   ],
+   "art": [
+    "📊",
+    "⏳"
+   ],
+   "bg": "coral",
+   "cap": "But RCB earned ₹545 crore last year. The new owners paid 30 times that."
+  },
+  {
+   "say": "Send this to your RCB friend. Smart buy, or overpaid? One cricket money secret every week. Follow for number nine.",
+   "lines": [
+    [
+     "CRICKET MONEY",
+     "Y"
+    ],
+    [
+     "Smart buy or overpaid?",
+     "y"
+    ],
+    [
+     "Send this to your RCB friend",
+     "s"
+    ],
+    [
+     "Follow for #9",
+     "W"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "🤔"
+   ],
+   "bg": "lilac",
+   "count": false
+  }
+ ]
+}
