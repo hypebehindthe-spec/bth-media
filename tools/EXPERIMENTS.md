@@ -34,6 +34,7 @@ YouTube: subscribers gained (from the channel total) and views at 48 h.
 | E8 | — | Profile fixes (name field, bio, pinned three) raise profile-visit → follow conversion | Owner edits the profile once | before/after 7 days | waiting for owner |
 
 ## Learn-day notes
+- **23 Dec (Wed, not a learn day):** p045 food-delivery order (Who Keeps What #5) made at 53.7 s, the first deep reel inside the 50–55 s aim (pauses trimmed with fit_pauses.py). It tests whether an everyday bill nearly everyone pays (p014/p021 pattern) brings sends back to the deep-reel slot after p033/p039 got 0 shares. Read it on Mon 28 Dec if it's out by Thursday.
 - **22 Dec (Tue, not a learn day):** p044 Cadillac (F1 Explained #7) made. F1 has 0 shares in 6 reels, so this one is a business angle with an explicit send line and a two-sided debate ending ("smart business or cheating the sport?") to test whether F1 money-plus-controversy gets forwarded where engineering and drivers didn't. Read it on Mon 28 Dec.
 - **21 Dec (Mon):** no experiment reached its minimum, so no decisions and no calendar change. p037 (auction tax) is a winner on reach (318 views, 301 reached) but got 0 shares; p035 (Royal Enfield) got the only share in the last six reels. Cricket after E1's verdict: reach returns when the reel sits on live cricket news. Today's p043 tests that again with the RCB sale, closed 17 Dec, on p019's "then vs now" pattern. E7 (carousels) is due a verdict on Mon 28 Dec.
 - **17 Dec (Thu):** pull skipped (2 new reels since Monday, under the 3-reel bar). No decisions. E11 starts with p040.
