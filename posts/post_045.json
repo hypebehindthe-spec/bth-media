@@ -1,0 +1,282 @@
+{
+ "out": "posts/post_045.mp4",
+ "voice": "audio/post_045_vo_fit.wav",
+ "mood": "bright",
+ "seed": 4545,
+ "cuts": [
+  6.44,
+  14.5,
+  20.27,
+  25.35,
+  32.78,
+  39.19,
+  43.07,
+  50.77,
+  56.17
+ ],
+ "beats": [
+  {
+   "say": "Stop thinking the restaurant gets your five hundred rupees. Nobody tells you who really keeps your food-app money.",
+   "lines": [
+    [
+     "WHO KEEPS WHAT #5",
+     "Y"
+    ],
+    [
+     "Your ₹500 order",
+     "y"
+    ],
+    [
+     "Guess what the restaurant gets",
+     "s"
+    ]
+   ],
+   "art": [
+    "🍛",
+    "🧾"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "Your bill: five hundred for food, twenty-five GST, seventeen fifty-eight platform fee. Five forty-two, before delivery.",
+   "lines": [
+    [
+     "Your bill",
+     "Y"
+    ],
+    [
+     "₹542.58",
+     "y"
+    ],
+    [
+     "₹500 food + ₹25 GST + ₹17.58 platform fee",
+     "w"
+    ],
+    [
+     "before delivery · Zomato & Swiggy fee, Business Today",
+     "g"
+    ]
+   ],
+   "art": [
+    "🧾",
+    "📱"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "That platform fee was two rupees in 2023. Now it's nearly nine times that.",
+   "lines": [
+    [
+     "The platform fee",
+     "Y"
+    ],
+    [
+     "₹2 → ₹17.58",
+     "y"
+    ],
+    [
+     "2023 → 2026 · nearly 9x",
+     "w"
+    ],
+    [
+     "YourStory, Business Today",
+     "g"
+    ]
+   ],
+   "art": [
+    "📈",
+    "coin:₹"
+   ],
+   "bg": "lilac",
+   "count": false
+  },
+  {
+   "say": "पच्चीस रुपये GST सीधे सरकार को जाते हैं। Plus two sixty-eight on the fee.",
+   "lines": [
+    [
+     "To the government",
+     "Y"
+    ],
+    [
+     "₹27.68",
+     "y"
+    ],
+    [
+     "₹25 GST on food + ₹2.68 on the fee",
+     "w"
+    ],
+    [
+     "5% on food, 18% on the fee",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏛️",
+    "coin:₹"
+   ],
+   "bg": "mint",
+   "cap": "₹25 of GST goes straight to the government. Plus ₹2.68 on the fee."
+  },
+  {
+   "say": "Now the restaurant. The app's commission is about eighteen to twenty percent. With GST and payment charges, nearer twenty-five.",
+   "lines": [
+    [
+     "The app's commission",
+     "Y"
+    ],
+    [
+     "18–20%",
+     "y"
+    ],
+    [
+     "about 25% with GST + payment charges",
+     "w"
+    ],
+    [
+     "NRAI via Business Standard, Deccan Herald",
+     "g"
+    ]
+   ],
+   "art": [
+    "📱",
+    "✂️"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "So only about three fifty to three seventy-five reaches the kitchen. इसीलिए app पर menu महंगा होता है।",
+   "lines": [
+    [
+     "Reaches the kitchen",
+     "Y"
+    ],
+    [
+     "₹350–375",
+     "y"
+    ],
+    [
+     "of your ₹500",
+     "w"
+    ],
+    [
+     "NRAI Bengaluru, Deccan Herald; Business Standard",
+     "g"
+    ]
+   ],
+   "art": [
+    "👨‍🍳",
+    "🍛"
+   ],
+   "bg": "sun",
+   "count": false,
+   "cap": "So only about ₹350 to ₹375 reaches the kitchen. That's why the menu costs more on the app."
+  },
+  {
+   "say": "Many restaurants list dishes about ten percent higher on apps.",
+   "lines": [
+    [
+     "Same dish, app price",
+     "Y"
+    ],
+    [
+     "~10% higher",
+     "y"
+    ],
+    [
+     "than at the counter, at many restaurants",
+     "w"
+    ],
+    [
+     "Jefferies survey via Inc42; Business Standard",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏷️",
+    "🍽️"
+   ],
+   "bg": "coral",
+   "count": false
+  },
+  {
+   "say": "And the app's profit? Zomato's food delivery made about five fifty per hundred ordered. On your order, around twenty-seven rupees.",
+   "lines": [
+    [
+     "The app's profit",
+     "Y"
+    ],
+    [
+     "~₹27",
+     "y"
+    ],
+    [
+     "₹5.50 per ₹100 ordered · Zomato food delivery",
+     "w"
+    ],
+    [
+     "Adjusted EBITDA, Q2 FY27 (Jul–Sep 2026) · Eternal",
+     "g"
+    ]
+   ],
+   "art": [
+    "📱",
+    "coin:₹"
+   ],
+   "bg": "lilac",
+   "count": false
+  },
+  {
+   "say": "सोचो, सरकार ने भी लगभग उतना ही कमाया। Send this to the friend who orders every weekend.",
+   "lines": [
+    [
+     "Think about it",
+     "Y"
+    ],
+    [
+     "App ₹27 · Govt ₹27.68",
+     "y"
+    ],
+    [
+     "Send this to the friend who orders every weekend",
+     "s"
+    ]
+   ],
+   "art": [
+    "⚖️",
+    "🏛️"
+   ],
+   "bg": "mint",
+   "count": false,
+   "cap": "Think about it: the government made almost the same. Send this to the friend who orders every weekend."
+  },
+  {
+   "say": "The rider? Zomato says about a hundred and two rupees an hour, waiting included. One bill, opened up every week. Follow for number six.",
+   "lines": [
+    [
+     "The rider",
+     "Y"
+    ],
+    [
+     "₹102 an hour",
+     "y"
+    ],
+    [
+     "Zomato's 2025 average, waiting time included, before fuel",
+     "w"
+    ],
+    [
+     "Follow for #6",
+     "W"
+    ]
+   ],
+   "art": [
+    "🛵",
+    "⏱️"
+   ],
+   "bg": "sky",
+   "count": false
+  }
+ ]
+}
