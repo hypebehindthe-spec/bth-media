@@ -26,9 +26,9 @@ dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=d
 keepseg, t = [], 0.0
 for s, e in silences(src):
     if e - s > mx and s > 0.05:
-        mid = (s + e) / 2
-        keepseg.append((t, mid - keep / 2))
-        t = mid + keep / 2
+        # keep `keep` seconds of the pause (half each side), drop the rest
+        keepseg.append((t, s + keep / 2))
+        t = e - keep / 2
 keepseg.append((t, dur))
 expr = '+'.join(f'between(t,{a:.3f},{b:.3f})' for a, b in keepseg)
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', src, '-af', f"aselect='{expr}',asetpts=N/SR/TB", dst], check=True)
