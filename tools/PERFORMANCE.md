@@ -78,6 +78,7 @@ Updated by the daily run on Mondays and Thursdays from the Make "insights" pull.
 | long_004 | East India Company: How a Trading Company Ruled India | (not uploaded yet; built 5 Dec, 4:18) | — | — | p029 (owner sets Related video) |
 | long_005 | Royal Enfield: How India Saved a Dying British Brand | (not uploaded yet; built 12 Dec, 3:55) | — | — | p035 (owner sets Related video) |
 | long_006 | Indian Grand Prix: Why F1 Left India After 3 Races | (not uploaded yet; built 18 Dec, 4:01) | — | — | Saturday 19 Dec Short (owner sets Related video) |
+| long_007 | 1983 World Cup: Who Paid Kapil Dev's Heroes? | (not uploaded yet; built 25 Dec, 4:12) | — | — | Saturday 26 Dec Short (owner sets Related video) |
 
 ## Followers / subscribers (owner-reported)
 | Date | Instagram followers | YouTube subscribers | Note |

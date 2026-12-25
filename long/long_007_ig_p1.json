@@ -1,0 +1,520 @@
+{
+ "out": "long/long_007_ig_p1.mp4",
+ "voice": "long/long_007_ig_p1_voice.wav",
+ "mood": "chill",
+ "seed": 708,
+ "cuts": [
+  13.35,
+  15.63,
+  27.76,
+  33.36,
+  42.5,
+  52.36,
+  59.19,
+  69.97,
+  76.14,
+  84.29,
+  88.19,
+  95.94,
+  99.69,
+  108.09,
+  119.32,
+  127.22,
+  131.32,
+  139.59,
+  145.55,
+  151.62,
+  159.59,
+  165.32
+ ],
+ "beats": [
+  {
+   "say": "In June 1983, English bookmakers gave India odds of sixty-six to one to win the World Cup. By the end of the month, India were world champions. And their own cricket board had a problem.",
+   "lines": [
+    [
+     "1983: WHO PAID THE HEROES · PART 1",
+     "Y"
+    ],
+    [
+     "India won the World Cup.",
+     "w"
+    ],
+    [
+     "Who paid the heroes?",
+     "y"
+    ],
+    [
+     "Prudential World Cup · England · 1983",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏆",
+    "🏏"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "It couldn't afford to reward them.",
+   "lines": [
+    [
+     "The board",
+     "w"
+    ],
+    [
+     "couldn't pay them.",
+     "y"
+    ]
+   ],
+   "art": [
+    "coin:₹",
+    "🏏"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "This is the money story of 1983. What Kapil Dev's team was paid. Who stepped in when the board ran short. And how one small snub at Lord's moved the World Cup out of England.",
+   "lines": [
+    [
+     "1983:",
+     "w"
+    ],
+    [
+     "the money story",
+     "y"
+    ],
+    [
+     "the pay · the rescue · the revenge",
+     "s"
+    ]
+   ],
+   "art": [
+    "📜",
+    "🏟️"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "सोचो, World Cup जीतने वाली team, और board के पास इनाम देने के पैसे ही नहीं।",
+   "lines": [
+    [
+     "World champions.",
+     "w"
+    ],
+    [
+     "No money for a reward.",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏆",
+    "coin:₹"
+   ],
+   "cap": "Think about it: a World Cup winning team, and the board has no money for a reward.",
+   "bg": "sun"
+  },
+  {
+   "say": "Start with the tour itself. In England, the players got a daily allowance of about twenty pounds. Kapil Dev remembers it as fifteen to twenty pounds a day.",
+   "lines": [
+    [
+     "£15-20",
+     "y"
+    ],
+    [
+     "a day, on tour in England",
+     "w"
+    ],
+    [
+     "Kapil Dev; PTI via The Tribune",
+     "g"
+    ]
+   ],
+   "art": [
+    "💷",
+    "🧳"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "Back home, a pay slip from that time shows what each player got for one one-day international. Fifteen hundred rupees as a match fee. Two hundred rupees a day as allowance.",
+   "lines": [
+    [
+     "₹1,500 fee",
+     "w"
+    ],
+    [
+     "+ ₹200 a day",
+     "w"
+    ],
+    [
+     "pay slip of the 1983 squad (Kapil Dev, Gavaskar, Shastri)",
+     "s"
+    ]
+   ],
+   "art": [
+    "🧾"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "Two thousand one hundred rupees in all. Hold on to that number. By the end of this story, it will look tiny.",
+   "lines": [
+    [
+     "₹2,100",
+     "y"
+    ],
+    [
+     "for one ODI, per player",
+     "w"
+    ],
+    [
+     "shared by Ramiz Raja, 2020; Deccan Herald",
+     "g"
+    ]
+   ],
+   "art": [
+    "🧾",
+    "coin:₹"
+   ],
+   "circle": 0,
+   "bg": "sun"
+  },
+  {
+   "say": "Why sixty-six to one? Because before 1983, India had won exactly one World Cup match. Against East Africa, in 1975.",
+   "lines": [
+    [
+     "1",
+     "y"
+    ],
+    [
+     "World Cup win before 1983",
+     "w"
+    ],
+    [
+     "vs East Africa, 1975",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "📉"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "In 1979, they lost all three games. Even to Sri Lanka, who weren't yet a Test nation.",
+   "lines": [
+    [
+     "1979: 0 wins",
+     "y"
+    ],
+    [
+     "lost all 3 games",
+     "w"
+    ]
+   ],
+   "art": [
+    "📉"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "So in 1983, nobody expected much. Then came a small ground called Tunbridge Wells, and a match against Zimbabwe.",
+   "lines": [
+    [
+     "Tunbridge Wells",
+     "y"
+    ],
+    [
+     "India vs Zimbabwe, 18 June 1983",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏟️",
+    "🌳"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "India were nine for four. Soon, seventeen for five.",
+   "lines": [
+    [
+     "17 for 5",
+     "y"
+    ],
+    [
+     "and the captain walks in",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "📉"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "Kapil Dev walked in and made one hundred and seventy-five not out. India reached two hundred and sixty-six, and won by thirty-one runs.",
+   "lines": [
+    [
+     "175*",
+     "y"
+    ],
+    [
+     "Kapil Dev",
+     "w"
+    ],
+    [
+     "India 266/8 · won by 31 runs",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "🔥"
+   ],
+   "count": false,
+   "circle": 0,
+   "bg": "sky"
+  },
+  {
+   "say": "और सबसे मज़ेदार बात? इस पारी का कोई video है ही नहीं।",
+   "lines": [
+    [
+     "No video",
+     "y"
+    ],
+    [
+     "of this innings exists.",
+     "w"
+    ]
+   ],
+   "art": [
+    "📺",
+    "❌"
+   ],
+   "cap": "And the best part? There's no video of this innings at all.",
+   "circle": 0,
+   "bg": "sky"
+  },
+  {
+   "say": "The BBC's cameras were at another match that day. So one of the greatest one-day innings ever lives only in scorecards and memories.",
+   "lines": [
+    [
+     "No cameras.",
+     "w"
+    ],
+    [
+     "Only the scorecard.",
+     "y"
+    ],
+    [
+     "The Cricket Monthly; Sportskeeda",
+     "g"
+    ]
+   ],
+   "art": [
+    "📺",
+    "📋"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "India kept winning. Australia. Then England, in the semi-final. And then the final at Lord's, against the West Indies, the champions of 1975 and 1979.",
+   "lines": [
+    [
+     "The final",
+     "y"
+    ],
+    [
+     "vs West Indies, two-time champions",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏆",
+    "🏟️"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "Twenty-fifth of June, 1983. India batted first and were all out for one hundred and eighty-three.",
+   "lines": [
+    [
+     "183",
+     "y"
+    ],
+    [
+     "all out",
+     "w"
+    ],
+    [
+     "Lord's · 25 June 1983",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "🏟️"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "Against that West Indies side, it looked far too few.",
+   "lines": [
+    [
+     "Too few?",
+     "y"
+    ]
+   ],
+   "art": [
+    "😬"
+   ],
+   "count": false,
+   "bg": "mint"
+  },
+  {
+   "say": "Then Viv Richards started hitting. Thirty-three off twenty-seven balls. And Kapil Dev ran back and took the catch.",
+   "lines": [
+    [
+     "33 off 27",
+     "y"
+    ],
+    [
+     "then Kapil's running catch",
+     "w"
+    ],
+    [
+     "off Madan Lal",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "🙌"
+   ],
+   "count": false,
+   "bg": "mint"
+  },
+  {
+   "say": "West Indies were all out for one hundred and forty. India had won by forty-three runs.",
+   "lines": [
+    [
+     "Won by 43",
+     "y"
+    ],
+    [
+     "West Indies 140 all out",
+     "w"
+    ],
+    [
+     "Man of the match: Mohinder Amarnath",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏆",
+    "🎉"
+   ],
+   "circle": 0,
+   "bg": "mint"
+  },
+  {
+   "say": "लेकिन उसी Lord's में, India के cricket board के साथ कुछ ऐसा हुआ, जो वो कभी नहीं भूले।",
+   "lines": [
+    [
+     "But at Lord's,",
+     "w"
+    ],
+    [
+     "the board was snubbed.",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏟️",
+    "🎟️"
+   ],
+   "cap": "But at that same Lord's, something happened to India's cricket board that it never forgot.",
+   "bg": "mint"
+  },
+  {
+   "say": "The board's president, N K P Salve, had asked the hosts for extra passes for the final day. The request was turned down.",
+   "lines": [
+    [
+     "Extra passes?",
+     "w"
+    ],
+    [
+     "Refused.",
+     "y"
+    ],
+    [
+     "N K P Salve, BCCI president",
+     "s"
+    ]
+   ],
+   "art": [
+    "🎟️",
+    "❌"
+   ],
+   "circle": 0,
+   "count": false,
+   "bg": "mint"
+  },
+  {
+   "say": "Salve was hurt. And he decided that next time, the World Cup would come to India.",
+   "lines": [
+    [
+     "Next time,",
+     "w"
+    ],
+    [
+     "the World Cup comes to India.",
+     "y"
+    ],
+    [
+     "ESPNcricinfo; Siasat",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏆",
+    "✈️"
+   ],
+   "count": false,
+   "bg": "mint"
+  },
+  {
+   "say": "Part 2 is next. Follow so you don't miss it.",
+   "lines": [
+    [
+     "PART 2 IS NEXT",
+     "Y"
+    ],
+    [
+     "Follow",
+     "w"
+    ],
+    [
+     "so you don't miss it",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏁"
+   ],
+   "count": false,
+   "bg": "sun"
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "out": "long/long_007_ig_p2.mp4",
+ "voice": "long/long_007_ig_p2_voice.wav",
+ "mood": "chill",
+ "seed": 709,
+ "cuts": [
+  8.43,
+  14.7,
+  22.47,
+  29.76,
+  34.53,
+  39.1,
+  47.2,
+  56.43,
+  66.22,
+  72.89,
+  81.73,
+  87.23,
+  97.23,
+  106.27,
+  121.0,
+  129.05,
+  135.83
+ ],
+ "beats": [
+  {
+   "say": "But first, a more urgent problem. The team was home, the country was celebrating, and the board wanted to reward every player.",
+   "lines": [
+    [
+     "1983: WHO PAID THE HEROES · PART 2",
+     "Y"
+    ],
+    [
+     "The heroes are home.",
+     "w"
+    ],
+    [
+     "Now pay them.",
+     "y"
+    ]
+   ],
+   "art": [
+    "🎉",
+    "coin:₹"
+   ],
+   "count": false,
+   "bg": "coral"
+  },
+  {
+   "say": "This was 1983. Years before big TV money. The board simply didn't have enough cash.",
+   "lines": [
+    [
+     "1983",
+     "y"
+    ],
+    [
+     "no big TV money yet",
+     "w"
+    ]
+   ],
+   "art": [
+    "📺",
+    "🪙"
+   ],
+   "count": false,
+   "bg": "coral"
+  },
+  {
+   "say": "So Salve turned to Raj Singh Dungarpur, a cricket administrator. And Raj Singh called a close friend. Lata Mangeshkar.",
+   "lines": [
+    [
+     "One phone call",
+     "w"
+    ],
+    [
+     "to Lata Mangeshkar",
+     "y"
+    ]
+   ],
+   "art": [
+    "☎️",
+    "🎤"
+   ],
+   "count": false,
+   "bg": "coral"
+  },
+  {
+   "say": "She agreed to sing for free. Nearly two hours, at the Indira Gandhi Indoor Stadium in Delhi. It was packed.",
+   "lines": [
+    [
+     "For free.",
+     "y"
+    ],
+    [
+     "Nearly 2 hours · Indira Gandhi Indoor Stadium, Delhi",
+     "s"
+    ]
+   ],
+   "art": [
+    "🎤",
+    "🎶"
+   ],
+   "count": false,
+   "bg": "coral"
+  },
+  {
+   "say": "सोचो, World Cup के heroes का इनाम, एक singer की आवाज़ से आया।",
+   "lines": [
+    [
+     "The heroes' reward",
+     "w"
+    ],
+    [
+     "came from a song.",
+     "y"
+    ]
+   ],
+   "art": [
+    "🎶",
+    "🏆"
+   ],
+   "cap": "Think about it: the World Cup heroes' reward came from a singer's voice.",
+   "bg": "coral"
+  },
+  {
+   "say": "The concert raised enough to give each of the fourteen players one lakh rupees.",
+   "lines": [
+    [
+     "₹1 lakh",
+     "y"
+    ],
+    [
+     "each, for all 14 players",
+     "w"
+    ],
+    [
+     "PTI via The Tribune; Khaleej Times",
+     "g"
+    ]
+   ],
+   "art": [
+    "coin:₹",
+    "🏏"
+   ],
+   "circle": 0,
+   "count": false,
+   "bg": "coral"
+  },
+  {
+   "say": "Sunil Valson, one of the squad, later called it a very decent sum. On a month's tour, a player might save about sixty thousand rupees.",
+   "lines": [
+    [
+     "₹60,000",
+     "y"
+    ],
+    [
+     "saved on a month's tour",
+     "w"
+    ],
+    [
+     "Sunil Valson, squad member",
+     "s"
+    ]
+   ],
+   "art": [
+    "🧳",
+    "coin:₹"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "And the board said thank you. For the rest of her life, two VIP tickets were kept for Lata Mangeshkar at every international match India played at home.",
+   "lines": [
+    [
+     "2 VIP tickets",
+     "y"
+    ],
+    [
+     "at every home international, for life",
+     "w"
+    ],
+    [
+     "Khaleej Times; The Federal",
+     "g"
+    ]
+   ],
+   "art": [
+    "🎟️",
+    "🎤"
+   ],
+   "count": false,
+   "circle": 0,
+   "bg": "coral"
+  },
+  {
+   "say": "Now, back to those passes at Lord's. In July 1984, India and Pakistan made a joint bid to host the next World Cup.",
+   "lines": [
+    [
+     "India + Pakistan",
+     "y"
+    ],
+    [
+     "one joint bid, July 1984",
+     "w"
+    ]
+   ],
+   "art": [
+    "🤝",
+    "🏆"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "They promised the other boards far more money than England could. The vote went sixteen to twelve.",
+   "lines": [
+    [
+     "16-12",
+     "y"
+    ],
+    [
+     "the vote went their way",
+     "w"
+    ],
+    [
+     "Siasat; The Business Standard (TBS)",
+     "g"
+    ]
+   ],
+   "art": [
+    "🗳️",
+    "coin:₹"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "In 1987, the World Cup left England for the first time. Reliance sponsored it, so it was called the Reliance World Cup.",
+   "lines": [
+    [
+     "1987",
+     "y"
+    ],
+    [
+     "first World Cup outside England",
+     "w"
+    ],
+    [
+     "the Reliance World Cup",
+     "s"
+    ]
+   ],
+   "art": [
+    "✈️",
+    "🏆"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "कुछ passes के लिए मना किया, और England के हाथ से World Cup ही चला गया।",
+   "lines": [
+    [
+     "Refused a few passes.",
+     "w"
+    ],
+    [
+     "Lost the World Cup.",
+     "y"
+    ]
+   ],
+   "art": [
+    "🎟️",
+    "🏆"
+   ],
+   "cap": "They refused a few passes, and England lost the World Cup itself.",
+   "circle": 0,
+   "bg": "lilac"
+  },
+  {
+   "say": "Now look at the money today. When India won the T20 World Cup in 2024, the board announced one hundred and twenty-five crore rupees for the team.",
+   "lines": [
+    [
+     "₹125 crore",
+     "y"
+    ],
+    [
+     "BCCI reward, T20 World Cup 2024",
+     "w"
+    ],
+    [
+     "6x the ICC's prize",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏆",
+    "coin:₹"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "Each squad player got five crore rupees. In 1983, it was one lakh. That's five hundred times more, per player.",
+   "lines": [
+    [
+     "₹5 crore",
+     "y"
+    ],
+    [
+     "vs ₹1 lakh in 1983: 500x",
+     "w"
+    ],
+    [
+     "Outlook; Sportskeeda",
+     "g"
+    ]
+   ],
+   "art": [
+    "coin:₹",
+    "📈"
+   ],
+   "circle": 0,
+   "bg": "lilac"
+  },
+  {
+   "say": "And the IPL's TV and streaming rights for 2023 to 2027 sold for forty-eight thousand three hundred and ninety crore rupees. The board that once needed a concert now runs cricket's richest league.",
+   "lines": [
+    [
+     "₹48,390 crore",
+     "y"
+    ],
+    [
+     "IPL media rights, 2023-27",
+     "w"
+    ],
+    [
+     "ESPNcricinfo; The Quint",
+     "g"
+    ]
+   ],
+   "art": [
+    "📺",
+    "📈"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "Next week, a history story: the Indian railway bridge that stands taller than the Eiffel Tower. Subscribe so you don't miss it.",
+   "lines": [
+    [
+     "Next week",
+     "Y"
+    ],
+    [
+     "A bridge taller than the Eiffel Tower",
+     "y"
+    ],
+    [
+     "Subscribe",
+     "w"
+    ]
+   ],
+   "art": [
+    "🌉",
+    "🗼"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "And tell us in the comments. Which World Cup win meant more to India? 1983, or 2011?",
+   "lines": [
+    [
+     "1983 or 2011?",
+     "y"
+    ],
+    [
+     "which win meant more? Comments",
+     "w"
+    ]
+   ],
+   "art": [
+    "💬",
+    "🏆"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "Full video on YouTube: Behind The Hype.",
+   "lines": [
+    [
+     "FULL VIDEO ON YOUTUBE",
+     "Y"
+    ],
+    [
+     "Behind The Hype",
+     "y"
+    ],
+    [
+     "link in bio",
+     "s"
+    ]
+   ],
+   "art": [
+    "▶️"
+   ],
+   "count": false,
+   "bg": "sun"
+  }
+ ]
+}
