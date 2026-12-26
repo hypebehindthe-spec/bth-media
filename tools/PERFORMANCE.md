@@ -53,6 +53,8 @@ Updated by the daily run on Mondays and Thursdays from the Make "insights" pull.
 | IG 17951071431358541 | Early copy posted 25 Nov 12:49 IST by a failed run (one of p019–p021) | ? | – | – | – | – | 231 | 207 | 11.7 | 46.2 | 0 | 0 | 0.00 | – | 2026-11-30 |
 | IG 17893532889619912 | Early copy posted 23 Nov 18:55 IST by the failed p019 run (most likely p019) | ? | – | – | – | – | 148 | 129 | 8.8 | 59.8 | 0 | 0 | 0.00 | – | 2026-11-30 |
 
+**26 Dec (Sat): no pull (not a learn day).** p047 (Cricket Money #9, the long_007 Short) made today; it still needs adding to the performance dashboard's posts dataset (ids null) on Monday's learn run, together with p044/p046 ids.
+
 **24 Dec (Thu): insights pull done.** 3 reels went out since Monday's pull (p043 21 Dec, p041 22 Dec, p045 23 Dec; plus the p042 carousel), so the pull ran (43 YouTube ids incl. long_001/002). p045 was only 13 h old, so its numbers are early. p044 (Cadillac) was approved on 23 Dec but has no post yet.
 
 **21 Dec (Mon): insights pull done.** p035–p040 all have Instagram numbers. The Make connector's data-store listing now pages with an offset (`mcp__Make__data_store_record_list`, 50 rows a page, 151 rows), so nothing is hidden any more. p039's missing YouTube id turned up that way: bQA3covZp2s. No hand-posted long cut appears in the newest 10 posts, and long_003 to long_006 still have no YouTube link from the owner.
@@ -78,7 +80,7 @@ Updated by the daily run on Mondays and Thursdays from the Make "insights" pull.
 | long_004 | East India Company: How a Trading Company Ruled India | (not uploaded yet; built 5 Dec, 4:18) | — | — | p029 (owner sets Related video) |
 | long_005 | Royal Enfield: How India Saved a Dying British Brand | (not uploaded yet; built 12 Dec, 3:55) | — | — | p035 (owner sets Related video) |
 | long_006 | Indian Grand Prix: Why F1 Left India After 3 Races | (not uploaded yet; built 18 Dec, 4:01) | — | — | Saturday 19 Dec Short (owner sets Related video) |
-| long_007 | 1983 World Cup: Who Paid Kapil Dev's Heroes? | (not uploaded yet; built 25 Dec, 4:12) | — | — | Saturday 26 Dec Short (owner sets Related video) |
+| long_007 | 1983 World Cup: Who Paid Kapil Dev's Heroes? | (not uploaded yet; built 25 Dec, 4:12) | — | — | p047 (Sat 26 Dec Short; owner sets Related video) |
 
 ## Followers / subscribers (owner-reported)
 | Date | Instagram followers | YouTube subscribers | Note |
