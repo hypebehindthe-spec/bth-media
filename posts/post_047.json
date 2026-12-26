@@ -1,0 +1,32 @@
+{
+ "out": "posts/post_047.mp4",
+ "voice": "audio/post_047_vo_fit.wav",
+ "mood": "chill",
+ "seed": 4047,
+ "beats": [
+  {"say": "Your cricket board was too broke to pay its 1983 World Cup heroes. Guess who paid?",
+   "lines": [["CRICKET MONEY #9", "Y"], ["1983 champions", "y"], ["the board had no cash", "w"], ["So who paid them?", "s"]],
+   "art": ["🏆", "❓"], "bg": "sun", "count": false},
+  {"say": "सोचो, World Cup जीतने वाली team, और board के पास इनाम देने के पैसे ही नहीं।",
+   "cap": "Think about it: a World Cup winning team, and the board has no money for a reward.",
+   "lines": [["Lord's, June 1983", "Y"], ["No reward money", "y"], ["years before big TV money", "w"]],
+   "art": ["🏏", "🫙"], "bg": "sky", "count": false},
+  {"say": "So cricket official Raj Singh Dungarpur called a close friend. Lata Mangeshkar.",
+   "lines": [["The phone call", "Y"], ["Lata Mangeshkar", "y"], ["a friend of Raj Singh Dungarpur", "w"], ["The Tribune (PTI), Khaleej Times", "g"]],
+   "art": ["📞", "🎤"], "bg": "lilac", "count": false},
+  {"say": "She sang for free. Nearly two hours, at a stadium in Delhi.",
+   "lines": [["The concert", "Y"], ["For free", "y"], ["nearly 2 hours", "w"], ["Indira Gandhi Indoor Stadium, Delhi", "s"]],
+   "art": ["🎶", "🏟️"], "bg": "coral", "count": false},
+  {"say": "That paid one lakh rupees to each of the fourteen players. And she got two VIP tickets at every home international, for life.",
+   "lines": [["Each of 14 players", "Y"], ["₹1 lakh", "y"], ["her thank-you: 2 VIP tickets", "w"], ["at every home international, for life", "s"], ["The Tribune, The Federal", "g"]],
+   "art": ["coin:₹", "🎟️"], "bg": "mint"},
+  {"say": "और 2024 में? हर player को five crore rupees मिले। Five hundred times more.",
+   "cap": "And in 2024? Each player got five crore rupees. Five hundred times more.",
+   "lines": [["2024 T20 World Cup", "Y"], ["₹5 crore", "y"], ["per player: 500x the 1983 reward", "w"], ["Outlook, Sportskeeda", "g"]],
+   "art": ["🏆", "coin:₹"], "bg": "sun"},
+  {"say": "Send this to the friend who says 2011 was bigger. 1983 or 2011? The full story is on our YouTube channel, Behind The Hype.",
+   "lines": [["1983 or", "Y"], ["2011?", "y"], ["send it to your 2011 friend", "w"], ["Full story on YouTube: Behind The Hype", "s"]],
+   "art": ["💬", "🏏"], "bg": "sky", "count": false}
+ ],
+ "cuts": [6.73, 11.86, 16.96, 21.57, 29.54, 35.33]
+}
