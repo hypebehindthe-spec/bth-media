@@ -1,0 +1,228 @@
+{
+ "out": "posts/post_048.mp4",
+ "voice": "audio/post_048_vo_fit.wav",
+ "mood": "bright",
+ "seed": 4848,
+ "cuts": [
+  7.9,
+  13.35,
+  16.1,
+  21.45,
+  26.2,
+  31.0,
+  35.0
+ ],
+ "beats": [
+  {
+   "say": "You think ISRO only spends your tax money. It sold rides to three hundred and ninety-three foreign satellites. For how much?",
+   "lines": [
+    [
+     "SPACE MONEY #3",
+     "Y"
+    ],
+    [
+     "393 foreign satellites",
+     "y"
+    ],
+    [
+     "on Indian rockets",
+     "w"
+    ],
+    [
+     "What did India earn?",
+     "s"
+    ]
+   ],
+   "art": [
+    "🚀",
+    "🛰️"
+   ],
+   "bg": "lilac",
+   "count": false
+  },
+  {
+   "say": "In ten years, two hundred and thirty-two came from America. Eighty-three from Britain.",
+   "lines": [
+    [
+     "Jan 2015 to Dec 2024",
+     "Y"
+    ],
+    [
+     "232 from the USA",
+     "y"
+    ],
+    [
+     "83 UK · 19 Singapore · 34 countries",
+     "w"
+    ],
+    [
+     "Lok Sabha reply, Mar 2025 · IANS · ThePrint",
+     "g"
+    ]
+   ],
+   "art": [
+    "🛰️",
+    "🌍"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "तो सोचो, इसके बदले India को कितना मिला?",
+   "cap": "So think: what did India get for it?",
+   "lines": [
+    [
+     "So think",
+     "Y"
+    ],
+    [
+     "What did",
+     "y"
+    ],
+    [
+     "India get?",
+     "y"
+    ]
+   ],
+   "art": [
+    "🤔",
+    "🚀"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "A hundred and forty-three million dollars, plus two hundred and seventy-two million euros.",
+   "lines": [
+    [
+     "Foreign launch earnings",
+     "Y"
+    ],
+    [
+     "$439 million",
+     "y"
+    ],
+    [
+     "$143M + €272M",
+     "w"
+    ],
+    [
+     "Minister's reply to Parliament · IANS",
+     "g"
+    ]
+   ],
+   "art": [
+    "coin:%",
+    "🛰️"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "About four thousand crore rupees at today's rate. Roughly ten crore a satellite.",
+   "lines": [
+    [
+     "At ₹93 a dollar",
+     "Y"
+    ],
+    [
+     "₹4,080 crore",
+     "y"
+    ],
+    [
+     "about ₹10 crore a satellite",
+     "w"
+    ],
+    [
+     "Rupee rate 24 Dec: PTI · Deccan Herald",
+     "g"
+    ]
+   ],
+   "art": [
+    "coin:₹",
+    "🛰️"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "बड़ा लगता है? पर इस साल का space budget है thirteen thousand seven hundred crore.",
+   "cap": "Sounds big? But this year's space budget is ₹13,700 crore.",
+   "lines": [
+    [
+     "Space budget 2026-27",
+     "Y"
+    ],
+    [
+     "₹13,706 crore",
+     "y"
+    ],
+    [
+     "one year",
+     "w"
+    ],
+    [
+     "Union Budget · Business Today · Tribune",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏛️",
+    "coin:₹"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "So ten years of launch money covers less than a third of one year.",
+   "lines": [
+    [
+     "10 years of earnings",
+     "Y"
+    ],
+    [
+     "under a third",
+     "y"
+    ],
+    [
+     "of 1 year's space budget",
+     "w"
+    ],
+    [
+     "₹4,080 cr vs ₹13,706 cr",
+     "g"
+    ]
+   ],
+   "art": [
+    "📉",
+    "🚀"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "Send this to the friend who thinks America doesn't need India in space. तो बताओ, और foreign launches, या पहले India के अपने satellites? Space Money, every two weeks. Follow for number four.",
+   "cap": "Send this to the friend who thinks America doesn't need India in space. So tell me: more foreign launches, or India's own satellites first? Space Money, every two weeks. Follow for number four.",
+   "lines": [
+    [
+     "SPACE MONEY",
+     "Y"
+    ],
+    [
+     "More foreign launches",
+     "y"
+    ],
+    [
+     "or India's own first?",
+     "y"
+    ],
+    [
+     "Follow for #4",
+     "W"
+    ]
+   ],
+   "art": [
+    "🛰️",
+    "🚀"
+   ],
+   "bg": "lilac",
+   "count": false
+  }
+ ]
+}

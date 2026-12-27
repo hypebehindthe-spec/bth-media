@@ -203,3 +203,5 @@ Updated by the daily run on Mondays and Thursdays from the Make "insights" pull.
   - History and space tests.
 
   Scan 4 shows a near-identical petrol reel at 10.3M views elsewhere, so the topics travel; voice, length and series identity are the gaps. Experiments are tracked in tools/EXPERIMENTS.md.
+
+**27 Dec (Sun): no pull (not a learn day).** p048 (Space Money #3, ISRO's foreign-launch earnings, illustrated, hook 58, 38.9 s) made today; add it to the performance dashboard's posts dataset (ids null) on Monday's learn run with p044/p046/p047.
