@@ -1,0 +1,201 @@
+{
+ "out": "posts/post_049.mp4",
+ "voice": "audio/post_049_vo_fit.wav",
+ "mood": "bright",
+ "seed": 4949,
+ "cuts": [
+  8.7,
+  15.2,
+  20.3,
+  25.8,
+  33.7,
+  42.95
+ ],
+ "beats": [
+  {
+   "say": "Nobody tells you this. Your favourite RCB star once played a whole season for twelve lakh rupees. And later, he asked for less.",
+   "lines": [
+    [
+     "CRICKET MONEY #10",
+     "Y"
+    ],
+    [
+     "₹12 LAKH",
+     "y"
+    ],
+    [
+     "for a whole IPL season",
+     "w"
+    ],
+    [
+     "Then he asked for less. Why?",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "coin:₹"
+   ],
+   "bg": "coral",
+   "count": false
+  },
+  {
+   "say": "2008. Virat Kohli is nineteen. RCB picks him in a draft for twelve lakh a season.",
+   "lines": [
+    [
+     "2008 · age 19",
+     "Y"
+    ],
+    [
+     "₹12 lakh",
+     "y"
+    ],
+    [
+     "a season, 2008 to 2010",
+     "w"
+    ],
+    [
+     "Under-19 draft · CricTracker · myKhel",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "📝"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "फिर 2011 में सब बदल गया। Eight point two eight crore.",
+   "lines": [
+    [
+     "2011",
+     "Y"
+    ],
+    [
+     "₹8.28 crore",
+     "y"
+    ],
+    [
+     "69x in one jump",
+     "w"
+    ],
+    [
+     "CricTracker · myKhel",
+     "g"
+    ]
+   ],
+   "art": [
+    "📈",
+    "coin:₹"
+   ],
+   "bg": "mint",
+   "cap": "Then in 2011 everything changed. ₹8.28 crore."
+  },
+  {
+   "say": "और यहीं twist है। In 2022 he takes a cut to fifteen crore, so RCB can build the team.",
+   "lines": [
+    [
+     "The twist · 2022",
+     "Y"
+    ],
+    [
+     "₹17 cr to ₹15 cr",
+     "y"
+    ],
+    [
+     "a pay cut, to free up the purse",
+     "w"
+    ],
+    [
+     "Zee News · CricTracker · myKhel",
+     "g"
+    ]
+   ],
+   "art": [
+    "✂️",
+    "🏏"
+   ],
+   "bg": "lilac",
+   "cap": "And here's the twist. In 2022 he takes a cut to ₹15 crore, so RCB can build the team.",
+   "count": false
+  },
+  {
+   "say": "Today? Twenty-one crore. A hundred and seventy-five times his first pay. RCB's own value grew only thirty-seven times.",
+   "lines": [
+    [
+     "Today",
+     "Y"
+    ],
+    [
+     "₹21 crore",
+     "y"
+    ],
+    [
+     "175x his first pay · RCB value 37x",
+     "w"
+    ],
+    [
+     "Business Standard · Guinness World Records",
+     "g"
+    ]
+   ],
+   "art": [
+    "coin:₹",
+    "🏆"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "Nineteen seasons, one team. Pant went to auction and got twenty-seven crore. Send this to your RCB friend: loyalty, or money left on the table?",
+   "lines": [
+    [
+     "19 seasons · 1 team",
+     "Y"
+    ],
+    [
+     "Send this to your RCB friend",
+     "y"
+    ],
+    [
+     "Loyalty, or money left on the table?",
+     "w"
+    ],
+    [
+     "Pant at auction: ₹27 crore",
+     "g"
+    ]
+   ],
+   "art": [
+    "🤝",
+    "coin:₹"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "One cricket money secret every week. Follow for number eleven.",
+   "lines": [
+    [
+     "CRICKET MONEY",
+     "Y"
+    ],
+    [
+     "One money secret a week",
+     "y"
+    ],
+    [
+     "Follow for #11",
+     "W"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "🔔"
+   ],
+   "bg": "sky",
+   "count": false
+  }
+ ]
+}
