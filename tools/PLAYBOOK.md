@@ -47,7 +47,7 @@ Read this before making or reworking any post. The owner's notes on a specific p
    | Thu | Sport Money | From 17 Dec (E4 dropped history, E11 test): other sports as "SPORT MONEY #n" (football clubs, chess, tennis, kabaddi, Olympics, javelin), timed to a live event when there is one. History stays a long-video topic only |
    | Fri | Long video | Rotate: F1 story → cricket story → history story → brand story |
    | Sat | Short from the long video | One only, ending with "The full story is on our YouTube channel, Behind The Hype." |
-   | Sun | Space Money / carousel | Space Money (ISRO vs NASA costs, how satellites make money, astronomy with a number; 4-reel test E5) alternating with the carousel cheat sheet. Other sports moved to Thursday (14 Dec) |
+   | Sun | Space Money | Space Money every Sunday from 28 Dec (E7 carousel test dropped: unmeasurable without saves data). ISRO vs NASA costs, how satellites make money, astronomy with a number; 4-reel test E5. Other sports moved to Thursday (14 Dec) |
 
 5. **Test pillars get 4 reels each before a verdict** (space every other Sunday; Sport Money Thursdays from 17 Dec, E11). History was dropped as a reel slot on 14 Dec (E4). Judge by sends per reach, follows and skip rate versus that fortnight's sport and money reels. Log the results in tools/EXPERIMENTS.md. Drop or keep only after 4 data points.
 6. **One deep reel a week (50–60 s final; E3, 14 Dec: the 75 s one was the worst reel ever).** Usually Wednesday's Who Keeps What, in the style of @untoldlessons_0's IPL owner reel: a full money walk-through, one step per beat, every number on screen.
@@ -208,7 +208,8 @@ Results land in data store 248952 under keys `rs_ig_<username>` (posts as `type|
 
 ## Format mix
 - Reels every day except Friday (long video). The series calendar in "Growth reset" decides the topic. A "guess the number" opening can be used inside any series (ask on beat 1, reveal on the last beat).
-- Every second week, the Sunday slot can instead be a save-worthy carousel cheat sheet for a series (e.g. "F1 team budgets 2026 in one table", "Every IPL team's value"). People save tables, and saves and sends lift reach.
+- Carousels are no longer a fixed slot (E7 dropped 28 Dec: the insights pull can't read their saves). Make one only when the owner asks or a big table moment comes (auction, budget).
+- **Send card (E12, from 28 Dec):** the last beat of every reel shows its send line as frame text too ("Send this to the friend who ___"), big type, alongside the spoken series promise.
 - No quote posts and no AI presenter/character: they look mass-produced and blur what the page is for.
 
 ## Carousels / photos
