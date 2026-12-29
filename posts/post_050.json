@@ -1,0 +1,229 @@
+{
+ "out": "posts/post_050.mp4",
+ "voice": "audio/post_050_vo_fit.wav",
+ "mood": "dark",
+ "seed": 5050,
+ "cuts": [
+  8.56,
+  15.45,
+  20.15,
+  23.87,
+  28.68,
+  35.6,
+  40.46
+ ],
+ "beats": [
+  {
+   "say": "You'd think a tiny zero point four eight percent overspend is nothing. For Williams, it cost them wind tunnel time, and you'll see why that hurts.",
+   "lines": [
+    [
+     "F1 EXPLAINED #8",
+     "Y"
+    ],
+    [
+     "0.48% over.",
+     "y"
+    ],
+    [
+     "The penalty hurts more than money",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏎️",
+    "coin:%"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "Since 2021, every F1 team has a spending cap. It started at a hundred and forty-five million dollars.",
+   "lines": [
+    [
+     "The cost cap · since 2021",
+     "Y"
+    ],
+    [
+     "$145 million",
+     "y"
+    ],
+    [
+     "max a team can spend in a year",
+     "w"
+    ],
+    [
+     "formula1.com · Motorsport Magazine",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏎️",
+    "🧾"
+   ],
+   "bg": "coral",
+   "count": false
+  },
+  {
+   "say": "उससे पहले? Mercedes ने 2019 में इसका तीन गुना खर्च किया।",
+   "lines": [
+    [
+     "Before the cap",
+     "Y"
+    ],
+    [
+     "£333 million",
+     "y"
+    ],
+    [
+     "Mercedes' 2019 spend, about 3x the cap",
+     "w"
+    ],
+    [
+     "Autosport · Motorsport.com",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏭",
+    "📈"
+   ],
+   "bg": "lilac",
+   "cap": "Before that? Mercedes spent three times that in 2019."
+  },
+  {
+   "say": "Now it's two hundred and fifteen million. About two thousand crore rupees.",
+   "lines": [
+    [
+     "2026 cap",
+     "Y"
+    ],
+    [
+     "$215 million",
+     "y"
+    ],
+    [
+     "about ₹2,000 crore",
+     "w"
+    ],
+    [
+     "formula1.com · Motorsport.com",
+     "g"
+    ]
+   ],
+   "art": [
+    "coin:₹",
+    "🏎️"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "But driver pay doesn't count. So Verstappen's seventy-two million? Outside the cap.",
+   "lines": [
+    [
+     "Not counted",
+     "Y"
+    ],
+    [
+     "Driver pay",
+     "y"
+    ],
+    [
+     "Verstappen's ~$72.5M sits outside the cap",
+     "w"
+    ],
+    [
+     "formula1.com · Forbes estimate",
+     "g"
+    ]
+   ],
+   "art": [
+    "🪖",
+    "🚫"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "Red Bull went over in 2021 by one point six percent. Seven million dollar fine, less wind tunnel time.",
+   "lines": [
+    [
+     "Red Bull · 2021",
+     "Y"
+    ],
+    [
+     "1.6% over",
+     "y"
+    ],
+    [
+     "$7M fine + less wind tunnel time",
+     "w"
+    ],
+    [
+     "Sky Sports · Motorsport Magazine",
+     "g"
+    ]
+   ],
+   "art": [
+    "🌬️",
+    "coin:$"
+   ],
+   "bg": "coral",
+   "count": false
+  },
+  {
+   "say": "और अब Williams. सिर्फ़ zero point four eight percent ज़्यादा, और wind tunnel time कट गया।",
+   "lines": [
+    [
+     "Williams · 2025 cap",
+     "Y"
+    ],
+    [
+     "0.48% over",
+     "y"
+    ],
+    [
+     "wind tunnel time cut = slower car",
+     "w"
+    ],
+    [
+     "FIA via formula1.com · RACER, 25 Nov",
+     "g"
+    ]
+   ],
+   "art": [
+    "🌬️",
+    "✂️"
+   ],
+   "bg": "lilac",
+   "count": false,
+   "cap": "And now Williams. Only 0.48% over, and its wind tunnel time got cut."
+  },
+  {
+   "say": "Send this to the friend who thinks Ferrari can just buy the title. Should driver pay count? One F1 secret every week. Follow for number nine.",
+   "lines": [
+    [
+     "Send this to the friend",
+     "Y"
+    ],
+    [
+     "who thinks Ferrari can buy the title",
+     "y"
+    ],
+    [
+     "Should driver pay count?",
+     "w"
+    ],
+    [
+     "One F1 secret a week · Follow for #9",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏎️",
+    "🔔"
+   ],
+   "bg": "sun",
+   "count": false
+  }
+ ]
+}
