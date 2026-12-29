@@ -217,3 +217,5 @@ Updated by the daily run on Mondays and Thursdays from the Make "insights" pull.
   Scan 4 shows a near-identical petrol reel at 10.3M views elsewhere, so the topics travel; voice, length and series identity are the gaps. Experiments are tracked in tools/EXPERIMENTS.md.
 
 **27 Dec (Sun): no pull (not a learn day).** p048 (Space Money #3, ISRO's foreign-launch earnings, illustrated, hook 58, 38.9 s) made today; add it to the performance dashboard's posts dataset (ids null) on Monday's learn run with p044/p046/p047.
+
+**29 Dec (Tue): no pull (not a learn day).** p050 (F1 Explained #8, the cost cap and Williams' 0.48% 2025 breach, illustrated, hook 60 WORKABLE, 40.0 s) made today; added to tools/bth_posts.json (ids null; p049's YouTube id filled in). Upload the posts dataset on the next learn run. Voice: 2 empty takes around 7:55 AM IST, the 3rd (_c, short style line) worked at 56.5 s raw; the "Verstappen still won the title" and "Less testing, slower car" lines were cut from the audio and pauses trimmed (no extra call). Accent check passed (hi + en). E12 send card on the last beat.
