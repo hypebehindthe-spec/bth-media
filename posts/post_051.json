@@ -1,0 +1,202 @@
+{
+ "out": "posts/post_051.mp4",
+ "voice": "audio/post_051_vo_fit2.wav",
+ "mood": "bright",
+ "seed": 5151,
+ "cuts": [
+  8.4,
+  15.17,
+  21.38,
+  27.19,
+  34.52,
+  40.18,
+  47.03
+ ],
+ "beats": [
+  {
+   "say": "Stop losing twenty-seven rupees to take out your own money. Nobody tells you your bank keeps a sliver. So who gets the rest?",
+   "lines": [
+    [
+     "WHO KEEPS WHAT #6",
+     "Y"
+    ],
+    [
+     "₹27 to get YOUR cash?",
+     "y"
+    ],
+    [
+     "Your bank keeps almost none of it",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏧",
+    "coin:₹"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "Free ones run out fast. Five a month at your own bank's ATM. Just three at another bank's ATM in a metro.",
+   "lines": [
+    [
+     "Free withdrawals",
+     "Y"
+    ],
+    [
+     "5 a month",
+     "y"
+    ],
+    [
+     "only 3 at other banks' ATMs in the 6 metros",
+     "w"
+    ],
+    [
+     "RBI · Business Standard",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏧",
+    "🆓"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "Then, up to twenty-three rupees, plus GST. Four rupees fourteen paise goes to the government.",
+   "lines": [
+    [
+     "After the free ones",
+     "Y"
+    ],
+    [
+     "₹23 + 18% GST",
+     "y"
+    ],
+    [
+     "₹4.14 to the government = ₹27.14",
+     "w"
+    ],
+    [
+     "RBI · Business Today · Calcguru",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏛️",
+    "🧾"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "अब twist. दूसरे bank का ATM use किया? तो आपका bank उस bank को nineteen रुपये देता है।",
+   "lines": [
+    [
+     "The twist",
+     "Y"
+    ],
+    [
+     "₹19",
+     "y"
+    ],
+    [
+     "your bank pays the ATM's bank",
+     "w"
+    ],
+    [
+     "NPCI fee · Business Standard · Deccan Chronicle",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏢",
+    "🏧"
+   ],
+   "bg": "coral",
+   "cap": "Now the twist. Used another bank's ATM? Your bank pays that bank ₹19."
+  },
+  {
+   "say": "So your bank keeps just four rupees. The ATM's bank gets nineteen, and pays for the cash, the guard and the rent.",
+   "lines": [
+    [
+     "Your bank keeps",
+     "Y"
+    ],
+    [
+     "₹4",
+     "y"
+    ],
+    [
+     "ATM's bank: ₹19 for cash, guard and rent",
+     "w"
+    ],
+    [
+     "₹23 minus ₹19 · computed",
+     "g"
+    ]
+   ],
+   "art": [
+    "coin:₹",
+    "🔒"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "और फिर भी? बारह में से ग्यारह सरकारी banks, ATMs पर loss में थे। सिर्फ़ SBI ने कमाया।",
+   "lines": [
+    [
+     "Govt banks · 2023-24",
+     "Y"
+    ],
+    [
+     "11 of 12",
+     "y"
+    ],
+    [
+     "lost money on ATM cash. Only SBI earned",
+     "w"
+    ],
+    [
+     "Lok Sabha reply via Upstox · Deccan Chronicle",
+     "g"
+    ]
+   ],
+   "art": [
+    "📉",
+    "🏢"
+   ],
+   "bg": "sky",
+   "count": false,
+   "cap": "And still? 11 of 12 government banks lost money on ATMs. Only SBI earned."
+  },
+  {
+   "say": "Send this to the friend who pulls cash from any ATM. Should withdrawals be free? One money split every week. Follow for number seven.",
+   "lines": [
+    [
+     "Send this to the friend",
+     "Y"
+    ],
+    [
+     "who pulls cash from any ATM",
+     "y"
+    ],
+    [
+     "Should withdrawals be free?",
+     "w"
+    ],
+    [
+     "One money split a week · Follow for #7",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏧",
+    "🔔"
+   ],
+   "bg": "sun",
+   "count": false
+  }
+ ]
+}
