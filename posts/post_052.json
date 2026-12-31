@@ -1,0 +1,229 @@
+{
+ "out": "posts/post_052.mp4",
+ "voice": "audio/post_052_vo_fit.wav",
+ "mood": "bright",
+ "seed": 5252,
+ "cuts": [
+  8.5,
+  13.81,
+  19.06,
+  23.8,
+  28.45,
+  34.44,
+  38.98
+ ],
+ "beats": [
+  {
+   "say": "Nobody tells you what a chess world title pays. This 20-year-old Indian beat Carlsen to one, and you won't believe the cheque.",
+   "lines": [
+    [
+     "SPORT MONEY #4",
+     "Y"
+    ],
+    [
+     "Beat Carlsen. Won ₹?",
+     "y"
+    ],
+    [
+     "A world chess title: guess the cheque",
+     "s"
+    ]
+   ],
+   "art": [
+    "♟️",
+    "🏆"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "Pranav Venkatesh. Seeded forty-fifth at the World Rapid Championship in Istanbul.",
+   "lines": [
+    [
+     "Pranav V · age 20",
+     "Y"
+    ],
+    [
+     "45th seed",
+     "y"
+    ],
+    [
+     "of 228 players · World Rapid, Istanbul, 26–28 Dec",
+     "w"
+    ],
+    [
+     "Chess.com · myKhel",
+     "g"
+    ]
+   ],
+   "art": [
+    "♟️",
+    "⏱️"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "तेरह rounds, एक भी हार नहीं। और last round में Praggnanandhaa को हराया।",
+   "cap": "13 rounds, not one loss. And he beat Praggnanandhaa in the last round.",
+   "lines": [
+    [
+     "Unbeaten",
+     "Y"
+    ],
+    [
+     "10 / 13",
+     "y"
+    ],
+    [
+     "beat Praggnanandhaa in the final round",
+     "w"
+    ],
+    [
+     "FIDE · Deccan Herald",
+     "g"
+    ]
+   ],
+   "art": [
+    "🧠",
+    "🏁"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "Carlsen finished half a point behind. Only Anand had done this for India before.",
+   "lines": [
+    [
+     "Carlsen",
+     "Y"
+    ],
+    [
+     "9.5 vs 10",
+     "y"
+    ],
+    [
+     "first Indian winner since Anand in 2017",
+     "w"
+    ],
+    [
+     "Chess.com · Gulf News",
+     "g"
+    ]
+   ],
+   "art": [
+    "👑",
+    "🥈"
+   ],
+   "bg": "lilac",
+   "count": false
+  },
+  {
+   "say": "The prize? Seventy thousand euros. About sixty-nine lakh rupees.",
+   "lines": [
+    [
+     "World champion's prize",
+     "Y"
+    ],
+    [
+     "₹69.5 lakh",
+     "y"
+    ],
+    [
+     "€70,000 at ₹99.27 a euro",
+     "w"
+    ],
+    [
+     "Chess.com · myKhel · ECB rate, 30 Dec",
+     "g"
+    ]
+   ],
+   "art": [
+    "coin:₹",
+    "🏆"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "Now Kohli. Twenty-one crore a season, fourteen league matches. One and a half crore a match.",
+   "lines": [
+    [
+     "Kohli · RCB",
+     "Y"
+    ],
+    [
+     "₹1.5 cr a match",
+     "y"
+    ],
+    [
+     "₹21 cr a season ÷ 14 league matches",
+     "w"
+    ],
+    [
+     "Business Standard · Guinness World Records · computed",
+     "g"
+    ]
+   ],
+   "art": [
+    "🏏",
+    "coin:₹"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "सोचो... world title का पूरा इनाम, Kohli के एक match के आधे से भी कम।",
+   "cap": "Think about it... a whole world title pays less than half of one Kohli match.",
+   "lines": [
+    [
+     "Think about it",
+     "Y"
+    ],
+    [
+     "Less than half",
+     "y"
+    ],
+    [
+     "of one Kohli match: ₹69.5 lakh vs ₹1.5 cr",
+     "w"
+    ],
+    [
+     "computed",
+     "g"
+    ]
+   ],
+   "art": [
+    "⚖️",
+    "♟️"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "Chess underpaid, or cricket overpaid? Send this to the friend who plays chess at two AM. One sport money secret every week. Follow for number five.",
+   "lines": [
+    [
+     "Send this to the friend",
+     "Y"
+    ],
+    [
+     "who is hooked on chess",
+     "y"
+    ],
+    [
+     "Chess underpaid or cricket overpaid?",
+     "w"
+    ],
+    [
+     "One sport money secret a week · Follow for #5",
+     "s"
+    ]
+   ],
+   "art": [
+    "📲",
+    "♟️"
+   ],
+   "bg": "sun",
+   "count": false
+  }
+ ]
+}
