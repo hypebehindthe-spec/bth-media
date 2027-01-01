@@ -1,0 +1,436 @@
+{
+ "out": "long/long_008_ig_p2.mp4",
+ "voice": "long/long_008_ig_p2_voice.wav",
+ "mood": "chill",
+ "seed": 810,
+ "cuts": [
+  5.1,
+  13.35,
+  23.5,
+  29.7,
+  35.1,
+  40.2,
+  45.15,
+  53.6,
+  63.2,
+  72.99,
+  79.49,
+  84.64,
+  93.74,
+  101.84,
+  111.24,
+  118.99,
+  124.04,
+  134.14,
+  141.43
+ ],
+ "beats": [
+  {
+   "say": "Now the bridge had a second enemy. The rock itself.",
+   "lines": [
+    [
+     "CHENAB BRIDGE · PART 2",
+     "Y"
+    ],
+    [
+     "Enemy number two:",
+     "w"
+    ],
+    [
+     "the rock",
+     "y"
+    ]
+   ],
+   "art": [
+    "🪨"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "Professor Madhavi Latha of IISc Bengaluru advised on its slopes and foundations, for seventeen years.",
+   "lines": [
+    [
+     "17 years",
+     "y"
+    ],
+    [
+     "Prof. Madhavi Latha, IISc Bengaluru",
+     "w"
+    ],
+    [
+     "slopes and foundations",
+     "s"
+    ]
+   ],
+   "art": [
+    "🪨",
+    "⛏️"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "The surveys had read the mountain from the surface. But when they dug in, the rock was fractured, broken up, and different from what the maps showed.",
+   "lines": [
+    [
+     "Fractured rock",
+     "y"
+    ],
+    [
+     "not what the surveys showed",
+     "w"
+    ]
+   ],
+   "art": [
+    "🪨",
+    "🗺️"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "So there was no fixed blueprint. Her team worked in a way she calls design as you go.",
+   "lines": [
+    [
+     "No fixed blueprint.",
+     "w"
+    ],
+    [
+     "Design as you go.",
+     "y"
+    ],
+    [
+     "Deccan Herald; WION",
+     "g"
+    ]
+   ],
+   "art": [
+    "📐",
+    "🔄"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "As she put it, in situations like this, you can't go with a rigid design.",
+   "lines": [
+    [
+     "\"We can't go with",
+     "w"
+    ],
+    [
+     "a rigid design.\"",
+     "y"
+    ],
+    [
+     "Prof. Madhavi Latha",
+     "s"
+    ]
+   ],
+   "art": [
+    "💬",
+    "📐"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "Meaning: whatever the mountain turned out to be, the design changed to match.",
+   "lines": [
+    [
+     "The mountain changed.",
+     "w"
+    ],
+    [
+     "So did the design.",
+     "y"
+    ]
+   ],
+   "art": [
+    "⛰️",
+    "📐"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "The slopes were held with cement grouting, steel rods and rock anchors.",
+   "lines": [
+    [
+     "Grout, steel rods,",
+     "w"
+    ],
+    [
+     "rock anchors",
+     "y"
+    ]
+   ],
+   "art": [
+    "🔩",
+    "🪨"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "All of this took years. The bridge had once been expected to be ready by the middle of the 2010s. It took far longer.",
+   "lines": [
+    [
+     "Due: mid-2010s.",
+     "w"
+    ],
+    [
+     "It took far longer.",
+     "y"
+    ],
+    [
+     "Railway Technology; Deccan Herald",
+     "g"
+    ]
+   ],
+   "art": [
+    "⏳",
+    "🌉"
+   ],
+   "count": false,
+   "bg": "mint"
+  },
+  {
+   "say": "Then the arch. Giant cable cranes ran across the gorge, and the arch grew out from both banks at once, over nothing but air.",
+   "lines": [
+    [
+     "Built from both sides",
+     "y"
+    ],
+    [
+     "hung from cable cranes across the gorge",
+     "w"
+    ]
+   ],
+   "art": [
+    "🏗️",
+    "🌉"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "On the fifth of April 2021, the last piece went in, and the two halves met in the middle. An arch four hundred and sixty-seven metres long.",
+   "lines": [
+    [
+     "467 m",
+     "y"
+    ],
+    [
+     "arch, closed 5 April 2021",
+     "w"
+    ],
+    [
+     "Railway Gazette; Gulf News",
+     "g"
+    ]
+   ],
+   "art": [
+    "🌉",
+    "🎉"
+   ],
+   "circle": 0,
+   "bg": "mint"
+  },
+  {
+   "say": "Then the question every engineer asks. What happens on the worst day?",
+   "lines": [
+    [
+     "The worst day?",
+     "y"
+    ]
+   ],
+   "art": [
+    "🌪️"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "The bridge is designed for winds of more than two hundred and sixty kilometres an hour.",
+   "lines": [
+    [
+     "260+ km/h",
+     "y"
+    ],
+    [
+     "design wind speed",
+     "w"
+    ],
+    [
+     "Railway Technology; Railway Gazette",
+     "g"
+    ]
+   ],
+   "art": [
+    "🌬️",
+    "🌉"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "It's built for strong earthquakes, and to withstand explosions. About twenty-eight thousand six hundred tonnes of steel went into it.",
+   "lines": [
+    [
+     "28,660 t",
+     "y"
+    ],
+    [
+     "of steel",
+     "w"
+    ],
+    [
+     "Railway Gazette; Gulf News",
+     "g"
+    ]
+   ],
+   "art": [
+    "🔩",
+    "🌉"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "It's designed to last a hundred and twenty years. And the cost was one thousand four hundred and eighty-six crore rupees.",
+   "lines": [
+    [
+     "₹1,486 crore",
+     "y"
+    ],
+    [
+     "built to last 120 years",
+     "w"
+    ],
+    [
+     "Business Today; Railway Technology",
+     "g"
+    ]
+   ],
+   "art": [
+    "coin:₹",
+    "⏳"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "On the sixth of June 2025, it opened. Vande Bharat trains now run from Katra to Srinagar in about three hours.",
+   "lines": [
+    [
+     "Katra to Srinagar",
+     "w"
+    ],
+    [
+     "about 3 hours",
+     "y"
+    ],
+    [
+     "opened 6 June 2025 · Business Standard; Outlook",
+     "s"
+    ]
+   ],
+   "art": [
+    "🚆",
+    "⏱️"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "From approval in 2003 to the first passenger train in 2025. Twenty-two years.",
+   "lines": [
+    [
+     "22 years",
+     "y"
+    ],
+    [
+     "from approval to first train",
+     "w"
+    ]
+   ],
+   "art": [
+    "⏳",
+    "🚆"
+   ],
+   "bg": "lilac"
+  },
+  {
+   "say": "सोचो, सौ साल पुराना सपना, और अब ये सफ़र बस three hours का।",
+   "lines": [
+    [
+     "A 100-year dream.",
+     "w"
+    ],
+    [
+     "Now a 3-hour ride.",
+     "y"
+    ]
+   ],
+   "art": [
+    "📜",
+    "🚆"
+   ],
+   "cap": "Think about it: a hundred-year-old dream, and now the ride takes just three hours.",
+   "bg": "lilac"
+  },
+  {
+   "say": "Next week, a brand story. Seven women in Mumbai, eighty borrowed rupees, and a papad brand every Indian kitchen knows. Subscribe so you don't miss it.",
+   "lines": [
+    [
+     "Next week",
+     "Y"
+    ],
+    [
+     "7 women. ₹80. One papad brand.",
+     "y"
+    ],
+    [
+     "Subscribe",
+     "w"
+    ]
+   ],
+   "art": [
+    "🫓",
+    "👩"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "And tell us in the comments. India's greatest engineering feat. Is it the Chenab bridge, or something much older?",
+   "lines": [
+    [
+     "Chenab, or something older?",
+     "y"
+    ],
+    [
+     "India's greatest build? Comments",
+     "w"
+    ]
+   ],
+   "art": [
+    "💬",
+    "🌉"
+   ],
+   "count": false,
+   "bg": "lilac"
+  },
+  {
+   "say": "Full video on YouTube: Behind The Hype.",
+   "lines": [
+    [
+     "FULL VIDEO ON YOUTUBE",
+     "Y"
+    ],
+    [
+     "Behind The Hype",
+     "y"
+    ],
+    [
+     "link in bio",
+     "s"
+    ]
+   ],
+   "art": [
+    "▶️"
+   ],
+   "count": false,
+   "bg": "sun"
+  }
+ ]
+}

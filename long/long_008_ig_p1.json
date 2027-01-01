@@ -1,0 +1,521 @@
+{
+ "out": "long/long_008_ig_p1.mp4",
+ "voice": "long/long_008_ig_p1_voice.wav",
+ "mood": "chill",
+ "seed": 809,
+ "cuts": [
+  8.1,
+  14.75,
+  22.2,
+  26.7,
+  34.8,
+  46.4,
+  50.19,
+  59.39,
+  62.64,
+  69.89,
+  77.94,
+  86.29,
+  93.49,
+  102.39,
+  105.88,
+  115.08,
+  116.98,
+  127.48,
+  133.28,
+  142.98,
+  148.78,
+  153.88
+ ],
+ "beats": [
+  {
+   "say": "In the mountains of Jammu and Kashmir, there's a railway bridge so high that the Eiffel Tower could stand underneath it.",
+   "lines": [
+    [
+     "CHENAB BRIDGE · PART 1",
+     "Y"
+    ],
+    [
+     "A train line",
+     "w"
+    ],
+    [
+     "above the Eiffel Tower",
+     "y"
+    ],
+    [
+     "Chenab bridge · Reasi, J&K",
+     "s"
+    ]
+   ],
+   "art": [
+    "🌉",
+    "📏"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "Three hundred and fifty-nine metres above the river. The Eiffel Tower is about three hundred and thirty.",
+   "lines": [
+    [
+     "359 m",
+     "y"
+    ],
+    [
+     "above the Chenab river",
+     "w"
+    ],
+    [
+     "Eiffel Tower: about 330 m",
+     "s"
+    ]
+   ],
+   "art": [
+    "🌉",
+    "📏"
+   ],
+   "circle": 0,
+   "bg": "sky"
+  },
+  {
+   "say": "One thousand three hundred and fifteen metres long. And nearly five times as tall as the Qutub Minar.",
+   "lines": [
+    [
+     "5x",
+     "y"
+    ],
+    [
+     "the Qutub Minar",
+     "w"
+    ],
+    [
+     "1,315 m long · Business Today; Gulf News",
+     "s"
+    ]
+   ],
+   "art": [
+    "🌉",
+    "🏛️"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "सोचो, Eiffel Tower से भी ऊँचा, और उस पर trains चलती हैं।",
+   "lines": [
+    [
+     "Higher than the Eiffel Tower.",
+     "w"
+    ],
+    [
+     "Trains run on it.",
+     "y"
+    ]
+   ],
+   "art": [
+    "🚆",
+    "📏"
+   ],
+   "cap": "Think about it: higher than the Eiffel Tower, and trains run on it.",
+   "bg": "sky"
+  },
+  {
+   "say": "It's the Chenab bridge. The highest railway arch bridge in the world. And it very nearly never got built.",
+   "lines": [
+    [
+     "World's highest",
+     "w"
+    ],
+    [
+     "railway arch bridge",
+     "y"
+    ],
+    [
+     "Business Standard; Railway Technology",
+     "g"
+    ]
+   ],
+   "art": [
+    "🌉",
+    "🏔️"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "This is the story of a hundred-year-old dream. A builder who was told he could walk away. And an engineer who kept redesigning it, because the mountain kept surprising her.",
+   "lines": [
+    [
+     "The story",
+     "w"
+    ],
+    [
+     "of a 100-year dream",
+     "y"
+    ],
+    [
+     "the dream · the walk-out · the rock",
+     "s"
+    ]
+   ],
+   "art": [
+    "📜",
+    "⛰️"
+   ],
+   "count": false,
+   "bg": "sky"
+  },
+  {
+   "say": "Send this to the friend who says India can't build big things.",
+   "lines": [
+    [
+     "Send this to the friend",
+     "w"
+    ],
+    [
+     "who says India can't build big.",
+     "y"
+    ]
+   ],
+   "art": [
+    "📲",
+    "🌉"
+   ],
+   "bg": "sky"
+  },
+  {
+   "say": "Start in 1898. The Maharaja of Jammu and Kashmir, Pratap Singh, had a British firm survey a railway route into Kashmir.",
+   "lines": [
+    [
+     "1898",
+     "y"
+    ],
+    [
+     "first survey for a Kashmir railway",
+     "w"
+    ],
+    [
+     "Outlook; Deccan Herald",
+     "g"
+    ]
+   ],
+   "art": [
+    "📜",
+    "🚂"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "The idea was shelved. Politics got in the way.",
+   "lines": [
+    [
+     "Shelved.",
+     "y"
+    ],
+    [
+     "politics got in the way",
+     "w"
+    ]
+   ],
+   "art": [
+    "📜",
+    "❌"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "For more than a century after that, no train reached the Kashmir valley. Only roads over the mountains.",
+   "lines": [
+    [
+     "No train",
+     "w"
+    ],
+    [
+     "to the Kashmir valley",
+     "y"
+    ],
+    [
+     "only mountain roads",
+     "s"
+    ]
+   ],
+   "art": [
+    "🛣️",
+    "🏔️"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "The modern plan is the Udhampur, Srinagar, Baramulla rail link. Two hundred and seventy-two kilometres through the Himalayas.",
+   "lines": [
+    [
+     "272 km",
+     "y"
+    ],
+    [
+     "through the Himalayas",
+     "w"
+    ],
+    [
+     "Udhampur-Srinagar-Baramulla rail link",
+     "s"
+    ]
+   ],
+   "art": [
+    "🚆",
+    "⛰️"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "And right in the middle sat its hardest problem. The Chenab river, at the bottom of a deep gorge near Reasi.",
+   "lines": [
+    [
+     "The hardest part:",
+     "w"
+    ],
+    [
+     "the Chenab gorge",
+     "y"
+    ],
+    [
+     "Reasi district, J&K",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏞️",
+    "⛰️"
+   ],
+   "bg": "sun"
+  },
+  {
+   "say": "How deep? Stand on the finished bridge today, and the river is more than a hundred storeys below your feet.",
+   "lines": [
+    [
+     "100+ storeys",
+     "y"
+    ],
+    [
+     "down to the river",
+     "w"
+    ],
+    [
+     "359 m ÷ about 3 m a storey",
+     "s"
+    ]
+   ],
+   "art": [
+    "🏢",
+    "🏞️"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "The bridge was approved in 2003. But before they could build a bridge, the engineers had to build roads, just to reach the site.",
+   "lines": [
+    [
+     "2003",
+     "y"
+    ],
+    [
+     "bridge approved",
+     "w"
+    ],
+    [
+     "first: roads just to reach the site",
+     "s"
+    ]
+   ],
+   "art": [
+    "🚧",
+    "🛣️"
+   ],
+   "count": false,
+   "bg": "sun"
+  },
+  {
+   "say": "लेकिन असली मुश्किल तो अभी आने वाली थी।",
+   "lines": [
+    [
+     "The real trouble",
+     "w"
+    ],
+    [
+     "was still to come.",
+     "y"
+    ]
+   ],
+   "art": [
+    "⚠️"
+   ],
+   "cap": "But the real trouble was still to come.",
+   "bg": "sun"
+  },
+  {
+   "say": "In 2008, work stopped. The railway ministry had doubts about the safety of the route, and about the rock under it.",
+   "lines": [
+    [
+     "2008",
+     "y"
+    ],
+    [
+     "work stops",
+     "w"
+    ],
+    [
+     "doubts about the route and the rock",
+     "s"
+    ]
+   ],
+   "art": [
+    "🛑",
+    "⛰️"
+   ],
+   "count": false,
+   "bg": "coral"
+  },
+  {
+   "say": "Other routes were studied.",
+   "lines": [
+    [
+     "Other routes",
+     "w"
+    ],
+    [
+     "were studied.",
+     "y"
+    ]
+   ],
+   "art": [
+    "🗺️"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "And the builder, Afcons, got a call. Its boss, K Subramanian, later recalled the message. This is your chance to walk out, if you choose to.",
+   "lines": [
+    [
+     "A phone call:",
+     "w"
+    ],
+    [
+     "\"walk out if you choose to\"",
+     "y"
+    ],
+    [
+     "K Subramanian, Afcons (PTI)",
+     "s"
+    ]
+   ],
+   "art": [
+    "☎️",
+    "🚪"
+   ],
+   "count": false,
+   "bg": "coral"
+  },
+  {
+   "say": "सोचो, दुनिया का सबसे ऊँचा पुल, और builder से कहा गया, चाहो तो छोड़ दो।",
+   "lines": [
+    [
+     "The world's highest bridge.",
+     "w"
+    ],
+    [
+     "\"Leave if you want.\"",
+     "y"
+    ]
+   ],
+   "art": [
+    "🚪",
+    "🌉"
+   ],
+   "cap": "Think about it: the world's highest bridge, and the builder was told, leave if you want.",
+   "bg": "coral"
+  },
+  {
+   "say": "He went back to Cyrus Mistry, Afcons' chairman at the time. They debated for a long time. Walking away would make the bridge harder to finish. So they stayed.",
+   "lines": [
+    [
+     "They stayed.",
+     "y"
+    ],
+    [
+     "with chairman Cyrus Mistry, 2008",
+     "w"
+    ]
+   ],
+   "art": [
+    "🤝"
+   ],
+   "count": false,
+   "bg": "coral"
+  },
+  {
+   "say": "Mistry asked one question. Are you confident? The answer. We will deliver.",
+   "lines": [
+    [
+     "\"Are you confident?\"",
+     "w"
+    ],
+    [
+     "\"We will deliver.\"",
+     "y"
+    ]
+   ],
+   "art": [
+    "💬",
+    "🤝"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "In the end, the original route was kept, and work on the bridge started again.",
+   "lines": [
+    [
+     "Route kept.",
+     "w"
+    ],
+    [
+     "Work restarts.",
+     "y"
+    ],
+    [
+     "Deccan Herald; The Kashmir Images (PTI)",
+     "g"
+    ]
+   ],
+   "art": [
+    "✅",
+    "🚧"
+   ],
+   "bg": "coral"
+  },
+  {
+   "say": "Part 2 is next. Follow so you don't miss it.",
+   "lines": [
+    [
+     "PART 2 IS NEXT",
+     "Y"
+    ],
+    [
+     "Follow",
+     "w"
+    ],
+    [
+     "so you don't miss it",
+     "y"
+    ]
+   ],
+   "art": [
+    "🏁"
+   ],
+   "count": false,
+   "bg": "sun"
+  }
+ ]
+}

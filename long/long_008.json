@@ -1,0 +1,902 @@
+{
+ "out": "long/long_008.mp4",
+ "title_bar": {
+  "brand": "BEHIND THE HYPE",
+  "line1": "TALLER THAN THE",
+  "line2": "EIFFEL TOWER. FOR TRAINS.",
+  "sub": "Chenab bridge · Reasi, J&K · 2025"
+ },
+ "mood": "chill",
+ "seed": 808,
+ "ig_tag": "CHENAB BRIDGE · PART {n}",
+ "sections": [
+  {
+   "chapter": "Taller than the Eiffel Tower",
+   "bg": "sky",
+   "voice": "audio/long_008_s1.wav",
+   "beats": [
+    {
+     "say": "In the mountains of Jammu and Kashmir, there's a railway bridge so high that the Eiffel Tower could stand underneath it.",
+     "lines": [
+      [
+       "INDIA BUILT THIS · THE LONG STORY",
+       "Y"
+      ],
+      [
+       "A train line",
+       "w"
+      ],
+      [
+       "above the Eiffel Tower",
+       "y"
+      ],
+      [
+       "Chenab bridge · Reasi, J&K",
+       "s"
+      ]
+     ],
+     "art": [
+      "🌉",
+      "📏"
+     ],
+     "count": false
+    },
+    {
+     "say": "Three hundred and fifty-nine metres above the river. The Eiffel Tower is about three hundred and thirty.",
+     "lines": [
+      [
+       "359 m",
+       "y"
+      ],
+      [
+       "above the Chenab river",
+       "w"
+      ],
+      [
+       "Eiffel Tower: about 330 m",
+       "s"
+      ]
+     ],
+     "art": [
+      "🌉",
+      "📏"
+     ],
+     "circle": 0
+    },
+    {
+     "say": "One thousand three hundred and fifteen metres long. And nearly five times as tall as the Qutub Minar.",
+     "lines": [
+      [
+       "5x",
+       "y"
+      ],
+      [
+       "the Qutub Minar",
+       "w"
+      ],
+      [
+       "1,315 m long · Business Today; Gulf News",
+       "s"
+      ]
+     ],
+     "art": [
+      "🌉",
+      "🏛️"
+     ],
+     "count": false
+    },
+    {
+     "say": "सोचो, Eiffel Tower से भी ऊँचा, और उस पर trains चलती हैं।",
+     "lines": [
+      [
+       "Higher than the Eiffel Tower.",
+       "w"
+      ],
+      [
+       "Trains run on it.",
+       "y"
+      ]
+     ],
+     "art": [
+      "🚆",
+      "📏"
+     ],
+     "cap": "Think about it: higher than the Eiffel Tower, and trains run on it."
+    },
+    {
+     "say": "It's the Chenab bridge. The highest railway arch bridge in the world. And it very nearly never got built.",
+     "lines": [
+      [
+       "World's highest",
+       "w"
+      ],
+      [
+       "railway arch bridge",
+       "y"
+      ],
+      [
+       "Business Standard; Railway Technology",
+       "g"
+      ]
+     ],
+     "art": [
+      "🌉",
+      "🏔️"
+     ],
+     "count": false
+    },
+    {
+     "say": "This is the story of a hundred-year-old dream. A builder who was told he could walk away. And an engineer who kept redesigning it, because the mountain kept surprising her.",
+     "lines": [
+      [
+       "The story",
+       "w"
+      ],
+      [
+       "of a 100-year dream",
+       "y"
+      ],
+      [
+       "the dream · the walk-out · the rock",
+       "s"
+      ]
+     ],
+     "art": [
+      "📜",
+      "⛰️"
+     ],
+     "count": false
+    },
+    {
+     "say": "Send this to the friend who says India can't build big things.",
+     "lines": [
+      [
+       "Send this to the friend",
+       "w"
+      ],
+      [
+       "who says India can't build big.",
+       "y"
+      ]
+     ],
+     "art": [
+      "📲",
+      "🌉"
+     ]
+    }
+   ],
+   "cuts": [
+    8.1,
+    14.75,
+    22.2,
+    26.7,
+    34.8,
+    46.4
+   ]
+  },
+  {
+   "chapter": "A hundred-year dream",
+   "bg": "sun",
+   "voice": "audio/long_008_s2.wav",
+   "beats": [
+    {
+     "say": "Start in 1898. The Maharaja of Jammu and Kashmir, Pratap Singh, had a British firm survey a railway route into Kashmir.",
+     "lines": [
+      [
+       "1898",
+       "y"
+      ],
+      [
+       "first survey for a Kashmir railway",
+       "w"
+      ],
+      [
+       "Outlook; Deccan Herald",
+       "g"
+      ]
+     ],
+     "art": [
+      "📜",
+      "🚂"
+     ],
+     "count": false
+    },
+    {
+     "say": "The idea was shelved. Politics got in the way.",
+     "lines": [
+      [
+       "Shelved.",
+       "y"
+      ],
+      [
+       "politics got in the way",
+       "w"
+      ]
+     ],
+     "art": [
+      "📜",
+      "❌"
+     ]
+    },
+    {
+     "say": "For more than a century after that, no train reached the Kashmir valley. Only roads over the mountains.",
+     "lines": [
+      [
+       "No train",
+       "w"
+      ],
+      [
+       "to the Kashmir valley",
+       "y"
+      ],
+      [
+       "only mountain roads",
+       "s"
+      ]
+     ],
+     "art": [
+      "🛣️",
+      "🏔️"
+     ]
+    },
+    {
+     "say": "The modern plan is the Udhampur, Srinagar, Baramulla rail link. Two hundred and seventy-two kilometres through the Himalayas.",
+     "lines": [
+      [
+       "272 km",
+       "y"
+      ],
+      [
+       "through the Himalayas",
+       "w"
+      ],
+      [
+       "Udhampur-Srinagar-Baramulla rail link",
+       "s"
+      ]
+     ],
+     "art": [
+      "🚆",
+      "⛰️"
+     ]
+    },
+    {
+     "say": "And right in the middle sat its hardest problem. The Chenab river, at the bottom of a deep gorge near Reasi.",
+     "lines": [
+      [
+       "The hardest part:",
+       "w"
+      ],
+      [
+       "the Chenab gorge",
+       "y"
+      ],
+      [
+       "Reasi district, J&K",
+       "s"
+      ]
+     ],
+     "art": [
+      "🏞️",
+      "⛰️"
+     ]
+    },
+    {
+     "say": "How deep? Stand on the finished bridge today, and the river is more than a hundred storeys below your feet.",
+     "lines": [
+      [
+       "100+ storeys",
+       "y"
+      ],
+      [
+       "down to the river",
+       "w"
+      ],
+      [
+       "359 m ÷ about 3 m a storey",
+       "s"
+      ]
+     ],
+     "art": [
+      "🏢",
+      "🏞️"
+     ],
+     "count": false
+    },
+    {
+     "say": "The bridge was approved in 2003. But before they could build a bridge, the engineers had to build roads, just to reach the site.",
+     "lines": [
+      [
+       "2003",
+       "y"
+      ],
+      [
+       "bridge approved",
+       "w"
+      ],
+      [
+       "first: roads just to reach the site",
+       "s"
+      ]
+     ],
+     "art": [
+      "🚧",
+      "🛣️"
+     ],
+     "count": false
+    },
+    {
+     "say": "लेकिन असली मुश्किल तो अभी आने वाली थी।",
+     "lines": [
+      [
+       "The real trouble",
+       "w"
+      ],
+      [
+       "was still to come.",
+       "y"
+      ]
+     ],
+     "art": [
+      "⚠️"
+     ],
+     "cap": "But the real trouble was still to come."
+    }
+   ],
+   "cuts": [
+    8.9,
+    12.15,
+    19.4,
+    27.45,
+    35.8,
+    43.0,
+    51.9
+   ]
+  },
+  {
+   "chapter": "The walk-out offer",
+   "bg": "coral",
+   "voice": "audio/long_008_s3b.wav",
+   "beats": [
+    {
+     "say": "In 2008, work stopped. The railway ministry had doubts about the safety of the route, and about the rock under it.",
+     "lines": [
+      [
+       "2008",
+       "y"
+      ],
+      [
+       "work stops",
+       "w"
+      ],
+      [
+       "doubts about the route and the rock",
+       "s"
+      ]
+     ],
+     "art": [
+      "🛑",
+      "⛰️"
+     ],
+     "count": false
+    },
+    {
+     "say": "Other routes were studied.",
+     "lines": [
+      [
+       "Other routes",
+       "w"
+      ],
+      [
+       "were studied.",
+       "y"
+      ]
+     ],
+     "art": [
+      "🗺️"
+     ]
+    },
+    {
+     "say": "And the builder, Afcons, got a call. Its boss, K Subramanian, later recalled the message. This is your chance to walk out, if you choose to.",
+     "lines": [
+      [
+       "A phone call:",
+       "w"
+      ],
+      [
+       "\"walk out if you choose to\"",
+       "y"
+      ],
+      [
+       "K Subramanian, Afcons (PTI)",
+       "s"
+      ]
+     ],
+     "art": [
+      "☎️",
+      "🚪"
+     ],
+     "count": false
+    },
+    {
+     "say": "सोचो, दुनिया का सबसे ऊँचा पुल, और builder से कहा गया, चाहो तो छोड़ दो।",
+     "lines": [
+      [
+       "The world's highest bridge.",
+       "w"
+      ],
+      [
+       "\"Leave if you want.\"",
+       "y"
+      ]
+     ],
+     "art": [
+      "🚪",
+      "🌉"
+     ],
+     "cap": "Think about it: the world's highest bridge, and the builder was told, leave if you want."
+    },
+    {
+     "say": "He went back to Cyrus Mistry, Afcons' chairman at the time. They debated for a long time. Walking away would make the bridge harder to finish. So they stayed.",
+     "lines": [
+      [
+       "They stayed.",
+       "y"
+      ],
+      [
+       "with chairman Cyrus Mistry, 2008",
+       "w"
+      ]
+     ],
+     "art": [
+      "🤝"
+     ],
+     "count": false
+    },
+    {
+     "say": "Mistry asked one question. Are you confident? The answer. We will deliver.",
+     "lines": [
+      [
+       "\"Are you confident?\"",
+       "w"
+      ],
+      [
+       "\"We will deliver.\"",
+       "y"
+      ]
+     ],
+     "art": [
+      "💬",
+      "🤝"
+     ]
+    },
+    {
+     "say": "In the end, the original route was kept, and work on the bridge started again.",
+     "lines": [
+      [
+       "Route kept.",
+       "w"
+      ],
+      [
+       "Work restarts.",
+       "y"
+      ],
+      [
+       "Deccan Herald; The Kashmir Images (PTI)",
+       "g"
+      ]
+     ],
+     "art": [
+      "✅",
+      "🚧"
+     ]
+    }
+   ],
+   "cuts": [
+    8.9,
+    10.8,
+    21.3,
+    27.1,
+    36.8,
+    42.6
+   ]
+  },
+  {
+   "chapter": "Design as you go",
+   "bg": "mint",
+   "voice": "audio/long_008_s4c.wav",
+   "beats": [
+    {
+     "say": "Now the bridge had a second enemy. The rock itself.",
+     "lines": [
+      [
+       "Enemy number two:",
+       "w"
+      ],
+      [
+       "the rock",
+       "y"
+      ]
+     ],
+     "art": [
+      "🪨"
+     ]
+    },
+    {
+     "say": "Professor Madhavi Latha of IISc Bengaluru advised on its slopes and foundations, for seventeen years.",
+     "lines": [
+      [
+       "17 years",
+       "y"
+      ],
+      [
+       "Prof. Madhavi Latha, IISc Bengaluru",
+       "w"
+      ],
+      [
+       "slopes and foundations",
+       "s"
+      ]
+     ],
+     "art": [
+      "🪨",
+      "⛏️"
+     ]
+    },
+    {
+     "say": "The surveys had read the mountain from the surface. But when they dug in, the rock was fractured, broken up, and different from what the maps showed.",
+     "lines": [
+      [
+       "Fractured rock",
+       "y"
+      ],
+      [
+       "not what the surveys showed",
+       "w"
+      ]
+     ],
+     "art": [
+      "🪨",
+      "🗺️"
+     ]
+    },
+    {
+     "say": "So there was no fixed blueprint. Her team worked in a way she calls design as you go.",
+     "lines": [
+      [
+       "No fixed blueprint.",
+       "w"
+      ],
+      [
+       "Design as you go.",
+       "y"
+      ],
+      [
+       "Deccan Herald; WION",
+       "g"
+      ]
+     ],
+     "art": [
+      "📐",
+      "🔄"
+     ]
+    },
+    {
+     "say": "As she put it, in situations like this, you can't go with a rigid design.",
+     "lines": [
+      [
+       "\"We can't go with",
+       "w"
+      ],
+      [
+       "a rigid design.\"",
+       "y"
+      ],
+      [
+       "Prof. Madhavi Latha",
+       "s"
+      ]
+     ],
+     "art": [
+      "💬",
+      "📐"
+     ]
+    },
+    {
+     "say": "Meaning: whatever the mountain turned out to be, the design changed to match.",
+     "lines": [
+      [
+       "The mountain changed.",
+       "w"
+      ],
+      [
+       "So did the design.",
+       "y"
+      ]
+     ],
+     "art": [
+      "⛰️",
+      "📐"
+     ]
+    },
+    {
+     "say": "The slopes were held with cement grouting, steel rods and rock anchors.",
+     "lines": [
+      [
+       "Grout, steel rods,",
+       "w"
+      ],
+      [
+       "rock anchors",
+       "y"
+      ]
+     ],
+     "art": [
+      "🔩",
+      "🪨"
+     ]
+    },
+    {
+     "say": "All of this took years. The bridge had once been expected to be ready by the middle of the 2010s. It took far longer.",
+     "lines": [
+      [
+       "Due: mid-2010s.",
+       "w"
+      ],
+      [
+       "It took far longer.",
+       "y"
+      ],
+      [
+       "Railway Technology; Deccan Herald",
+       "g"
+      ]
+     ],
+     "art": [
+      "⏳",
+      "🌉"
+     ],
+     "count": false
+    },
+    {
+     "say": "Then the arch. Giant cable cranes ran across the gorge, and the arch grew out from both banks at once, over nothing but air.",
+     "lines": [
+      [
+       "Built from both sides",
+       "y"
+      ],
+      [
+       "hung from cable cranes across the gorge",
+       "w"
+      ]
+     ],
+     "art": [
+      "🏗️",
+      "🌉"
+     ]
+    },
+    {
+     "say": "On the fifth of April 2021, the last piece went in, and the two halves met in the middle. An arch four hundred and sixty-seven metres long.",
+     "lines": [
+      [
+       "467 m",
+       "y"
+      ],
+      [
+       "arch, closed 5 April 2021",
+       "w"
+      ],
+      [
+       "Railway Gazette; Gulf News",
+       "g"
+      ]
+     ],
+     "art": [
+      "🌉",
+      "🎉"
+     ],
+     "circle": 0
+    }
+   ],
+   "cuts": [
+    5.1,
+    13.35,
+    23.5,
+    29.7,
+    35.1,
+    40.2,
+    45.15,
+    53.6,
+    63.2
+   ]
+  },
+  {
+   "chapter": "Built for the worst day",
+   "bg": "lilac",
+   "voice": "audio/long_008_s5.wav",
+   "beats": [
+    {
+     "say": "Then the question every engineer asks. What happens on the worst day?",
+     "lines": [
+      [
+       "The worst day?",
+       "y"
+      ]
+     ],
+     "art": [
+      "🌪️"
+     ]
+    },
+    {
+     "say": "The bridge is designed for winds of more than two hundred and sixty kilometres an hour.",
+     "lines": [
+      [
+       "260+ km/h",
+       "y"
+      ],
+      [
+       "design wind speed",
+       "w"
+      ],
+      [
+       "Railway Technology; Railway Gazette",
+       "g"
+      ]
+     ],
+     "art": [
+      "🌬️",
+      "🌉"
+     ]
+    },
+    {
+     "say": "It's built for strong earthquakes, and to withstand explosions. About twenty-eight thousand six hundred tonnes of steel went into it.",
+     "lines": [
+      [
+       "28,660 t",
+       "y"
+      ],
+      [
+       "of steel",
+       "w"
+      ],
+      [
+       "Railway Gazette; Gulf News",
+       "g"
+      ]
+     ],
+     "art": [
+      "🔩",
+      "🌉"
+     ]
+    },
+    {
+     "say": "It's designed to last a hundred and twenty years. And the cost was one thousand four hundred and eighty-six crore rupees.",
+     "lines": [
+      [
+       "₹1,486 crore",
+       "y"
+      ],
+      [
+       "built to last 120 years",
+       "w"
+      ],
+      [
+       "Business Today; Railway Technology",
+       "g"
+      ]
+     ],
+     "art": [
+      "coin:₹",
+      "⏳"
+     ]
+    },
+    {
+     "say": "On the sixth of June 2025, it opened. Vande Bharat trains now run from Katra to Srinagar in about three hours.",
+     "lines": [
+      [
+       "Katra to Srinagar",
+       "w"
+      ],
+      [
+       "about 3 hours",
+       "y"
+      ],
+      [
+       "opened 6 June 2025 · Business Standard; Outlook",
+       "s"
+      ]
+     ],
+     "art": [
+      "🚆",
+      "⏱️"
+     ]
+    },
+    {
+     "say": "From approval in 2003 to the first passenger train in 2025. Twenty-two years.",
+     "lines": [
+      [
+       "22 years",
+       "y"
+      ],
+      [
+       "from approval to first train",
+       "w"
+      ]
+     ],
+     "art": [
+      "⏳",
+      "🚆"
+     ]
+    },
+    {
+     "say": "सोचो, सौ साल पुराना सपना, और अब ये सफ़र बस three hours का।",
+     "lines": [
+      [
+       "A 100-year dream.",
+       "w"
+      ],
+      [
+       "Now a 3-hour ride.",
+       "y"
+      ]
+     ],
+     "art": [
+      "📜",
+      "🚆"
+     ],
+     "cap": "Think about it: a hundred-year-old dream, and now the ride takes just three hours."
+    },
+    {
+     "say": "Next week, a brand story. Seven women in Mumbai, eighty borrowed rupees, and a papad brand every Indian kitchen knows. Subscribe so you don't miss it.",
+     "lines": [
+      [
+       "Next week",
+       "Y"
+      ],
+      [
+       "7 women. ₹80. One papad brand.",
+       "y"
+      ],
+      [
+       "Subscribe",
+       "w"
+      ]
+     ],
+     "art": [
+      "🫓",
+      "👩"
+     ],
+     "count": false
+    },
+    {
+     "say": "And tell us in the comments. India's greatest engineering feat. Is it the Chenab bridge, or something much older?",
+     "lines": [
+      [
+       "Chenab, or something older?",
+       "y"
+      ],
+      [
+       "India's greatest build? Comments",
+       "w"
+      ]
+     ],
+     "art": [
+      "💬",
+      "🌉"
+     ],
+     "count": false
+    }
+   ],
+   "cuts": [
+    6.2,
+    11.35,
+    20.45,
+    28.55,
+    37.95,
+    45.7,
+    50.75,
+    60.85
+   ]
+  }
+ ]
+}
