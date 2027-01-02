@@ -1,0 +1,228 @@
+{
+ "out": "posts/post_053.mp4",
+ "voice": "audio/post_053_vo_fit.wav",
+ "mood": "drive",
+ "seed": 5353,
+ "beats": [
+  {
+   "say": "You'd never guess what India told the builder of a ₹1,486 crore bridge, taller than the Eiffel Tower, in 2008.",
+   "lines": [
+    [
+     "INDIA BUILT THIS #6",
+     "Y"
+    ],
+    [
+     "Told to walk away",
+     "y"
+    ],
+    [
+     "from the world's highest rail bridge",
+     "s"
+    ]
+   ],
+   "art": [
+    "🌉",
+    "🚪"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "The Chenab bridge, in Kashmir. 359 metres above the river. Higher than the Eiffel Tower.",
+   "lines": [
+    [
+     "Chenab bridge · J&K",
+     "Y"
+    ],
+    [
+     "359 m",
+     "y"
+    ],
+    [
+     "above the river · Eiffel Tower about 330 m",
+     "w"
+    ],
+    [
+     "Business Standard · toureiffel.paris",
+     "g"
+    ]
+   ],
+   "art": [
+    "🌉",
+    "📏"
+   ],
+   "bg": "mint"
+  },
+  {
+   "say": "In 2008, work stopped. And the builder, Afcons, got a call.",
+   "lines": [
+    [
+     "Work stops",
+     "Y"
+    ],
+    [
+     "2008",
+     "y"
+    ],
+    [
+     "doubts over the route's safety and rock",
+     "w"
+    ],
+    [
+     "Deccan Herald · PTI",
+     "g"
+    ]
+   ],
+   "art": [
+    "🛑",
+    "☎️"
+   ],
+   "bg": "coral",
+   "count": false
+  },
+  {
+   "say": "The message: this is your chance. Walk out, if you choose to.",
+   "lines": [
+    [
+     "The call",
+     "Y"
+    ],
+    [
+     "“Your chance to walk out”",
+     "y"
+    ],
+    [
+     "Railway Board to Afcons, 2008",
+     "w"
+    ],
+    [
+     "PTI",
+     "g"
+    ]
+   ],
+   "art": [
+    "🚪",
+    "☎️"
+   ],
+   "bg": "lilac",
+   "count": false
+  },
+  {
+   "say": "Its boss, K Subramanian, went to chairman Cyrus Mistry. Are you confident? The answer: we will deliver.",
+   "lines": [
+    [
+     "Stay or go?",
+     "Y"
+    ],
+    [
+     "“We will deliver.”",
+     "y"
+    ],
+    [
+     "K Subramanian to Cyrus Mistry · they stayed",
+     "w"
+    ],
+    [
+     "PTI via The Kashmir Images · Devdiscourse",
+     "g"
+    ]
+   ],
+   "art": [
+    "💬",
+    "🤝"
+   ],
+   "bg": "sun",
+   "count": false
+  },
+  {
+   "say": "Then the rock kept surprising them. Seventeen years of design as you go, until the arch closed in 2021.",
+   "lines": [
+    [
+     "Design as you go",
+     "Y"
+    ],
+    [
+     "17 years",
+     "y"
+    ],
+    [
+     "IISc's Madhavi Latha · arch closed 2021",
+     "w"
+    ],
+    [
+     "Deccan Herald · WION · Railway Gazette",
+     "g"
+    ]
+   ],
+   "art": [
+    "🪨",
+    "🏗️"
+   ],
+   "bg": "sky",
+   "count": false
+  },
+  {
+   "say": "Think about it. The bridge they could have walked away from now carries Vande Bharat trains.",
+   "lines": [
+    [
+     "Think about it",
+     "Y"
+    ],
+    [
+     "Opened 6 Jun 2025",
+     "y"
+    ],
+    [
+     "Katra to Srinagar in about 3 hours",
+     "w"
+    ],
+    [
+     "Business Standard · Outlook",
+     "g"
+    ]
+   ],
+   "art": [
+    "🚆",
+    "⏱️"
+   ],
+   "bg": "mint",
+   "count": false
+  },
+  {
+   "say": "Send this to the friend who says India can't build big. The full story is on our YouTube channel, Behind The Hype.",
+   "lines": [
+    [
+     "Send this to the friend",
+     "Y"
+    ],
+    [
+     "who says India can't build big",
+     "y"
+    ],
+    [
+     "Chenab, or something older?",
+     "w"
+    ],
+    [
+     "Full story on YouTube · Behind The Hype",
+     "s"
+    ]
+   ],
+   "art": [
+    "📲",
+    "🌉"
+   ],
+   "bg": "coral",
+   "count": false
+  }
+ ],
+ "cuts": [
+  7.6,
+  13.2,
+  16.8,
+  22.7,
+  29.25,
+  37.3,
+  41.55
+ ]
+}
